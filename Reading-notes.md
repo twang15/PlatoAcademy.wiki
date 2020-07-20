@@ -1,0 +1,7 @@
+[Renal Relevant Radiology: Use of Ultrasonography in Patients with AKI](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3913238/)
+
+### Rationale of ultrasonography imaging in medical diagnosis
+Proper interpretation of ultrasonography images depends on a basic understanding of how ultrasonography images are generated. For diagnostic ultrasonography, high-frequency sound waves are generated and received by the ultrasonography transducer, which is placed on the skin. Returning sound waves (echoes) are processed by a computer and displayed on a computer screen. A gray-scale image is produced when the ultrasonography machine operates in B-mode, or brightness mode, in which returning echoes are represented as bright dots; the brightness of the dots represents the strength of the reflected echoes. Echogenicity, therefore, refers to how bright or dark something appears in the gray-scale image; the brighter something appears, the more echogenic it is. With regard to the kidney, echogenicity generally refers to how bright or dark the kidney parenchyma appears in comparison to the liver.
+
+### Limitation of ultrasonography in AKI detection
+Overall, changes in kidney echogenicity alone are unlikely to be useful for distinguishing among the different causes of AKI; however, in conjunction with kidney length and symptoms, certain disease may be more likely than others, as summarized in Table 1.
