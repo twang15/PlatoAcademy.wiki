@@ -1,4 +1,14 @@
 # Research problems in medical care and machine learning
 
 ### concept: accuracy, sensitivity, specificity
-[sensitivity v.s. specificity in medical test](https://www.healthnewsreview.org/toolkit/tips-for-understanding-studies/understanding-medical-tests-sensitivity-specificity-and-positive-predictive-value/) “The problem with the accuracy statistic is that it’s meaningless"
+[sensitivity v.s. specificity in medical test](https://www.healthnewsreview.org/toolkit/tips-for-understanding-studies/understanding-medical-tests-sensitivity-specificity-and-positive-predictive-value/) 
+1. “The problem with the accuracy statistic is that it’s meaningless"
+2. Generally speaking, “a test with a sensitivity and specificity of around 90% would be considered to have good diagnostic performance"
+3. “The initial tests are selected because they have high sensitivity (>99% in the case of HIV tests),” he said. “The expectation is that these tests do not miss patients with disease–and that all of those with positive tests (which could be a large proportion) will then undergo the highly-specific diagnostic gold standard test to confirm the diagnosis.” The second step is meant to rule out the many false-positives resulting from the first test.
+
+### concept: screening v.s diagnosis
+screening – which is finding early, non-symptomatic cases of disease in the general population.  That’s different from diagnosis – which is when doctors try to find out exactly what’s wrong in people who are already complaining of symptoms.
+
+### concept: PPV
+Positive predictive value (PPV) – a statistic that encompasses sensitivity, specificity, as well as how common the condition is in the population being tested
+
