@@ -14,7 +14,7 @@ Positive predictive value (PPV) – a statistic that encompasses sensitivity, sp
 
 One should always ask questions about the population that was studied, and whether those people are comparable to the people who would be tested in the real world. (the prevalence of the disease in general public for screening  v.s. the prevalence in population w/ certain symptoms)
 
-# The relation between sensitivity, specificity, PPV, and prevalence
+### The relation between sensitivity, specificity, PPV, and prevalence
 Positive and negative predictive values are influenced by the prevalence of disease in the population that is being tested. If we test in a high prevalence setting, it is more likely that persons who test positive truly have disease than if the test is performed in a population with low prevalence.
 
 Sensitivity and specificity are characteristics of the test. The population prevalence does not affect the results.
