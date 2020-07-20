@@ -10,5 +10,7 @@
 screening – which is finding early, non-symptomatic cases of disease in the general population.  That’s different from diagnosis – which is when doctors try to find out exactly what’s wrong in people who are already complaining of symptoms.
 
 ### concept: PPV
-Positive predictive value (PPV) – a statistic that encompasses sensitivity, specificity, as well as how common the condition is in the population being tested
+Positive predictive value (PPV) – a statistic that encompasses sensitivity, specificity, as well as how common the condition is in the population being tested. positive predictive value, which reflects the likelihood that a positive test result correctly indicates the presence of the disease (for screening in public heath)
+
+One should always ask questions about the population that was studied, and whether those people are comparable to the people who would be tested in the real world. (the prevalence of the disease in general public for screening  v.s. the prevalence in population w/ certain symptoms)
 
