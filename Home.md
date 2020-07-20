@@ -14,6 +14,14 @@ Positive predictive value (PPV) – a statistic that encompasses sensitivity, sp
 
 One should always ask questions about the population that was studied, and whether those people are comparable to the people who would be tested in the real world. (the prevalence of the disease in general public for screening  v.s. the prevalence in population w/ certain symptoms)
 
+# The relation between sensitivity, specificity, PPV, and prevalence
+Positive and negative predictive values are influenced by the prevalence of disease in the population that is being tested. If we test in a high prevalence setting, it is more likely that persons who test positive truly have disease than if the test is performed in a population with low prevalence.
+
+Sensitivity and specificity are characteristics of the test. The population prevalence does not affect the results.
+
+[relations](https://online.stat.psu.edu/stat507/book/export/html/692)
+[PPV and prevalence](https://online.stat.psu.edu/onlinecourses/sites/stat507/files/lesson10/prevalence_graph.gif)
+
 ### concept: prognosis v.s diagnosis
 A diagnosis is an identification of a disease via examination. What follows is a prognosis, which is a prediction of the course of the disease as well as the treatment and results. A helpful trick is that a diagnosis comes before a prognosis, and diagnosis is before prognosis alphabetically. [more details](https://writingexplained.org/prognosis-vs-diagnosis-difference)
 
