@@ -35,3 +35,6 @@ Proper interpretation of ultrasonography images depends on a basic understanding
 ### concept: paired-t test
 A paired t-test is used when we are interested in the difference between two variables for the same subject.
 Often the two variables are separated by time. For example, in the Dixon and Massey data set we have cholesterol levels in 1952 and cholesterol levels in 1962 for each subject. We may be interested in the difference in cholesterol levels between these two time points.
+
+### concept: ANOVA test
+A one way ANOVA is used to compare two means from two independent (unrelated) groups using the F-distribution. The null hypothesis for the test is that the two means are equal. Therefore, a significant result means that the two means are unequal. [More details](https://www.statisticshowto.com/probability-and-statistics/hypothesis-testing/anova/)
