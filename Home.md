@@ -29,5 +29,9 @@ A diagnosis is an identification of a disease via examination. What follows is a
 ### concept: echo and echogenicity
 Proper interpretation of ultrasonography images depends on a basic understanding of how ultrasonography images are generated. For diagnostic ultrasonography, high-frequency sound waves are generated and received by the ultrasonography transducer, which is placed on the skin. Returning sound waves (echoes) are processed by a computer and displayed on a computer screen. A gray-scale image is produced when the ultrasonography machine operates in B-mode, or brightness mode, in which returning echoes are represented as bright dots; the brightness of the dots represents the strength of the reflected echoes. Echogenicity, therefore, refers to how bright or dark something appears in the gray-scale image; the brighter something appears, the more echogenic it is. With regard to the kidney, echogenicity generally refers to how bright or dark the kidney parenchyma appears in comparison to the liver.
 
-### concept: 
+### concept: observer variation
 **Observer variation**: Failure by the observer in a study or test to measure accurately, resulting in error. **Inter-observer variation** is the amount of variation between the results obtained by two or more observers examining the same material. **Intra-observer variation** is the amount of variation one observer experiences when observing the same material more than once.
+
+### concept: paired-t test
+A paired t-test is used when we are interested in the difference between two variables for the same subject.
+Often the two variables are separated by time. For example, in the Dixon and Massey data set we have cholesterol levels in 1952 and cholesterol levels in 1962 for each subject. We may be interested in the difference in cholesterol levels between these two time points.
