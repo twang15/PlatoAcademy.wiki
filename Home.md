@@ -41,3 +41,6 @@ A one way ANOVA is used to compare two means from two independent (unrelated) gr
 
 ### concept: Pearson correlation test
 Correlation is a technique for investigating the relationship between two quantitative, continuous variables, for example, age and blood pressure. Pearson's correlation coefficient (r) is a measure of the strength of the association between the two variables. [More details](http://learntech.uwe.ac.uk/da/Default.aspx?pageid=1442)
+
+### concept: KOLMOGOROV–SMIRNOV TEST
+[More details](https://towardsdatascience.com/kolmogorov-smirnov-test-84c92fb4158d)
