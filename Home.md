@@ -44,3 +44,8 @@ Correlation is a technique for investigating the relationship between two quanti
 
 ### concept: KOLMOGOROV–SMIRNOV TEST
 [More details](https://towardsdatascience.com/kolmogorov-smirnov-test-84c92fb4158d)
+
+### concept: Standard error and standard deviation
+Standard deviation quantifies the variation within a set of measurement.
+Standard error quantifies the variation in the means from multiple sets of measurement.
+The confusing thing is that SE can be estimated from a single set of measurements, even though it describes the means of multiple sets of measurements. Thus, even if you only have a single set of measurements, you are often given the option to plot SE. In almost all cases you should plot the standard deviation, since graphs are usually intended to describe the data that you measured. [More details](https://www.youtube.com/watch?v=A82brFpdr9g)
