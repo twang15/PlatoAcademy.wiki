@@ -38,3 +38,6 @@ Often the two variables are separated by time. For example, in the Dixon and Mas
 
 ### concept: ANOVA test
 A one way ANOVA is used to compare two means from two independent (unrelated) groups using the F-distribution. The null hypothesis for the test is that the two means are equal. Therefore, a significant result means that the two means are unequal. [More details](https://www.statisticshowto.com/probability-and-statistics/hypothesis-testing/anova/)
+
+### concept: Pearson correlation test
+Correlation is a technique for investigating the relationship between two quantitative, continuous variables, for example, age and blood pressure. Pearson's correlation coefficient (r) is a measure of the strength of the association between the two variables. [More details](http://learntech.uwe.ac.uk/da/Default.aspx?pageid=1442)
