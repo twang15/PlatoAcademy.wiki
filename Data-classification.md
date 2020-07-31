@@ -16,3 +16,5 @@ A p-value is used in hypothesis testing to help you support or reject the null h
 * If p ≤ .10 → “marginally significant”
 * If p ≤ .05 → “significant”
 * If p ≤ .01 → “highly significant.”
+![P-value](https://en.wikipedia.org/wiki/P-value#/media/File:P-value_in_statistical_significance_testing.svg)
+[more details](https://www.statisticshowto.com/p-value/)
