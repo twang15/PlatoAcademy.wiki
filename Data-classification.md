@@ -17,4 +17,4 @@ A p-value is used in hypothesis testing to help you support or reject the null h
 * If p ≤ .05 → “significant”
 * If p ≤ .01 → “highly significant.”
 [more details](https://www.statisticshowto.com/p-value/)
-![P-value](https://en.wikipedia.org/wiki/P-value#/media/File:P-value_in_statistical_significance_testing.svg)
+![P-value](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/P-value_in_statistical_significance_testing.svg/1280px-P-value_in_statistical_significance_testing.svg.png)
