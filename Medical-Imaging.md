@@ -11,4 +11,9 @@ MRI scans use magnetic fields and radio frequency pulses to create images of int
 [More details](https://www.healthline.com/health/pet-scan#pet-scan-vs-other-tests)
 
 MRI is often used as a next step after CT because of its ability to image soft tissue better. However, the tests are just a part of the diagnostic process. The accuracy of an image also depends on the technician’s ability to correctly position a patient. And, most importantly, on the ability and expertise of the interpreting radiologist.
+
+CT scans are better suited for imaging bones and blood vessels.
+MRI scans produce stronger images of soft tissue, joints, ligaments, tendons, the spine, and brain.
+Both scans often use an intravenous or oral contrast dye. Be sure to let your doctor know if you have any known allergies to such contrast dyes.
 [More details](https://www.docpanel.com/blog/post/ct-scan-vs-mri-uses-cost-risks-more)
+![CT v.s MRI](https://www.docpanel.com/storage/app/uploads/public/5d5/5a5/7a6/5d55a57a6b957151464660.jpg)
