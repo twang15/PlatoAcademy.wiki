@@ -1,3 +1,5 @@
+[Medical Imaging Core Curriculum](https://www.ajkd.org/action/showPdf?pii=S0272-6386%2819%2930029-0)
+
 ### CT urogram
 A computerized tomography (CT) urogram is an imaging exam used to evaluate your urinary tract, including your kidneys, your bladder and the tubes (ureters) that carry urine from your kidneys to your bladder.
 
