@@ -23,3 +23,22 @@ Predicting the early risk of chronic kidney disease in patients with diabetes us
 ### Paper 5:
 Neural network and support vector machine for the prediction of chronic
 kidney disease: A comparative study
+
+### Papers
+Rethinking Computer-aided Tuberculosis Diagnosis, Yun Liu, Yu-Huan Wu, Yunfeng Ban, Huifang Wang, Ming-Ming Cheng, IEEE CVPR 2020.
+Class Activation Map: Learning Deep Features for Discriminative Localization
+
+[More details](https://zhuanlan.zhihu.com/p/86922112)
+
+腾讯 弱监督信号训练分类器 加速病理图像分类器的开发，通过结合智能显微镜，为临床医生提供实时的诊断意见，降低误诊的发生
+
+视见科技 IRNET 实例关系网络 提出了实例关系模块来构造单元关联矩阵，以便在表达单个单元实例特征之间的关系信息，解决巴氏涂片图像中的 细胞实例分割由于细胞从中透明细胞质之间存在着广泛的遮挡现象
+
+联影智能 胸部X光片智能分割诊断气胸 
+基于图片级别和少量像素级别标注数据，进行分割模型训练，可快速精准地分割出气胸面积与肺叶面积，根据面积比量化分析气胸严重程度。
+
+浙大睿医研究院 
+创新的多模态融合模型 提出一种Feature level Fusion结构，在醋酸图像和碘图像特征提取阶段进行融合，更好地利用两者之间 的特征，学习两者之间的关系
+
+浙大睿医研究院
+模型采用生成对抗网络（GAN）进行半监督学习，将无标签数据纳入训练阶段，缓解标注数据压力
