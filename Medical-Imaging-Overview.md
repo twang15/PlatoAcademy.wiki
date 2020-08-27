@@ -15,13 +15,8 @@
 1. **interpretability** (black-box cannot be easily trusted in diagnosis: slightly different in screening)
 2. **automation from data acquisition to model prediction** (data acquisition/imputation/selection/preprocessing shall be done automatically and presented to the trained model)
 3. **data standardization** (different devices/operators produce images with big variance)
-4. inconsistency of model performance between experiment and practice
+4. **inconsistency of model performance** between experiment and practice
 5. **data security and privacy**
-
-### Papers
-Rethinking Computer-aided Tuberculosis Diagnosis, Yun Liu, Yu-Huan Wu, Yunfeng Ban, Huifang Wang, Ming-Ming Cheng, IEEE CVPR 2020.
-Class Activation Map: Learning Deep Features for Discriminative Localization
-
 
 ### AI
 ![AI](https://pic3.zhimg.com/80/v2-1cad480c4ac323fc8b5de79ab19c361f_1440w.png)
