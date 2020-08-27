@@ -29,6 +29,7 @@ Rethinking Computer-aided Tuberculosis Diagnosis, Yun Liu, Yu-Huan Wu, Yunfeng B
 Class Activation Map: Learning Deep Features for Discriminative Localization
 
 [More details](https://zhuanlan.zhihu.com/p/86922112)
+[MICCAI 2019](https://www.miccai2019.org/information/springer/)
 
 腾讯 弱监督信号训练分类器 加速病理图像分类器的开发，通过结合智能显微镜，为临床医生提供实时的诊断意见，降低误诊的发生
 
