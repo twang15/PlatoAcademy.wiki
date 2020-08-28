@@ -4,12 +4,12 @@ Automation of the kidney function prediction and classification through ultrasou
 # Notes
 1. There are many related papers in Kidney length, volume, cortical thickness, cortical echogenicity
 2. Boot-strapping, XGBoost, ResNet, Convolutional layer for feature extraction, Fully-connected Network (layers) for regression
-In Table 1., p-value: Wilcoxon rank sum test for continuous variables and Chi-square test (or Fisher’s exact test as appropriate) for categorical variables
-In Fig.1, how ResNet and XGboost work? What is their background?
-In Fig.2, why do they have 10 models? What is bootstrapping? 
-In Fig.3, what is Bland-Altman plot?
-How does 95% CI is derived?
-Kappa statistic, B statistic, 
+3. In Table 1., p-value: Wilcoxon rank sum test for continuous variables and Chi-square test (or Fisher’s exact test as appropriate) for categorical variables
+4. In Fig.1, how ResNet and XGboost work? What is their background?
+5. In Fig.2, why do they have 10 models? What is bootstrapping? 
+6. In Fig.3, what is Bland-Altman plot?
+7. How does 95% CI is derived?
+8. Kappa statistic, B statistic, 
 
 ResNet models for predicting continuous eGFR
 XGBoost models for CKD status classification
