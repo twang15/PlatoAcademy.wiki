@@ -14,11 +14,15 @@ Automation of the kidney function prediction and classification through ultrasou
 ResNet models for predicting continuous eGFR
 XGBoost models for CKD status classification
 
-Even epidemiological researchers disagree upon the precise prevalence of CKD (cite CDC, and 2017-nature review) in general population, they agree that CKD is a common disease both within and between countries. Komenda et al. (2014-CJASN) found that CKD screening with eGFR is feasible and cost-effective. One major hurdle is the cost of screening and calls for more economically convenient screening technological innovations.
+Even epidemiological researchers disagree upon the precise prevalence of CKD (cite CDC, and 2017-nature review) in general population, they agree that CKD is a common disease both within and between countries. Komenda et al. (2014-CJASN) found that CKD screening with eGFR is feasible and cost-effective. One major hurdle is the cost of screening and calls for more economically convenient screening technological innovations. Ultrasonography (US) is an non-invasive, safe, and low-cost medical imaging modality (2019-Core curriculum). It is widely available in hospitals and clinics. Modern US equipments are portal, since they can be made as small as a cell-phone or lap-top (US equipment availability and portability, A survey of US equipment). It is highly desirable if US images can be exploited for the screening or first-opinion diagnosis of CKD. However, there are several challenges. **(Limitations of state-of-art techniques: Interpretability > performance > data availability ...)**
 
 1. [CDC](https://www.cdc.gov/kidneydisease/publications-resources/2019-national-facts.html)
 2. 2017-Nature review-The global burden of chronic kidney disease estimates, variability and pitfalls
 3. 2014-CJASN-Routine Screening for CKD Should Be Done in Asymptomatic Adults . . . Selectively [2014-CJASN](https://cjasn.asnjournals.org/content/clinjasn/9/11/1988.full.pdf?with-ds=yes)
+4. 2019-Core curriculum: medical imaging overview for CKD
+5. Paper: How to select cut-off values
+6. A survey of US equipment
+7. Many State-of-art techniques: manual, statistical, machine-learning, deep-learning
 
 # papers
 Shen, D., Wu, G. & Suk, H. I. Deep learning in medical image analysis. Annu. Rev. Biomed. Eng. 19, 221–248 (2017)
