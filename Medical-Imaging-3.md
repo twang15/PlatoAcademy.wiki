@@ -14,7 +14,7 @@ Automation of the kidney function prediction and classification through ultrasou
 ResNet models for predicting continuous eGFR
 XGBoost models for CKD status classification
 
-Even epidemiological researchers disagree upon the precise prevalence of CKD (cite CDC, and 2017-nature review) in general population, they agree that CKD is a common disease both within and between countries. Komenda et al. () found that CKD screening with eGFR is feasible and cost-effective. One major hurdle is the cost of screening and calls for more economically convenient screening technological innovations.
+Even epidemiological researchers disagree upon the precise prevalence of CKD (cite CDC, and 2017-nature review) in general population, they agree that CKD is a common disease both within and between countries. Komenda et al. (2014-CJASN) found that CKD screening with eGFR is feasible and cost-effective. One major hurdle is the cost of screening and calls for more economically convenient screening technological innovations.
 
 1. [CDC](https://www.cdc.gov/kidneydisease/publications-resources/2019-national-facts.html)
 2. 2017-Nature review-The global burden of chronic kidney disease estimates, variability and pitfalls
