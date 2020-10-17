@@ -62,7 +62,9 @@ The p-value can be interpreted in the context of a chosen significance level cal
 
 ### 8. [Critical region, rejection region, Z-score, critical value, two-side hypothesis test and p-value](https://stats.libretexts.org/Bookshelves/Applied_Statistics/Book%3A_An_Introduction_to_Psychological_Statistics_(Foster_et_al.)/07%3A__Introduction_to_Hypothesis_Testing/7.05%3A_Critical_values%2C_p-values%2C_and_significance_level)
 
-### 9. T-value and P-value
+### 9. [T-value and P-value](https://blog.minitab.com/blog/statistics-and-quality-data-analysis/what-are-t-values-and-p-values-in-statistics)
+* random sampling error: which is really not a mistake of any kind–it's just the random variation expected in the data
+* The larger the absolute value of the t-value, the smaller the p-value, and the greater the evidence against the null hypothesis
 
 ### 10. [How to Calculate Parametric Statistical Hypothesis Tests in Python](https://machinelearningmastery.com/parametric-statistical-significance-tests-in-python/)
 * unpaired t-test (Independent t-test)
