@@ -18,4 +18,7 @@ That means the model is fit using all the data points and the prediction for eac
 
 ### Cross-validation, holdout method, k-fold cross-validation, leave-one-out (LOO) cross-validation
 [K-fold cross validation taken to its logical extreme, with K equal to N, the number of data points in the set. That means that N separate times, the function approximator is trained on all the data except for one point and a prediction is made for that point.](https://www.cs.cmu.edu/~schneide/tut5/node42.html)
-**Cross validation is a model evaluation method that is better than residuals**. The problem with residual evaluations is that they do not give an indication of how well the learner will do when it is asked to make new predictions for data it has not already seen.
+
+**Cross validation is a model evaluation method that is better than residuals**. 
+
+The problem with residual evaluations is that they do not give an indication of how well the learner will do when it is asked to make new predictions for data it has not already seen.
