@@ -21,7 +21,7 @@ That means the model is fit using all the data points and the prediction for eac
 
 **Cross validation is a model evaluation method that is better than residuals**. 
 
-The problem with residual evaluations is that they do not give an indication of how well the learner will do when it is asked to make new predictions for data it has not already seen.
+The problem with residual evaluations is that they do not give an indication of how well the learner will do when it is asked to make new predictions for data it has not already seen. **Cross Validation** is a very useful technique for assessing the effectiveness of your model, particularly in cases where you need **to mitigate overfitting**. It is also of use **in determining the hyper parameters** of your model, **in the sense that which parameters will result in lowest test error**. 
 
 
 **Evaluation of Residual**: only gives us an idea about how well our model does on data used to train it. Now its possible that the model is underfitting or overfitting the data. So, the problem with this evaluation technique is that it does not give an indication of how well the learner will generalize to an independent/ unseen data set. 
