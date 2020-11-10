@@ -22,3 +22,18 @@ That means the model is fit using all the data points and the prediction for eac
 **Cross validation is a model evaluation method that is better than residuals**. 
 
 The problem with residual evaluations is that they do not give an indication of how well the learner will do when it is asked to make new predictions for data it has not already seen.
+
+
+**Evaluation of Residual**: only gives us an idea about how well our model does on data used to train it. Now its possible that the model is underfitting or overfitting the data. So, the problem with this evaluation technique is that it does not give an indication of how well the learner will generalize to an independent/ unseen data set. 
+
+**holdout method** suffers from issues of high variance. This is because it is not certain which data points will end up in the validation set and the result might be entirely different for different sets.
+
+As there is never enough data to train your model, removing a part of it for validation poses a problem of **underfitting**. By reducing the training data, we risk losing important patterns/ trends in data set, which in turn increases error induced by **bias**. **K-Fold cross-validation**: **significantly reduces bias as we are using most of the data for fitting, and also significantly reduces variance as most of the data is also being used in validation set**. 
+
+**Stratified K Fold**: a slight variation in the K Fold cross validation technique is made, such that each fold contains approximately the same percentage of samples of each target class as the complete set, or in case of prediction problems, the mean response value is approximately equal in all the folds. 
+
+[Non-exhaustive cross validation method](https://towardsdatascience.com/cross-validation-in-machine-learning-72924a69872f): These (holdout, K-fold CV, Stratified K-Fold CV) do not compute all ways of splitting the original sample, i.e. you just have to decide how many subsets need to be made. 
+
+**Leave-P-Out Cross Validation**: This approach leaves p data points out of training data, i.e. if there are n data points in the original sample then, n-p samples are used to train the model and p points are used as the validation set. This is repeated for all combinations in which original sample can be separated this way, and then the error is averaged for all trials, to give overall effectiveness. _This method is exhaustive in the sense that it needs to train and validate the model for all possible combinations, and for moderately large p, it can become computationally infeasible._
+
+**Leave-One-Out Cross Validation**: A particular case of this method is when p = 1. This is known as Leave one out cross validation. This method is generally preferred over the previous one because it does not suffer from the intensive computation, as number of possible combinations is equal to number of data points in original sample or n.
