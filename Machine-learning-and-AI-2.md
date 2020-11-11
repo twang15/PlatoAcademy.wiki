@@ -49,3 +49,9 @@ Once models have been evaluated using LOOCV and a final model and configuration 
 Each machine learning algorithm includes one or more hyperparameters that allow the algorithm behavior to be tailored to a specific dataset.
 
 [This highlights that the k-fold cross-validation procedure is used both in the selection of model hyperparameters to configure each model and in the selection of configured models.](https://machinelearningmastery.com/nested-cross-validation-for-machine-learning-with-python/)
+
+### [How to Configure the Final Model?](https://machinelearningmastery.com/nested-cross-validation-for-machine-learning-with-python/)
+1. An algorithm is selected based on its performance on the outer loop of nested cross-validation.
+2. Then the inner-procedure is applied to the entire dataset.
+3. The hyperparameters found during this final search are then used to configure a final model.
+4. The final model is fit on the entire dataset.
