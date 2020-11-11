@@ -40,3 +40,12 @@ As there is never enough data to train your model, removing a part of it for val
 
 ### [K-fold CV implementation in Scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.LeaveOneOut.html)
 LeaveOneOut() is equivalent to KFold(n_splits=n) and LeavePOut(p=1) where n is the number of samples. Due to the high number of test sets (which is the same as the number of samples) this cross-validation method can be very costly. For large datasets one should favor KFold, ShuffleSplit or StratifiedKFold.
+
+### LOOCV for Evaluating Machine Learning Algorithms
+[Given the improved estimate of model performance, LOOCV is appropriate when an accurate estimate of model performance is critical.](https://machinelearningmastery.com/loocv-for-evaluating-machine-learning-algorithms/) 
+Once models have been evaluated using LOOCV and a final model and configuration chosen, a final model is then fit on all available data and used to make predictions on new data.
+
+### Hyperparameters
+Each machine learning algorithm includes one or more hyperparameters that allow the algorithm behavior to be tailored to a specific dataset.
+
+[This highlights that the k-fold cross-validation procedure is used both in the selection of model hyperparameters to configure each model and in the selection of configured models.](https://machinelearningmastery.com/nested-cross-validation-for-machine-learning-with-python/)
