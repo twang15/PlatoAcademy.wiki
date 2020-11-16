@@ -55,3 +55,8 @@ Each machine learning algorithm includes one or more hyperparameters that allow 
 2. Then the inner-procedure is applied to the entire dataset.
 3. The hyperparameters found during this final search are then used to configure a final model.
 4. The final model is fit on the entire dataset.
+
+### [Leave-pair-out and ROC curve for binary classification](https://towardsdatascience.com/understanding-8-types-of-cross-validation-80c935a4976d)
+A variant of LpOCV with p=2 known as leave-pair-out cross-validation has been recommended as a nearly unbiased method for estimating the area under ROC curve of a binary classifier.
+
+[Stratified k-fold cross-validation solved the problem of an imbalanced dataset](https://towardsdatascience.com/understanding-8-types-of-cross-validation-80c935a4976d)
