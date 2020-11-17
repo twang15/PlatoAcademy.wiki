@@ -60,3 +60,5 @@ Each machine learning algorithm includes one or more hyperparameters that allow 
 A variant of LpOCV with p=2 known as leave-pair-out cross-validation has been recommended as a nearly unbiased method for estimating the area under ROC curve of a binary classifier.
 
 [Stratified k-fold cross-validation solved the problem of an imbalanced dataset](https://towardsdatascience.com/understanding-8-types-of-cross-validation-80c935a4976d)
+
+[It is necessary to make it clear that, the aim of CV is not to get one or multiple trained models for inference, but to estimate an unbiased generalization performance.](https://weina.me/nested-cross-validation/) 
