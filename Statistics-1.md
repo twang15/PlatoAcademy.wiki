@@ -38,4 +38,11 @@ Correlation (Pearson: normal distribution assumption), p-value, significance lev
 
 **spurious correlation**
 
+### 7. [sample mean and population mean](http://kokminglee.125mb.com/math/mmmean.html)
+
+### 8. [Bias and consistency of estimators](https://en.wikipedia.org/wiki/Bias_of_an_estimator)
+In statistics, the bias (or bias function) of an estimator is the difference between this estimator's expected value and the true value of the parameter being estimated.
+
+Bias is a distinct concept from consistency. Consistent estimators converge in probability to the true value of the parameter, but may be biased or unbiased; see bias versus consistency for more.
+
 
