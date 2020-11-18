@@ -45,4 +45,8 @@ In statistics, the bias (or bias function) of an estimator is the difference bet
 
 Bias is a distinct concept from consistency. Consistent estimators converge in probability to the true value of the parameter, but may be biased or unbiased; see bias versus consistency for more.
 
+One can understand Bessel's correction as the degrees of freedom in the residuals vector (residuals, not errors, because the population mean is unknown):
+
+**Bessel's correction**: why there is bias for sample variance as an estimator for population variance: [While there are n independent observations in the sample, there are only n − 1 independent residuals, as they sum to 0. For a more intuitive explanation of the need for Bessel's correction, see § Source of bias.](https://en.wikipedia.org/wiki/Bessel%27s_correction)
+
 
