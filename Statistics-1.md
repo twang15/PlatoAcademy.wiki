@@ -26,3 +26,10 @@ The opposite is true with k-fold CV, because there is relatively less overlap be
 Leave-one-out cross-validation is approximately unbiased, because the difference in size between the training set used in each fold and the entire dataset is only a single pattern. 
 
 ### [population standard deviation and sample standard deviation](https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/variance-standard-deviation-population/a/calculating-standard-deviation-step-by-step#:~:text=Step%201%3A%20Find%20the%20mean,the%20number%20of%20data%20points.)
+
+### [Standard deviation and Standard Error of the Mean](https://www.investopedia.com/ask/answers/042415/what-difference-between-standard-error-means-and-standard-deviation.asp#:~:text=SEM%20is%20calculated%20by%20taking,root%20of%20the%20sample%20size.&text=The%20SEM%20describes%20how%20precise,true%20mean%20of%20the%20population.)
+
+The **standard deviation** (SD) measures the amount of variability, or dispersion, from the individual data values to the mean, while the standard error of the mean (SEM) measures how far the sample mean (average) of the data is likely to be from the true population mean. The SEM is always smaller than the SD.
+
+**Standard error** gives the accuracy of a sample mean by measuring the sample-to-sample variability of the sample means. The SEM describes how precise the mean of the sample is as an estimate of the true mean of the population. As the size of the sample data grows larger, the SEM decreases versus the SD; hence, **as the sample size increases, the sample mean estimates the true mean of the population with greater precision**. In contrast, **increasing the sample size does not make the SD necessarily larger or smaller**, it just becomes a more accurate estimate of the population SD.
+
