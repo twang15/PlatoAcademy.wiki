@@ -59,5 +59,13 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 4. Interval/Ratio (not skewed)	Mean
 5. Interval/Ratio (skewed)	Median
 
+### [Research and Variable: measure, manipulate and control](https://statistics.laerd.com/statistical-guides/types-of-variable.php)
+1. **Independent variable**: predictor variable, feature variable, experimental variable
+2. **Dependent variable**: outcome variable, target variable
+3. **Experimental research**: In experimental research, the aim is to manipulate an independent variable(s) and then examine the effect that this change has on a dependent variable(s). Since it is possible to manipulate the independent variable(s), experimental research has the advantage of enabling a researcher to identify a **cause and effect** between variables.
+4. **Non-experimental research**: In non-experimental research, the researcher does not manipulate the independent variable(s). This is not to say that it is impossible to do so, but it will either be impractical or unethical to do so. Whilst it is not possible to identify the cause and effect between the variables, we can still examine the **association or relationship** between them.
+5. **Categorical variables** (also known as discrete or qualitative variables): **Nominal variable**s are variables that have two or more categories, but which do not have an intrinsic order; **Dichotomous variables** are nominal variables which have only two categories or levels; **Ordinal variables** are variables that have two or more categories just like nominal variables only the categories can also be ordered or ranked.
+6. **Continuous variables** (also known as quantitative variables): **Interval variables** are variables for which their central characteristic is that they can be measured along a continuum and they have a numerical value, So **the difference between 20°C and 30°C is the same as 30°C to 40°C**. However, temperature measured in degrees Celsius or Fahrenheit is NOT a ratio variable; **Ratio variables** are interval variables, but with the added condition that **0 (zero) of the measurement indicates that there is none of that variable**. So, temperature measured in degrees Celsius or Fahrenheit is not a ratio variable because 0°C does not mean there is no temperature. However, temperature measured in Kelvin is a ratio variable as 0 Kelvin (often called absolute zero) indicates that there is no temperature whatsoever. Other examples of ratio variables include height, mass, distance and many more. **The name "ratio" reflects the fact that you can use the ratio of measurements**. So, for example, a distance of ten metres is twice the distance of 5 metres.
+
 ### tests of normality
 ### z-statistic
