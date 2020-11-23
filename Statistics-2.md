@@ -9,6 +9,13 @@ In a two independent sample comparison of mean test (with unequal variance), we 
 1.  Populations of concern are normally distributed.
 2.  Observations are independent within and between samples.
 
+### [T-Test Assumptions](https://www.investopedia.com/ask/answers/073115/what-assumptions-are-made-when-conducting-ttest.asp)
+1. Continuous or ordinal :the scale of measurement applied to the data collected follows a continuous or ordinal scale
+2. Random sampling: that the data is collected from a representative, randomly selected portion of the total populatio
+3. The third assumption is the data, when plotted, results in a normal distribution, bell-shaped distribution curve. When a normal distribution is assumed, one can specify a level of probability (alpha level, level of significance, p) as a criterion for acceptance. In most cases, a 5% value can be assumed.
+4. The fourth assumption is a reasonably large sample size is used. A larger sample size means the distribution of results should approach a normal bell-shaped curve.
+5. The final assumption is homogeneity of variance. Homogeneous, or equal, variance exists when the standard deviations of samples are approximately equal.
+
 ### [Welch's Test v.s Student t-test](https://www.statisticshowto.com/welchs-test-for-unequal-variances/)
 
 1. The null hypothesis for the test is that the means are equal.
@@ -18,7 +25,7 @@ Welch’s t-test, unlike Student’s t-test, **does not have the assumption of e
 
 Welch’s t-test returns the same result as the t-test even if the variances are equal (this however, is not true for small sample sizes, where Welch’s performance is questionable)
 
-[Welch's t-test performs better than Student's t-test whenever sample sizes and variances are unequal between groups, and gives the same result when sample sizes and variances are equal.](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html)
+[***Welch's t-test performs better than Student's t-test whenever sample sizes and variances are unequal between groups, and gives the same result when sample sizes and variances are equal***.](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html)
 
 Welch's test (AKA, Satterwaite’s test, or the Smith/Welch/Satterwaite test, or the Aspin-Welch test, or the unequal variances t-test)
 
