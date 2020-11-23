@@ -51,4 +51,13 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 4. Independent variable (input feature, feature variables, control variables), Dependent variable (target variable)
 
 
+### [Measure of Central tendency: mean, median, and mode](http://kokminglee.125mb.com/math/mmmean.html)
+
+1. Type of Variable	Best measure of central tendency
+2. Nominal	Mode
+3. Ordinal	Median
+4. Interval/Ratio (not skewed)	Mean
+5. Interval/Ratio (skewed)	Median
+
+### tests of normality
 ### z-statistic
