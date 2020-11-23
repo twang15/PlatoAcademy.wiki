@@ -29,4 +29,19 @@ Welch’s t-test returns the same result as the t-test even if the variances are
 
 Welch's test (AKA, Satterwaite’s test, or the Smith/Welch/Satterwaite test, or the Aspin-Welch test, or the unequal variances t-test)
 
+### [***one sample t-test***](http://kokminglee.125mb.com/math/ttest1.html#up)
+Assumptions 
+1. The variable X is continuous. 
+2. X is distributed normally with mean μ and variance σ2.
+3. The variance is unknown.
+4. The sample size n is small and this is often taken to be less than 30 observations or data points.
+
+![T-statistics](http://kokminglee.125mb.com/picture/ttestformula.gif)
+
+When the population mean X is replaced by its sample mean x and the unknown variance with sn-1 then we usually write the statistic in (1) above with a small t as follow: (estimator – parameter of interest) / (estimated standard deviation of the estimator). The idea of this t-test is that when the difference between the estimator and the parameter of interest is large when compared to the standard deviation of the estimator then the estimator is more likely to be different from the parameter of interest. If our difference of interest is no larger than the estimate of the errors involved then the difference is not meaningful. In another word, the null hypothesis of no difference is more likely to be rejected when the t statistic is large.
+
+![t-statistics for sample](http://kokminglee.125mb.com/picture/ttestformula2.gif)
+
+###  Two-sample t-test
+
 ### z-statistic
