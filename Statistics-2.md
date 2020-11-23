@@ -44,4 +44,11 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 
 ###  Two-sample t-test
 
+### [Linear Regression terms](http://kokminglee.125mb.com/math/linearreg.html)
+1. Line of best fit (trend line): we can use it to predict or estimate missing values. Thus, we can use the equation for **interpolation** (estimating inside the range of the sample). **Extrapolation** will not always give us reliable results especially when the given x and y are "far away" from your sample.
+2. regression coefficient: b is known as the regression coefficient of y on x, y-intercept
+3. covariance, variance, standard deviation
+4. Independent variable (input feature, feature variables, control variables), Dependent variable (target variable)
+
+
 ### z-statistic
