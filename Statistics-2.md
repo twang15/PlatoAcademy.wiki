@@ -10,3 +10,5 @@ Welch’s t-test returns the same result as the t-test even if the variances are
 [Welch's t-test performs better than Student's t-test whenever sample sizes and variances are unequal between groups, and gives the same result when sample sizes and variances are equal.](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html)
 
 Welch's test (AKA, Satterwaite’s test, or the Smith/Welch/Satterwaite test, or the Aspin-Welch test, or the unequal variances t-test)
+
+### z-statistic
