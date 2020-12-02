@@ -51,7 +51,9 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 4. Independent variable (input feature, feature variables, control variables), Dependent variable (target variable)
 5. R2 = Explained Variation of the model / Total variation of the model, **One problem with this R²** is that it cannot decrease as you add more independent variables to your model, it will continue increasing as you make the model more complex, even if these variables don’t add anything to your predictions (like the example of the number of siblings). For this reason, the **adjusted R²** is probably better to look at if you are adding more than one variable to the model, since it only increases if it reduces the overall error of the predictions.
 6. [Quality of fit: adjusted R², RMSE, Residuals and Residual Normality test, Trend line, p-values](https://www.datacamp.com/community/tutorials/linear-regression-R)
-7.  
+7. [Linear regression in R ](https://www.datacamp.com/community/tutorials/linear-regression-R)
+8. [Cook distance, outliers, influential data points](https://stats.stackexchange.com/questions/164099/removing-outliers-based-on-cooks-distance-in-r-language)
+9. [Cook distance's cut-off value](https://stats.stackexchange.com/questions/87962/cooks-distance-cut-off-value):  In other words, use whichever threshold you like—you are only refitting the model as a check, not as the 'true' version. If you think that other people will be sufficiently concerned about the potential outliers, you could report both model fits.
 
 ### [Measure of Central tendency: mean, median, and mode](http://kokminglee.125mb.com/math/mmmean.html)
 
