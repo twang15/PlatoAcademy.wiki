@@ -57,6 +57,7 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 10. [**Control for variables and residual confounding**](https://stats.stackexchange.com/questions/17336/how-exactly-does-one-control-for-other-variables): a concern in most observational studies - that we have controlled imperfectly, and our answer, while close to right, isn't exact.
 11. [Partialling-out (regress out) w/ an example in R](https://stats.stackexchange.com/questions/17336/how-exactly-does-one-control-for-other-variables)
 12. [Reverse Causality, Residual Confounding](https://sphweb.bumc.bu.edu/otlt/MPH-Modules/BS/BS704-EP713_Confounding-EM/BS704-EP713_Confounding-EM4.html#:~:text=Residual%20confounding%20is%20the%20distortion,or%20analysis%20of%20a%20study.)
+13. [F-test for linear regression](http://facweb.cs.depaul.edu/sjost/csc423/documents/f-test-reg.htm)
 
 ### Interpretation of Linear Regression
 1. [R-squared, P-value, t-value, standard Error](https://dss.princeton.edu/online_help/analysis/interpreting_regression.htm)
