@@ -58,6 +58,9 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 11. [Partialling-out (regress out) w/ an example in R](https://stats.stackexchange.com/questions/17336/how-exactly-does-one-control-for-other-variables)
 12. [Reverse Causality, Residual Confounding](https://sphweb.bumc.bu.edu/otlt/MPH-Modules/BS/BS704-EP713_Confounding-EM/BS704-EP713_Confounding-EM4.html#:~:text=Residual%20confounding%20is%20the%20distortion,or%20analysis%20of%20a%20study.)
 
+### Interpretation of Linear Regression
+1. [R-squared, P-value, t-value, standard Error](https://dss.princeton.edu/online_help/analysis/interpreting_regression.htm)
+2. [Quality of fit: adjusted R², RMSE, Residuals and Residual Normality test, Trend line, p-values](https://www.datacamp.com/community/tutorials/linear-regression-R)
 
 ### [Measure of Central tendency: mean, median, and mode](http://kokminglee.125mb.com/math/mmmean.html)
 
