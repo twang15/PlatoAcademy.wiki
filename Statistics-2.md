@@ -54,6 +54,8 @@ When the population mean X is replaced by its sample mean x and the unknown vari
 7. [Linear regression in R ](https://www.datacamp.com/community/tutorials/linear-regression-R)
 8. [Cook distance, outliers, influential data points](https://stats.stackexchange.com/questions/164099/removing-outliers-based-on-cooks-distance-in-r-language)
 9. [Cook distance's cut-off value](https://stats.stackexchange.com/questions/87962/cooks-distance-cut-off-value):  In other words, use whichever threshold you like—you are only refitting the model as a check, not as the 'true' version. If you think that other people will be sufficiently concerned about the potential outliers, you could report both model fits.
+10. [**Control for variables and residual confounding**](https://stats.stackexchange.com/questions/17336/how-exactly-does-one-control-for-other-variables): a concern in most observational studies - that we have controlled imperfectly, and our answer, while close to right, isn't exact.
+11. Partialling-out (regress out)
 
 ### [Measure of Central tendency: mean, median, and mode](http://kokminglee.125mb.com/math/mmmean.html)
 
