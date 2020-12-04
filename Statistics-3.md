@@ -18,13 +18,16 @@
 6. homogeneity of variances: You can test this assumption in SPSS Statistics using **Levene's test or Bartlett’s test** for homogeneity of variances. If your data fails this assumption, you will need to not only carry out a **Welch ANOVA** instead of a one-way ANOVA.
 
 ### [ANOVA Test in R](http://www.sthda.com/english/wiki/one-way-anova-test-in-r)
-0. T-test: Always use Welch t-test to do paired t-test
+0. T-test: Always use Welch t-test to do paired t-test, [Welch's t-test performs better than Student's t-test whenever sample sizes and variances are unequal between groups, and gives the same result when sample sizes and variances are equal.](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html)
 1. One-way ANOVA Test
 2. TWO-way ANOVA Test
 3. Welch one-way Test: does not require **homogeneity of variance**
 4. Multiple pairwise-comparison between the means of groups: In one-way ANOVA test, a significant p-value indicates that some of the group means are different, but we don’t know which pairs of groups are different. It’s possible to perform multiple pairwise-comparison, to determine if the mean difference between specific pairs of group are statistically significant: **Tukey multiple pairwise-comparison** or **Multiple comparisons using multcomp package**
 5. MANOVA Test: Multivariate Analysis of Variance
 6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
+
+### [Anova group size](https://www.statisticssolutions.com/sample-size-calculation-for-one-way-anovas-in-dissertations-and-theses/#:~:text=Using%20the%20criteria%20above%2C%20the,the%20independent%20samples%20t%2Dtest.)
+the sample size needed for the one-way ANOVA, testing for differences on one independent variable with two groups, is 128, the same as the independent samples t-test. The sample size will vary with the number of groups in the independent variable, but for the independent variable with 3 groups, you will need 156 or approximately 52/group
 
 ### tests of normality
 1. [Q-Q plot](https://www.statisticshowto.com/q-q-plots/)
