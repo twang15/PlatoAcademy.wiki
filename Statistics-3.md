@@ -15,11 +15,21 @@
 3. independence of observations: which means that there is no relationship between the observations in each group or between the groups themselves. This is more of a study design issue than something you can test for, but it is an important assumption of the one-way ANOVA. If your study fails this assumption, you will need to use another statistical test instead of the one-way ANOVA (e.g., a repeated measures design).
 4. no significant outliers
 5. Dependent variable should be approximately normally distributed for each category of the independent variable: Shapiro-Wilk test of normality
-6. homogeneity of variances: You can test this assumption in SPSS Statistics using **Levene's test** for homogeneity of variances. If your data fails this assumption, you will need to not only carry out a **Welch ANOVA** instead of a one-way ANOVA.
+6. homogeneity of variances: You can test this assumption in SPSS Statistics using **Levene's test or Bartlett’s test** for homogeneity of variances. If your data fails this assumption, you will need to not only carry out a **Welch ANOVA** instead of a one-way ANOVA.
+
+### [ANOVA Test in R](http://www.sthda.com/english/wiki/one-way-anova-test-in-r)
+0. T-test: Always use Welch t-test to do paired t-test
+1. One-way ANOVA Test
+2. TWO-way ANOVA Test
+3. Welch one-way Test: does not require **homogeneity of variance**
+4. Multiple pairwise-comparison between the means of groups: In one-way ANOVA test, a significant p-value indicates that some of the group means are different, but we don’t know which pairs of groups are different. It’s possible to perform multiple pairwise-comparison, to determine if the mean difference between specific pairs of group are statistically significant: **Tukey multiple pairwise-comparison** or **Multiple comparisons using multcomp package**
+5. MANOVA Test: Multivariate Analysis of Variance
+6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
 
 ### tests of normality
 1. [Q-Q plot](https://www.statisticshowto.com/q-q-plots/)
 2. [Kolmogorov-Smirnov test](http://webspace.ship.edu/pgmarr/Geo441/Lectures/Lec%205%20-%20Normality%20Testing.pdf), Statistical tests for normality are more precise since actual probabilities are calculated. Tests for normality calculate the probability that the sample was drawn from a normal population. The hypotheses used are: Ho: The sample data are not significantly different than a normal population; Ha: The sample data are significantly different than a normal population.
+3. Shapiro-Wilk normality test
 
 ### z-statistic
 
