@@ -26,6 +26,7 @@
 5. MANOVA Test: Multivariate Analysis of Variance
 6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
 7. **Balanced data** v.s **Unbalanced data**: [If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for one-way ANOVA with balanced design (equal sample size for each group). If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for two-way ANOVA with the balanced design but set typ=3. Type 3 sums of squares (SS) is recommended for an unbalanced design for multifactorial ANOVA.](https://reneshbedre.github.io/blog/anova.html)
+8. [**Unbalanced data**] (https://www.r-bloggers.com/2011/03/anova-%e2%80%93-type-iiiiii-ss-explained/): Anova – Type I/II/III SS explained
 
 ### [ANOVA Test in Python](https://reneshbedre.github.io/blog/anova.html)
 
