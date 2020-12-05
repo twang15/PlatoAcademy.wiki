@@ -19,12 +19,13 @@
 
 ### [ANOVA Test in R](http://www.sthda.com/english/wiki/one-way-anova-test-in-r)
 0. T-test: Always use Welch t-test to do paired t-test, [Welch's t-test performs better than Student's t-test whenever sample sizes and variances are unequal between groups, and gives the same result when sample sizes and variances are equal.](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html)
-1. One-way ANOVA Test
-2. TWO-way ANOVA Test
+1. [One-way ANOVA Test in python](https://reneshbedre.github.io/blog/anova.html)
+2. [TWO-way ANOVA Test in python](https://reneshbedre.github.io/blog/anova.html)
 3. Welch one-way Test: does not require **homogeneity of variance**
-4. Multiple pairwise-comparison between the means of groups: In one-way ANOVA test, a significant p-value indicates that some of the group means are different, but we don’t know which pairs of groups are different. It’s possible to perform multiple pairwise-comparison, to determine if the mean difference between specific pairs of group are statistically significant: **Tukey multiple pairwise-comparison** or **Multiple comparisons using multcomp package**
+4. Multiple pairwise-comparison between the means of groups: In one-way ANOVA test, a significant p-value indicates that some of the group means are different, but we don’t know which pairs of groups are different. It’s possible to perform multiple pairwise-comparison, to determine if the mean difference between specific pairs of group are statistically significant: **Tukey multiple pairwise-comparison** or **Multiple comparisons using multcomp package**, or [**Tukey’s honestly significantly differenced (HSD) **](https://reneshbedre.github.io/blog/anova.html)
 5. MANOVA Test: Multivariate Analysis of Variance
 6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
+7. **Balanced data** v.s **Unbalanced data**: [If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for one-way ANOVA with balanced design (equal sample size for each group). If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for two-way ANOVA with the balanced design but set typ=3. Type 3 sums of squares (SS) is recommended for an unbalanced design for multifactorial ANOVA.](https://reneshbedre.github.io/blog/anova.html)
 
 ### [ANOVA Test in Python](https://reneshbedre.github.io/blog/anova.html)
 
@@ -37,6 +38,7 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 3. Shapiro-Wilk normality test
 
 ### Forest plot
+### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 
 ### z-statistic
 
