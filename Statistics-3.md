@@ -1,8 +1,8 @@
 ### Confidence interval and hypothesis test
 1. [Video: Z-statistics as an example](https://www.youtube.com/watch?v=k1at8VukIbw)
-2. 
 
 ### ANOVA Test
+0. [Video: Anova Test](https://www.youtube.com/watch?v=fFnOD7KBSbw), [Computational Formulas for one-way and two-way Anova](https://userweb.ucs.louisiana.edu/~rmm2440/CompFormulasANOVA.pdf)
 1. Levels of Independent variables (Factors)
 2. [Combinations of factor levels are called **treatments**](https://www.statisticshowto.com/levels-in-statistics/)
 3. [**One-way ANOVA** between groups](https://www.statisticshowto.com/probability-and-statistics/hypothesis-testing/anova/#OneWayANOVA): used when you want to test groups to see if there’s a difference between them. A one way ANOVA is used to compare two means from two independent (unrelated) groups using the F-distribution. The null hypothesis for the test is that the two means are equal. Therefore, a significant result means that the two means are unequal. **A one way ANOVA will tell you that at least two groups were different from each other. But it won’t tell you which groups were different.** If your test returns a significant f-statistic, you may need to run an ad hoc test (like the Least Significant Difference test) to tell you exactly which groups had a difference in means.
@@ -26,6 +26,8 @@
 5. MANOVA Test: Multivariate Analysis of Variance
 6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
 
+### [ANOVA Test in Python](https://reneshbedre.github.io/blog/anova.html)
+
 ### [Anova group size](https://www.statisticssolutions.com/sample-size-calculation-for-one-way-anovas-in-dissertations-and-theses/#:~:text=Using%20the%20criteria%20above%2C%20the,the%20independent%20samples%20t%2Dtest.)
 the sample size needed for the one-way ANOVA, testing for differences on one independent variable with two groups, is 128, the same as the independent samples t-test. The sample size will vary with the number of groups in the independent variable, but for the independent variable with 3 groups, you will need 156 or approximately 52/group
 
@@ -33,6 +35,8 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 1. [Q-Q plot](https://www.statisticshowto.com/q-q-plots/)
 2. [Kolmogorov-Smirnov test](http://webspace.ship.edu/pgmarr/Geo441/Lectures/Lec%205%20-%20Normality%20Testing.pdf), Statistical tests for normality are more precise since actual probabilities are calculated. Tests for normality calculate the probability that the sample was drawn from a normal population. The hypotheses used are: Ho: The sample data are not significantly different than a normal population; Ha: The sample data are significantly different than a normal population.
 3. Shapiro-Wilk normality test
+
+### Forest plot
 
 ### z-statistic
 
