@@ -26,7 +26,7 @@
 5. MANOVA Test: Multivariate Analysis of Variance
 6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
 7. **Balanced data** v.s **Unbalanced data**: [If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for one-way ANOVA with balanced design (equal sample size for each group). If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for two-way ANOVA with the balanced design but set typ=3. Type 3 sums of squares (SS) is recommended for an unbalanced design for multifactorial ANOVA.](https://reneshbedre.github.io/blog/anova.html)
-8. [**Unbalanced data**] (https://www.r-bloggers.com/2011/03/anova-%e2%80%93-type-iiiiii-ss-explained/): Anova – Type I/II/III SS explained
+8. [**Unbalanced data**](https://www.r-bloggers.com/2011/03/anova-%e2%80%93-type-iiiiii-ss-explained/): Anova – Type I/II/III SS explained. [The general advice is to use a Type II sums-of-squares model for unbalanced designs](https://stats.stackexchange.com/questions/345684/which-one-to-choose-type-i-type-ii-or-type-iii-anova). In a Type II model, each observation gets the same weight. In most situations (but not all!) the latter is more defensible.
 
 ### [ANOVA Test in Python](https://reneshbedre.github.io/blog/anova.html)
 
@@ -40,6 +40,7 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
+1. Feature selection, etc
 
 ### z-statistic
 
