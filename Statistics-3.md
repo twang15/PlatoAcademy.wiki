@@ -27,6 +27,7 @@
 6. Non-parametric Alternative to one-way Anova (Kruskall-Wallis Test): a non-parametric alternative to one-way ANOVA, used when ANNOVA assumptions are not met
 7. **Balanced data** v.s **Unbalanced data**: [If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for one-way ANOVA with balanced design (equal sample size for each group). If you have unbalanced (unequal sample size for each group) data, you can perform similar steps as described for two-way ANOVA with the balanced design but set typ=3. Type 3 sums of squares (SS) is recommended for an unbalanced design for multifactorial ANOVA.](https://reneshbedre.github.io/blog/anova.html)
 8. [**Unbalanced data**](https://www.r-bloggers.com/2011/03/anova-%e2%80%93-type-iiiiii-ss-explained/): Anova – Type I/II/III SS explained. [The general advice is to use a Type II sums-of-squares model for unbalanced designs](https://stats.stackexchange.com/questions/345684/which-one-to-choose-type-i-type-ii-or-type-iii-anova). In a Type II model, each observation gets the same weight. In most situations (but not all!) the latter is more defensible.
+9. [Normality test for ANOVA](https://www.theanalysisfactor.com/checking-normality-anova-model/#:~:text=So%20you%20have%20to%20use%20the%20residuals%20to%20check%20normality.&text=So%20you'll%20often%20see,the%20residuals%20are%20normally%20distributed.) **So in ANOVA, you actually have two options for testing normality.**  If there really are many values of Y for each value of X (each group), and there really are only a few groups (say, four or fewer), go ahead and check normality separately for each group. But if you have many groups (a 2x2x3 ANOVA has 12 groups) or if there are few observations per group (it’s hard to check normality on only 20 data points), it’s often easier to just use the residuals and check them all together. If you have a continuous covariate in the model as well, you’ve just lost option one, and residuals are the only way to go. All GLM procedures have an option to save residuals.   Once you do, run the same QQ plots to check normality as you would in regression.
 
 ### [ANOVA Test in Python](https://reneshbedre.github.io/blog/anova.html)
 
@@ -41,6 +42,8 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
+
+### AUC and its confidence interval
 
 ### z-statistic
 
