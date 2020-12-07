@@ -39,6 +39,16 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 2. [Kolmogorov-Smirnov test](http://webspace.ship.edu/pgmarr/Geo441/Lectures/Lec%205%20-%20Normality%20Testing.pdf), Statistical tests for normality are more precise since actual probabilities are calculated. Tests for normality calculate the probability that the sample was drawn from a normal population. The hypotheses used are: Ho: The sample data are not significantly different than a normal population; Ha: The sample data are significantly different than a normal population.
 3. Shapiro-Wilk normality test
 
+
+### [FDR](https://www.statisticshowto.com/false-discovery-rate/)
+1. The false discovery rate (**FDR**) is the expected proportion of type I errors.
+2. **FDR** vs. **Bonferroni correction**: **The FDR approach is used as an alternative to the Bonferroni correction** and controls for a low proportion of false positives, instead of guarding against making any false positive conclusion at all. The result is usually increased statistical power and fewer type I errors.
+3. **FDR In medical testing**: the false discovery rate is when you get a “positive” test result but you don’t actually have the disease. It’s the complement of the Positive Predictive Value(PPV), which tells you the probability of a positive test result being accurate. 
+4. **FDR In Hypothesis testing**: The implications for false discovery in hypothesis testing is that if you repeat a test enough times, you’re going to find an effect, but that effect may not actually exist.
+5. False positive: **Type I error** is another name for incorrectly rejecting the null hypothesis (it is true, but you think it is false); False negative: **Type-II error**, incorrectly accepting the null hypothesis (It is false, but you think it is true). In terms of false positives and false negatives, a positive result corresponds to rejecting the null hypothesis, while a negative result corresponds to failing to reject the null hypothesis; "false" means the conclusion drawn is incorrect. Thus, a type I error is equivalent to a false positive, and a type II error is equivalent to a false negative.
+6. [Multiple Testing Problem / Multiple Comparisons](https://www.statisticshowto.com/multiple-testing-problem/): If you repeat a test enough times, you will always get a number of false positives. **One of the goals of multiple testing is to control the FDR:** the proportion of these erroneous results, **The FDR Approach adjusts the p-value for a series of tests**. 
+7. p-value and q-value: A p-value gives you the probability of a false positive on a single test; **If you’re running hundreds or thousands of tests from small samples (which are common in fields like genomics), you should use q-values**. The False Discovery Rate approach to p-values assigns an adjusted p-value for each test: This is the “q-value.” **Q-values usually result in much smaller numbers of false positives, although this isn’t always the case..**
+
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
