@@ -57,5 +57,7 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 ### AUC and its confidence interval
 
 ### z-statistic
+### Monte Carlo
+http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
 
 ### Parametric v.s Non-parametric Tests
