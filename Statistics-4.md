@@ -2,6 +2,8 @@
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 
+### Hierarchical Clustering and Correlation HeatMap
+
 ### AUC and its confidence interval
 ### Variance Inflation, Correlation Coefficient and Covariance
 ### Independence and Correlation
