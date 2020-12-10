@@ -10,6 +10,7 @@ for a given cutoff (so samples fall beyond the cutoff with probability p) of a g
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 
+### Monte Carlo Simulation
 ### Hierarchical Clustering and Correlation HeatMap
 ### Central Limit Theorem
 ### Big number Theorem
@@ -19,7 +20,7 @@ for a given cutoff (so samples fall beyond the cutoff with probability p) of a g
 ### ANOVA and Regression relationship
 
 ### z-statistic
-### Monte Carlo
+### Monte Carlo Simulation
 http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
 
 ### Parametric v.s Non-parametric Tests
