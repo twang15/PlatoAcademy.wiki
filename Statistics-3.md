@@ -49,15 +49,3 @@ the sample size needed for the one-way ANOVA, testing for differences on one ind
 6. [Multiple Testing Problem / Multiple Comparisons](https://www.statisticshowto.com/multiple-testing-problem/): If you repeat a test enough times, you will always get a number of false positives. **One of the goals of multiple testing is to control the FDR:** the proportion of these erroneous results, **The FDR Approach adjusts the p-value for a series of tests**. 
 7. p-value and q-value: [A p-value gives you the probability of a false positive on a single test; **If you’re running hundreds or thousands of tests from small samples (which are common in fields like genomics), you should use q-values**. The False Discovery Rate approach to p-values assigns an adjusted p-value for each test: This is the “q-value.” **Q-values usually result in much smaller numbers of false positives, although this isn’t always the case..**](https://www.statisticshowto.com/false-discovery-rate/).  [Another way to look at the difference is that a p-value of 0.05 implies that 5% of all tests will result in false positives. An FDR adjusted p-value (or q-value) of 0.05 implies that 5% of significant tests will result in false positives. The latter will result in fewer false positives.](https://www.nonlinear.com/support/progenesis/comet/faq/v2.0/pq-values.aspx). **it is not always the case that q-values will result in less false positives, but what we can say is that they give a far more accurate indication of the level of false positives for a given cut-off value.**
 8. FWER and Bonferroni correction: [Closely related to the FDR is the family-wise error rate (FWER). **The FWER is the probability of making at least one false conclusion (i.e. at least one Type I Error)**. In other words, it is the probability of making any Type I error at all. **The Bonferroni correction controls the FWER, guarding against making one or more false positives**. However, using this correction may be too strict for some fields and may lead to missed findings (Mailman School of Public Health, n.d.)](https://www.statisticshowto.com/false-discovery-rate/)
-
-### Forest plot
-### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
-
-### AUC and its confidence interval
-
-### z-statistic
-### Monte Carlo
-http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-
-### Parametric v.s Non-parametric Tests
