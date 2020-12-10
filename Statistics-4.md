@@ -6,11 +6,16 @@
 ### [Outliers]
 for a given cutoff (so samples fall beyond the cutoff with probability p) of a given distribution, the number of outliers will follow a binomial distribution with parameter p, which can generally be well-approximated by the Poisson distribution with λ = pn. Thus if one takes a normal distribution with cutoff 3 standard deviations from the mean, p is approximately 0.3%, and thus for 1000 trials one can approximate the number of samples whose deviation exceeds 3 sigmas by a Poisson distribution with λ = 3.
 
+### Sampling distribution
+The value of a statistics is a random sample from the statistics' sampling distribution.
+We use mathematical arguments based on a statistic's sampling distribution to make statements about population parameters.
+
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 
-### Monte Carlo Simulation
+### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
+
 ### Hierarchical Clustering and Correlation HeatMap
 ### Central Limit Theorem
 ### Big number Theorem
