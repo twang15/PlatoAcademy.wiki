@@ -11,7 +11,8 @@ for a given cutoff (so samples fall beyond the cutoff with probability p) of a g
 1. Feature selection, etc
 
 ### Hierarchical Clustering and Correlation HeatMap
-
+### Central Limit Theorem
+### Big number Theorem
 ### AUC and its confidence interval
 ### Variance Inflation, Correlation Coefficient and Covariance
 ### Independence and Correlation
