@@ -6,9 +6,12 @@
 ### [Outliers]
 for a given cutoff (so samples fall beyond the cutoff with probability p) of a given distribution, the number of outliers will follow a binomial distribution with parameter p, which can generally be well-approximated by the Poisson distribution with λ = pn. Thus if one takes a normal distribution with cutoff 3 standard deviations from the mean, p is approximately 0.3%, and thus for 1000 trials one can approximate the number of samples whose deviation exceeds 3 sigmas by a Poisson distribution with λ = 3.
 
-### Sampling distribution
-The value of a statistics is a random sample from the statistics' sampling distribution.
+### Population distribution, sample distribution, sampling distribution
+1. The value of a statistics is a random sample from the statistics' sampling distribution.
 We use mathematical arguments based on a statistic's sampling distribution to make statements about population parameters.
+2. sampling distribution: [We have a population of x values whose histogram is the probability distribution of x.  Select a sample of size n from this population and calculate a sample statistic e.g. . **This procedure can be repeated indefinitely and generates a population of values for the sample statistic and the histogram is the sampling distribution of the sample statistics (e.g., sample mean)**.](http://makemeanalyst.com/observational-studies-and-experiments/population-distribution-sample-distribution-and-sampling-distribution/)
+3. [**Every statistic has a sampling distribution**. For example, suppose that instead of the mean, medians were computed for each sample. The infinite number of medians would be called the **sampling distribution of the median**.(http://makemeanalyst.com/observational-studies-and-experiments/population-distribution-sample-distribution-and-sampling-distribution/)
+4. The standard deviation of the sampling distribution of the mean is called the **standard error of the mean**. Similarly, the standard deviation of the sampling distribution of the median is called the **standard error of the median**.
 
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
