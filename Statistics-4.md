@@ -58,15 +58,37 @@ A confounding variable is related both to group membership and to the outcome of
 1. Point Estimate/Confidence Intervals
 2. Hypothesis Test: Student T-test, Welch T-test, Anova, Chi-square, F-test, Parametric/Non-parametric
 ---Classic Machine Learning
+3. Factor Analysis: PCA
 3. Linear Regression/Logistic Regression
 4. Classification/Hierarchical Clustering
 ---Modern Machine Learning
 5. Deep learning: CV, NLP, Time series
 
+
 ### [Standard Error and precision of the estimate](http://makemeanalyst.com/observational-studies-and-experiments/point-estimates/)
 The SE of the statistic provides a measure of the precision of the estimate
 * A larger SE indicates a less precise point estimate
 * A smaller SE indicates a more precise point estimate
+
+### [Confidence Interval calculation and point estimate](https://amsi.org.au/ESA_Senior_Years/SeniorTopic4/4h/4h_2content_11.html)
+1. Confidence Interval: Point Estimate +/- Critical Value x Standard Error
+
+![Formula](https://i1.wp.com/makemeanalyst.com/wp-content/uploads/2017/05/Confidence-Interval-formula.png?zoom=2&resize=367%2C75)
+
+2. confidence coefficients: Z-scores are appropriate confidence coefficients for a confidence interval of the mean when the population standard deviation (σ) is known. The level of confidence determines the z critical value.
+* 99%,                                                                           2.58
+* 95%,                                                                           1.96
+* 90%,                                                                           1.645
+3. Sample Deviation and Population Deviation: The sample standard deviation (s) provides an estimate of the population standard deviation (σ). Since n is large the unknown σ can be replaced by the sample value s.
+
+![CI w/ sample standard deviation](https://i0.wp.com/makemeanalyst.com/wp-content/uploads/2017/05/Confidence-Interval-formula-for-unknown-population-sd.png?zoom=2&resize=315%2C75)
+
+4. The standard error represents the standard deviation associated with the estimate, and roughly 90%/95%/99% of the time the estimate will be within 1.645/2(approximating 1.96)/2.58 standard errors of the parameter.  If the interval spreads out 1.645/2(approximating 1.96)/2.58 standard errors from the point estimate, we can be roughly 90%/95%/99% confident that we have captured the true parameter: point estimate ± 1.645/2(approximating 1.96)/2.58 × SE.
+5. **Margin of error**:  In a confidence interval, z × SE is called the margin of error.
+6. **Conditions for confidence interval for Population mean**: Some conditions need to be satisfied to use the above formula and to build the confidence interval. In fact, since this method is based on CLT it follows the same conditions for CLT.
+* Independence: Sampled observations must be independent; Random sample/random assignment; If sampling without replacement, then needs to be n < 10% of population.
+* Sample size/ skew: Either the population distribution is normal, or if the population distribution is skewed, the sample size is large (rule of thumb: n > 30). **If sample size is less than 30 then we use t-distribution.**
+7. Interpretation of Confidence Interval: Suppose we took many samples and built a confidence interval from each sample using the above equation. Then about 90% of those intervals would contain the actual mean, µ.  This is the correct interpretation of confidence interval. It is incorrect to say that there is a probability of 0.90 that μ is between 11.15 and 12.05. In fact this probability is either 1 or 0 (μ either is or is not in the interval).
 
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
