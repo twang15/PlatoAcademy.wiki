@@ -18,16 +18,20 @@ We use mathematical arguments based on a statistic's sampling distribution to ma
 From observation study, **we can only establish correlation or association between explanatory and response variable.**
 1. Prospective Observational Study: If data is collected throughout the study then it is called prospective study.
 2. Retrospective Observational Study: If an observational study uses it data from past then it is called retrospective study.
+3. [Two types of Observational Study](https://www.iwh.on.ca/what-researchers-mean-by/observational-vs-experimental-studies): **Cohort study**: For research purposes, a cohort is any group of people who are linked in some way. Researchers compare what happens to members of the cohort that have been exposed to a particular variable to what happens to the other members who have not been exposed. **Case control study**: Here researchers identify people with an existing health problem (“cases”) and a similar group without the problem (“controls”) and then compare them with respect to an exposure or exposures.
 
 ### [Confounding variable](http://makemeanalyst.com/observational-studies-and-experiments/)
 A confounding variable is related both to group membership and to the outcome of interest. **It is extraneous variable that affect both the explanatory and response variable and that make it seem like there is a relationship between them.  Its presence makes it hard to establish the outcome as being a direct consequence of group membership.**
 
 ### [Experiment](http://makemeanalyst.com/observational-studies-and-experiments/)
-1. Experiment: **In an experiment investigators apply treatments to experimental units** (people, animals, plots of land, etc.) and then proceed to observe the effect of the treatments on the experimental units.
-2. Randomized Experiment: In a randomized experiment investigators control the assignment of treatments to experimental units using a chance mechanism. In an experiment as researchers randomly assign subjects to various treatments and therefore **it establishes causal connection between explanatory and response variable**.
+1. Experiment: [**In an experiment investigators apply treatments to experimental units** (people, animals, plots of land, etc.) and then proceed to observe the effect of the treatments on the experimental units.](http://makemeanalyst.com/observational-studies-and-experiments/) [Experimental studies are ones where researchers introduce an intervention and study the effects. Experimental studies are usually randomized, meaning the subjects are grouped by chance.](https://www.iwh.on.ca/what-researchers-mean-by/observational-vs-experimental-studies)
+2. Randomized Experiment: [In a randomized experiment investigators control the assignment of treatments to experimental units using a chance mechanism. In an experiment as researchers randomly assign subjects to various treatments and therefore **it establishes causal connection between explanatory and response variable**.](http://makemeanalyst.com/observational-studies-and-experiments/) [**Randomized controlled trial (RCT)**: Eligible people are randomly assigned to one of two or more groups. One group receives the intervention (such as a new drug) while the control group receives nothing or an inactive placebo. The researchers then study what happens to people in each group. **Any difference in outcomes can then be linked to the intervention**.](https://www.iwh.on.ca/what-researchers-mean-by/observational-vs-experimental-studies)
 3. Treatment and control group: In the design of experiments, **treatments are applied to experimental units in the treatment group(s)**. In comparative experiments, members of the complementary group, the **control group, receive either no treatment or a standard treatment**.
+4. Strength and weakness between observational study and Experiment: [If a health problem is a rare condition, **a case control study (which begins with the existing cases)** may be the most efficient  way to identify potential causes. Or, if little is known about how a problem develops over time, a cohort study may be the best design. **The results of observational studies are, by their nature, open to dispute. They run the risk of containing confounding biases.** The RCT is still considered the “gold standard” for producing reliable evidence because little is left to chance. But there’s a growing realization that such research is not perfect, and that many questions simply can’t be studied using this approach. Such research is time-consuming and expensive](https://www.iwh.on.ca/what-researchers-mean-by/observational-vs-experimental-studies)
+5. [Experimental error:  the variation in response among those experimental units exposed to the same treatment](http://makemeanalyst.com/observational-studies-and-experiments/)
+6. [Treatment effect: that variation among experimental units exposed to different treatments](http://makemeanalyst.com/observational-studies-and-experiments/)
 
-### [Three principles of experiment design](http://makemeanalyst.com/observational-studies-and-experiments/)
+### [Three principles in experiment design](http://makemeanalyst.com/observational-studies-and-experiments/)
 1. Control: Compare the treatment of interest to a control group to reduce experimental error by making the experiment more efficient.
 2. Randomize: Randomly assign subject to treatments to ensure that this estimate is statistically valid.
 3. Replicate: Collect a sufficiently large sample or replicate the entire study to provide an estimate of experimental error.
@@ -50,4 +54,7 @@ A confounding variable is related both to group membership and to the outcome of
 ### Monte Carlo Simulation
 http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
 
+### paired T test, unpaired T test, Welch T Test
+### ANOVA
+### Chi-square Test
 ### Parametric v.s Non-parametric Tests
