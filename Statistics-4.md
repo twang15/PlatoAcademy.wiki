@@ -56,7 +56,7 @@ A confounding variable is related both to group membership and to the outcome of
 ---Classic Statistics
 0. Correlation analysis
 1. Point Estimate/Confidence Intervals
-2. Hypothesis Test: Student T-test, Welch T-test, Anova, Chi-square, F-test, Parametric/Non-parametric
+2. Hypothesis Test: Student T-test, Welch T-test, Anova, Chi-square, F-test, Parametric/Non-parametric, FDR
 ---Classic Machine Learning
 3. Factor Analysis: PCA
 3. Linear Regression/Logistic Regression
@@ -90,25 +90,20 @@ The SE of the statistic provides a measure of the precision of the estimate
 * Sample size/ skew: Either the population distribution is normal, or if the population distribution is skewed, the sample size is large (rule of thumb: n > 30). **If sample size is less than 30 then we use t-distribution.**
 7. Interpretation of Confidence Interval: Suppose we took many samples and built a confidence interval from each sample using the above equation. Then about 90% of those intervals would contain the actual mean, µ.  This is the correct interpretation of confidence interval. It is incorrect to say that there is a probability of 0.90 that μ is between 11.15 and 12.05. In fact this probability is either 1 or 0 (μ either is or is not in the interval).
 
-### Forest plot
-### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
-
-### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
-
-### Hierarchical Clustering and Correlation HeatMap
-### Central Limit Theorem
-### Big number Theorem
-### AUC and its confidence interval
-### Variance Inflation, Correlation Coefficient and Covariance
-### Independence and Correlation
-### ANOVA and Regression relationship
-
-### z-statistic
-### Monte Carlo Simulation
-http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-
-### paired T test, unpaired T test, Welch T Test
-### ANOVA
-### Chi-square Test
-### Parametric v.s Non-parametric Tests
+### [Hypothesis Testing](http://makemeanalyst.com/observational-studies-and-experiments/introduction-to-hypothesis-testing/)
+1. The skeptic will not reject the null hypothesis (H0), unless the evidence in favor of the alternative hypothesis (HA) is so strong that she rejects H0 in favor of HA.
+2. **Null Hypothesis** (H0):
+* **Believed to be true unless there is overwhelming evidence to the contrary.**
+* **It is the hypothesis the researcher is trying to disprove.**
+* The hypothesis that states there is no statistical significance between two variables in the hypothesis.
+3. **Alternative Hypothesis** (HA):
+* Inverse of the null hypothesis.
+* Holds true if the null hypothesis is rejected.
+* States that there is a statistical significance between two variables.
+4. Two possible outcomes:
+* Reject H0 and accept HA because of sufficient evidence in the sample in favor or HA;
+* Do not reject H0 because of insufficient evidence to support HA. **Failure to reject H0 does not mean the null hypothesis is true.** There is no formal outcome that says “accept H0.” **It only means that we do not have sufficient evidence to support HA.**
+5. **Hypothesis Testing via CI**: This is quick and dirty approach for hypothesis testing. However, it doesn’t tell us the likelihood of certain outcome under the null hypothesis. In the other words it does not tell us  the p value.
+6. **Hypothesis testing via p-Value**: p-value = P(Observed or more extreme outcome | H0 true) 
+* If the p-value is low (lower than the significance level, α, which is usually 5 %) we say that it would be very unlikely to observe the data if the null hypothesis were true, and hence reject H0.
+* If the p-value is high (higher than α) we say that it is likely (by chance or sampling variability) to observe the data **even if** the null hypothesis were true, and hence do not reject H0.
