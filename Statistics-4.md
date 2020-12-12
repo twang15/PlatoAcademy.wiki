@@ -52,6 +52,22 @@ A confounding variable is related both to group membership and to the outcome of
 
 7. Sampling w/ and W/O replacement: When a population element can be selected more than one time, we are **sampling with replacement**. When a population element can be selected only one time, we are **sampling without replacement**.
 
+### Statistical Inference
+---Classic Statistics
+0. Correlation analysis
+1. Point Estimate/Confidence Intervals
+2. Hypothesis Test: Student T-test, Welch T-test, Anova, Chi-square, F-test, Parametric/Non-parametric
+---Classic Machine Learning
+3. Linear Regression/Logistic Regression
+4. Classification/Hierarchical Clustering
+---Modern Machine Learning
+5. Deep learning: CV, NLP, Time series
+
+### [Standard Error and precision of the estimate](http://makemeanalyst.com/observational-studies-and-experiments/point-estimates/)
+The SE of the statistic provides a measure of the precision of the estimate
+* A larger SE indicates a less precise point estimate
+* A smaller SE indicates a more precise point estimate
+
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
