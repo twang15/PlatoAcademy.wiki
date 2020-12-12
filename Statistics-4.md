@@ -3,7 +3,7 @@
 2. **In finance, kurtosis is used as a measure of financial risk**. A large kurtosis is associated with a high level of risk for an investment because it indicates that there are high probabilities of extremely large and extremely small returns.
 3. **Skewness** essentially measures the symmetry of the distribution, while **kurtosis** determines the heaviness of the distribution tails.
 
-### [Outliers]
+### **Outliers**
 for a given cutoff (so samples fall beyond the cutoff with probability p) of a given distribution, the number of outliers will follow a binomial distribution with parameter p, which can generally be well-approximated by the Poisson distribution with λ = pn. Thus if one takes a normal distribution with cutoff 3 standard deviations from the mean, p is approximately 0.3%, and thus for 1000 trials one can approximate the number of samples whose deviation exceeds 3 sigmas by a Poisson distribution with λ = 3.
 
 ### Population distribution, sample distribution, sampling distribution
@@ -12,6 +12,7 @@ We use mathematical arguments based on a statistic's sampling distribution to ma
 2. sampling distribution: [We have a population of x values whose histogram is the probability distribution of x.  Select a sample of size n from this population and calculate a sample statistic e.g. . **This procedure can be repeated indefinitely and generates a population of values for the sample statistic and the histogram is the sampling distribution of the sample statistics (e.g., sample mean)**.](http://makemeanalyst.com/observational-studies-and-experiments/population-distribution-sample-distribution-and-sampling-distribution/)
 3. [**Every statistic has a sampling distribution**. For example, suppose that instead of the mean, medians were computed for each sample. The infinite number of medians would be called the **sampling distribution of the median**.](http://makemeanalyst.com/observational-studies-and-experiments/population-distribution-sample-distribution-and-sampling-distribution/)
 4. The standard deviation of the sampling distribution of the mean is called the **standard error of the mean**. Similarly, the standard deviation of the sampling distribution of the median is called the **standard error of the median**.
+![population and sample](https://i0.wp.com/makemeanalyst.com/wp-content/uploads/2017/05/Sample-Population-Sampling-Distribution.png?zoom=2&resize=578%2C389)
 
 ### [Observational Study](http://makemeanalyst.com/observational-studies-and-experiments/)
 0. Observational Study: **In an observational study investigators observe subjects and measure variables of interest without assigning treatments to the subjects. The treatment that each subject receives is determined beyond the control of the investigator.** In observational study **researchers collect data in a way that does not directly interfere how the data arise**. It is merely observed.
@@ -35,6 +36,21 @@ A confounding variable is related both to group membership and to the outcome of
 1. Control: Compare the treatment of interest to a control group to reduce experimental error by making the experiment more efficient.
 2. Randomize: Randomly assign subject to treatments to ensure that this estimate is statistically valid.
 3. Replicate: Collect a sufficiently large sample or replicate the entire study to provide an estimate of experimental error.
+
+### [Sampling Method](http://makemeanalyst.com/observational-studies-and-experiments/sample-and-population/)
+1. A sampling method is a procedure for selecting sample elements from a population. 
+2. Sampling bias: Convenience Bias, Non-response sample bias, **Voluntary Response**: occurs when sample consist of people who volunteer to respond because they have strong opinion on the issue. Often, voluntary response samples **oversample** people who have strong opinions and **undersample** people who don’t care much about the topic of the survey. 
+3. Simple Random Sample (SRS): Simple random sampling refers to a sampling method that has the following properties.
+* The population consists of N objects.
+* The sample consists of n objects.
+* All possible samples of n objects are equally likely to occur.
+4. Stratified Sampling: In stratified sampling, we divide the population into homogenous group called strata, then randomly sample from within each stratum.
+5. Cluster sample: we divide the population in clusters or groups. Then randomly sample a few clusters then randomly sample from within these clusters. **Here Sampling error is greater than with random sampling**. **The main difference between Stratified sampling and cluster sampling is clusters may not be homogeneous.**
+6. Simple Random Sample and Random Assignment: If subjects are selected from the population randomly and **each members of population has equal chance to get selected **and the sample is the representative of the entire population then it is called **random sampling**. Therefore the studies result are generalizable for population at large.  **Random assignment** is an aspect of experimental design in which study participants are assigned to the treatment or control group using a random procedure.
+
+![causation and association](https://i2.wp.com/makemeanalyst.com/wp-content/uploads/2017/05/Random-Sample-and-Random-Assignment-2.png?zoom=2&resize=578%2C347)
+
+7. Sampling w/ and W/O replacement: When a population element can be selected more than one time, we are **sampling with replacement**. When a population element can be selected only one time, we are **sampling without replacement**.
 
 ### Forest plot
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
