@@ -32,6 +32,9 @@ If value of |Z| is greater than 2 then we can tell a distribution is unusual or 
 7. RMSE differential analysis (t-test, p-value)
 8. Outlier handling and explanation
 
+### Interpretation of Probability
+1. **Frequentist Interpretation of Probability**: The probability of an outcome is the proportion of times the outcome would occur if we observed the random process an infinite number of times. 
+2. **Bayesian interpretation**: A Bayesian interprets probability as a subjective degree of belief. For same event two separate people may have different viewpoints and so assigned different probabilities to it. This interpretation allows for prior information to be integrated into inferential framework.  Largely popularized by revolutionary advance in computational technology and methods during the last twenty years.
 
 ### P-value and Chi-square test
 Comparisons between two groups were performed by 2-samplet test or Mann–Whitney U test with respect to data distribution in measurement data, and χ2 test in enumeration data
