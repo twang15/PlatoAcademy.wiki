@@ -52,6 +52,30 @@ If value of |Z| is greater than 2 then we can tell a distribution is unusual or 
 6. Data Modeling
 7. Optimize and Repeat
 
+### Variables
+1. **Explanatory variable** is the one that may **cause** or **explain** the differences in the **response variable**
+2. Confounding variable
+* Has an effect on the response variable
+* Is related to the explanatory variable
+* Can’t separate the effect of the confounding and explanatory variables
+
+### Study: observational study v.s Experiment
+Does exercise prevent colds?
+
+1. Observational study: data are observed and collected on each subject, [**NO manipulation of the subjects’ environment occurs**](https://www.csus.edu/indiv/n/norrisa/stat50/observational%20studies%20and%20experiments.pdf)
+* randomly select a sample of subjects
+* Record data for each subject on amount of exercise and number of colds last year.
+* Compare the groups using statistical test
+2. Randomized Experiment: Manipulate the subjects’ environment, then Measure the response variable
+* Obtain a group of study participants (often volunteers)
+* Manipulate: randomly assign the participants to the treatment (exercise) and control groups (no exercise).
+* After a set amount of time, record amount of exercise and the number of colds for each person
+* Compare the groups using statistical test
+3. **An observational study may reveal correlation between two variables, but only a randomized experiment can prove cause‐and‐effect**
+* Confounding may be present in observational studies
+* **Random assignment to treatment and control groups in an experiment helps equalize the groups with respect to any confounding variables so any difference in the response is attributable to the explanatory variable**
+4. ![Principles of Experiments](https://github.com/twang15/PlatoAcademy/blob/master/Figures/experiment_principles.pdf)
+
 ### [R and Python Tutorial](http://makemeanalyst.com/r-programming/overview-of-r/)
 
 ### P-value and Chi-square test
