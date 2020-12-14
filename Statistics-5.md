@@ -36,6 +36,24 @@ If value of |Z| is greater than 2 then we can tell a distribution is unusual or 
 1. **Frequentist Interpretation of Probability**: The probability of an outcome is the proportion of times the outcome would occur if we observed the random process an infinite number of times. 
 2. **Bayesian interpretation**: A Bayesian interprets probability as a subjective degree of belief. For same event two separate people may have different viewpoints and so assigned different probabilities to it. This interpretation allows for prior information to be integrated into inferential framework.  Largely popularized by revolutionary advance in computational technology and methods during the last twenty years.
 
+### [Plots](http://makemeanalyst.com/statistics-with-r/data-basics-plotting/)
+1. Boxplot: [To visualize the relationship between a numerical and categorical variable, we can use a boxplot.](http://makemeanalyst.com/statistics-with-r/data-basics-plotting/); we can use a single boxplot as an alternative to a histogram for visualizing a single numerical variable.
+2. Histogram: When visualizing a single numerical variable, a histogram will be our go-to tool, which can be created in R using the hist() function
+3. Barplot: A barplot can provide a visual summary of a categorical variable, or a numeric variable with a finite number of values, like a ranking from 1 to 10.
+4. Scatterplot: To visualize the relationship between two numeric variables we will use a scatterplot. 
+
+### [Statistics as a research tool](http://makemeanalyst.com/basic-statistics-for-data-analysis/)
+**Statistical methods are mainly useful to ensure that your data are interpreted correctly. And that apparent relationships are really “significant” or meaningful and it is not simply happen by chance.** Actually,  the statistical analysis helps to find meaning to the meaningless numbers.
+1. Decide on the objectives or Pose a Question
+2. What to Measure and How to Measures
+3. Data Collection
+4. Data Cleaning
+5. Summarizing and Visualizing Data
+6. Data Modeling
+7. Optimize and Repeat
+
+### [R and Python Tutorial](http://makemeanalyst.com/r-programming/overview-of-r/)
+
 ### P-value and Chi-square test
 Comparisons between two groups were performed by 2-samplet test or Mann–Whitney U test with respect to data distribution in measurement data, and χ2 test in enumeration data
 
