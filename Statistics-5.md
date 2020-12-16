@@ -74,25 +74,53 @@ Does exercise prevent colds?
 3. **An observational study may reveal correlation between two variables, but only a randomized experiment can prove cause‐and‐effect**
 * Confounding may be present in observational studies
 * **Random assignment to treatment and control groups in an experiment helps equalize the groups with respect to any confounding variables so any difference in the response is attributable to the explanatory variable**
-4. ![Principles of Experiments](https://github.com/twang15/PlatoAcademy/blob/master/Figures/experiment_principles.pdf)
+4. [**Principles of Experiments**](https://github.com/twang15/PlatoAcademy/blob/master/Figures/experiment_principles.pdf)
+
+### [Central Limit Theorem](https://github.com/twang15/PlatoAcademy/issues/3)
+### [Big number Theorem](https://github.com/twang15/PlatoAcademy/issues/4)
 
 ### [R and Python Tutorial](http://makemeanalyst.com/r-programming/overview-of-r/)
 
-### P-value and Chi-square test
+### [Chi-square test of Independence and P-value](https://www.spss-tutorials.com/chi-square-independence-test/)
+1. The null hypothesis for a **chi-square independence test** is that **two categorical variables are independent in some population**.
+2. independence means that one variable doesn't “say anything” about another variable. **Independence means that the relative frequencies of one variable are identical over all levels of some other variable.**
+3. Chi-Square Test Assumptions: if these assumptions hold, our χ2 test statistic follows a χ2 distribution.
+* **independent observations**: This usually -not always- holds if each observation holds a unique person or other statistical unit.
+* sample size: For a 2 by 2 table, all expected frequencies > 5; For a larger table, all expected frequencies > 1 and no more than 20% of all cells may have expected frequencies < 5
+4. **Assumption, hypothesis, conclusion and interpretation** (summarized by Tao): The conclusion of Hypothesis test is drawn for the population but based on evidence from sampling distribution. The assumptions for a test must be verified to be true; under these assumptions, if the null hypothesis (about the property of the population) is true, then the sampling distribution of χ2 test statistics follows a χ2 distribution and should appear with large probability. If the probability of χ2 test statistics is tiny, it means that the observed sample shows up by chance and evidence from sampling distribution refutes the null hypothesis. [A p-value close to zero means that our variables are very unlikely to be completely unassociated in some population. However, this does not mean the variables are strongly associated; a weak association in a large sample size may also result in p = 0.000.](https://www.spss-tutorials.com/cramers-v-what-and-why/)
+5. Effect size: the strength of the association
+* If at least one nominal variable is involved, that'll usually be [**Cramér’s V**](https://www.spss-tutorials.com/cramers-v-what-and-why/) (a sort of Pearson correlation for categorical variables)
+* If both variables had been ordinal, **Kendall’s tau or a Spearman correlation** would have been suitable as well.
+* For two metric variables, a Pearson correlation is the preferred measure.
+* If both variables are dichotomous (resulting in a 2 by 2 table) use a phi coefficient, which is simply a Pearson correlation computed on dichotomous variables.
+
+
+### [One-sample Chi-square test](https://www.spss-tutorials.com/spss-one-sample-chi-square-test/): used to test whether a single categorical variable follows a hypothesized population distribution.
+1. Assumptions:
+* independent observations
+* none of the expected frequencies are < 5;
+2. [Example 1](https://zhuanlan.zhihu.com/p/165395306)
+
+### Mann–Whitney U test
+### Fisher’s exact test
+### Paired-t test v.s Unpaired-t test
+### Chi-square test goodness of fit
+### [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
+
 Comparisons between two groups were performed by 2-samplet test or Mann–Whitney U test with respect to data distribution in measurement data, and χ2 test in enumeration data
 
 ### P-value and Non parametric test
-
 ### Forest plot
+### Hierarchical Clustering and Correlation HeatMap
+### AUC and its confidence interval
+
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 
 ### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
 
-### Hierarchical Clustering and Correlation HeatMap
-### Central Limit Theorem
-### Big number Theorem
-### AUC and its confidence interval
+
+
 ### Variance Inflation, Correlation Coefficient and Covariance
 ### Independence and Correlation
 ### ANOVA and Regression relationship
