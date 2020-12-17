@@ -1,3 +1,23 @@
+### [Paired t-test vs. Unpaired t-test](https://www.technologynetworks.com/informatics/articles/paired-vs-unpaired-t-test-differences-assumptions-and-hypotheses-330826)
+0. This is just for a knowledge per se; in practice, [**Always use Welch's t-test instead of Student's t-test**](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html). Paper: Why psychologists should by default use Welch’s t-test instead of Student’s t-test.
+1. **Two-sample t-tests** are statistical tests used to compare the means of two populations. Also known as **Student’s t-tests**, their results are used to determine if there is **a significant difference between the mean of two samples** that is unlikely to be due to sampling error or random chance.
+2. **A paired t-test** (also known as a **dependent or correlated t-test**) is a statistical test that compares the averages/means and standard deviations of two related groups to determine if there is a significant difference between the two groups. **Paired t-tests are considered more powerful than unpaired t-tests** because using the same participants or item eliminates variation between the samples that could be caused by anything other than what’s being tested.
+3. assumptions of a paired t-test:
+* The dependent variable is normally distributed
+* The observations are sampled independently
+* The dependent variable is measured on an incremental level, such as ratios or intervals.
+* The independent variables must consist of two related groups or matched pairs.
+4. **Paired t-test**s are used when **the same item or group is tested twice**, which is known as a repeated measures t-test.
+5. **An unpaired t-test** (also known as an **independent t-test**) is a statistical procedure that compares the averages/means of two independent or unrelated groups to determine if there is a significant difference between the two.
+6. Assumption of unpaired t-test:
+* The dependent variable is normally distributed
+* The observations are sampled independently
+* The dependent variable is measured on an incremental level, such as ratios or intervals.
+* The variance of data is the same between groups, meaning that they have the same standard deviation. (Implied in paired t-test, need to be tested with anova? In the case of unequal variances, a **Welch’s test** should be used.) [***Welch's t-test performs better than Student's t-test whenever sample sizes and variances are unequal between groups, and gives the same result when sample sizes and variances are equal***.](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html)
+* **The independent variables must consist of two independent groups**.
+7. **An unpaired t-test is used to compare the mean between two independent groups**. You use an unpaired t-test when you are comparing two separate groups with equal variance.
+
+
 ### [Parametric Test and Non-parametric test](https://www.healthknowledge.org.uk/public-health-textbook/research-methods/1b-statistical-methods/parametric-nonparametric-tests)
 1. **Parametric tests** are those that make assumptions about the parameters of the population distribution from which the sample is drawn. This is often the assumption that the population data are normally distributed.
 2. **Non-parametric tests** are “distribution-free” and, as such, can be used for non-Normal variables. For Parametric test, first check their assumptions. If any of them does not hold, find a non-parametric equivalent.
