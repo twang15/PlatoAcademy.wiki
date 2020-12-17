@@ -93,43 +93,11 @@ Does exercise prevent colds?
 * If both variables had been ordinal, **Kendall’s tau or a Spearman correlation** would have been suitable as well.
 * For two metric variables, a Pearson correlation is the preferred measure.
 * If both variables are dichotomous (resulting in a 2 by 2 table) use a phi coefficient, which is simply a Pearson correlation computed on dichotomous variables.
-
+6. [Yates correction](https://imaging.mrc-cbu.cam.ac.uk/statswiki/FAQ/yates) is conservative and should be avoided.
+* https://pubmed.ncbi.nlm.nih.gov/2362976/
 
 ### [One-sample Chi-square test](https://www.spss-tutorials.com/spss-one-sample-chi-square-test/): used to test whether a single categorical variable follows a hypothesized population distribution.
 1. Assumptions:
 * independent observations
 * none of the expected frequencies are < 5;
 2. [Example 1](https://zhuanlan.zhihu.com/p/165395306)
-
-### Mann–Whitney U test
-### Fisher’s exact test
-### Paired-t test v.s Unpaired-t test
-### Chi-square test goodness of fit
-### [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
-
-Comparisons between two groups were performed by 2-samplet test or Mann–Whitney U test with respect to data distribution in measurement data, and χ2 test in enumeration data
-
-### P-value and Non parametric test
-### Forest plot
-### Hierarchical Clustering and Correlation HeatMap
-### AUC and its confidence interval
-
-### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
-
-### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
-
-
-
-### Variance Inflation, Correlation Coefficient and Covariance
-### Independence and Correlation
-### ANOVA and Regression relationship
-
-### z-statistic
-### Monte Carlo Simulation
-http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-
-### paired T test, unpaired T test, Welch T Test
-### ANOVA
-### Chi-square Test
-### Parametric v.s Non-parametric Tests
