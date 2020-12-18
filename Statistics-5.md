@@ -82,6 +82,7 @@ Does exercise prevent colds?
 ### [R and Python Tutorial](http://makemeanalyst.com/r-programming/overview-of-r/)
 
 ### [Chi-square test of Independence and P-value](https://www.spss-tutorials.com/chi-square-independence-test/)
+0. [Alias: Chi-Square Test of Association](https://libguides.library.kent.edu/SPSS/ChiSquare)
 1. The null hypothesis for a **chi-square independence test** is that **two categorical variables are independent in some population**.
 2. independence means that one variable doesn't “say anything” about another variable. **Independence means that the relative frequencies of one variable are identical over all levels of some other variable.**
 3. Chi-Square Test Assumptions: if these assumptions hold, our χ2 test statistic follows a χ2 distribution.
@@ -95,6 +96,30 @@ Does exercise prevent colds?
 * If both variables are dichotomous (resulting in a 2 by 2 table) use a phi coefficient, which is simply a Pearson correlation computed on dichotomous variables.
 6. [Yates correction](https://imaging.mrc-cbu.cam.ac.uk/statswiki/FAQ/yates) is conservative and should be avoided.
 * https://pubmed.ncbi.nlm.nih.gov/2362976/
+### [Chi-square test of Independence 2](https://libguides.library.kent.edu/SPSS/ChiSquare)
+1. [The Chi-Square Test of Independence determines whether there is an **association** between categorical variables (i.e., whether the variables are **independent or related**). It is a **nonparametric** test.](https://libguides.library.kent.edu/SPSS/ChiSquare)
+2. This test utilizes a contingency table to analyze the data. A contingency table (also known as a **cross-tabulation, crosstab, or two-way table**) is an arrangement in which data is classified according to two categorical variables. The categories for one variable appear in the rows, and the categories for the other variable appear in columns. Each variable must have two or more categories. Each cell reflects the total count of cases for a specific pair of categories.
+3. Limitations:
+* The Chi-Square Test of Independence can only compare categorical variables. It cannot make comparisons between continuous variables or between categorical and continuous variables.
+* The Chi-Square Test of Independence only assesses associations (independence or not. Tao: If not independent, prediction can be made via Bayesian Theorem) between categorical variables, and can not provide any inferences about causation.
+* If your categorical variables represent "pre-test" and "post-test" observations, then the chi-square test of independence is not appropriate. This is because the assumption of the independence of observations is violated. In this situation, **McNemar's Test** is appropriate.
+4. Assumptions:
+* Two categorical variables.
+* Two or more categories (groups) for each variable.
+* Independence of observations.
+* * There is no relationship between the subjects in each group.
+* * The categorical variables are not "paired" in any way (e.g. pre-test/post-test observations).
+* Relatively large sample size.
+* * Expected frequencies for each cell are at least 1.
+* * Expected frequencies should be at least 5 for the majority (80%) of the cells.
+5. Hypothesis:
+* H0: "[Variable 1] is independent of [Variable 2]"
+* H1: "[Variable 1] is not independent of [Variable 2]"
+
+OR
+
+* H0: "[Variable 1] is not associated with [Variable 2]"
+* H1: "[Variable 1] is associated with [Variable 2]"
 
 ### [One-sample Chi-square test](https://www.spss-tutorials.com/spss-one-sample-chi-square-test/): used to test whether a single categorical variable follows a hypothesized population distribution.
 1. Assumptions:
