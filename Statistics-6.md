@@ -120,6 +120,17 @@ e. There are a number of more advanced techniques, such as **Poisson regression*
 * [If to be a test of medians, the distributions of values for both the groups have to be of similar shape and spread.](https://www.marsja.se/how-to-perform-mann-whitney-u-test-in-python-with-scipy-and-pingouin/) (see 5 for more information)
 5. Interpretation: [If the two distributions have a **different shape**, the Mann-Whitney U test is used to determine whether there are differences in the distributions of your two groups. However, if the two distributions are the **same shape**, the Mann-Whitney U test is used to determine whether there are differences in the medians of your two groups.](https://statistics.laerd.com/statistical-guides/mann-whitney-u-test-assumptions.php). The latter case is usually used as an alternative to the unpaired (aka independent-samples) t-test (i.e., both would then use a measure of central tendency: the 'mean' for the independent-samples t-test and the 'median' for the Mann-Whitney U test).
 
+### **More information about paired t-test and welch t-test**: correlation and confidence Interval for 2-sample paired or welch t-test
+Derived by Tao on the examples from above tutorials of paired t-test and welch t-test
+0. p-value of paired t-test or welch t-test only says whether the means of the two group variables are significant different from 0. **If test result is significant, a **point estimate** and **confidence interval** offers more details how the means of the two groups differ.** 
+1. [**Correlation measure how strongly the two variables are associated with one another,** especially when the variables being compared are pre-test/post-test measures](https://libguides.library.kent.edu/SPSS/PairedSamplestTest)
+2. p-value of correlation test only shows whether the correlation coefficient significantly differs from 0, while the coefficient itself shows the direction and strength of the correlation.
+
+### Variance and data spread on plot
+[If the variances were indeed equal, we would expect the total length of the boxplots to be about the same for both groups.](https://libguides.library.kent.edu/SPSS/IndependentTTest)
+
+### 
+
 
 ### Fisher’s exact test
 ### correlation vs. independence
