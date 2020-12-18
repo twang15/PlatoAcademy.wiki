@@ -120,50 +120,61 @@ e. There are a number of more advanced techniques, such as **Poisson regression*
 * [If to be a test of medians, the distributions of values for both the groups have to be of similar shape and spread.](https://www.marsja.se/how-to-perform-mann-whitney-u-test-in-python-with-scipy-and-pingouin/) (see 5 for more information)
 5. Interpretation: [If the two distributions have a **different shape**, the Mann-Whitney U test is used to determine whether there are differences in the distributions of your two groups. However, if the two distributions are the **same shape**, the Mann-Whitney U test is used to determine whether there are differences in the medians of your two groups.](https://statistics.laerd.com/statistical-guides/mann-whitney-u-test-assumptions.php). The latter case is usually used as an alternative to the unpaired (aka independent-samples) t-test (i.e., both would then use a measure of central tendency: the 'mean' for the independent-samples t-test and the 'median' for the Mann-Whitney U test).
 
-### **More information about paired t-test and welch t-test**: correlation and confidence Interval for 2-sample paired or welch t-test
+### Correlation and confidence Interval for 2-sample paired or welch t-test
 Derived by Tao on the examples from above tutorials of paired t-test and welch t-test
-0. p-value of paired t-test or welch t-test only says whether the means of the two group variables are significant different from 0. **If test result is significant, a **point estimate** and **confidence interval** offers more details how the means of the two groups differ.** 
-1. [**Correlation measure how strongly the two variables are associated with one another,** especially when the variables being compared are pre-test/post-test measures](https://libguides.library.kent.edu/SPSS/PairedSamplestTest)
-2. p-value of correlation test only shows whether the correlation coefficient significantly differs from 0, while the coefficient itself shows the direction and strength of the correlation.
+0. They provide more information about paired t-test and welch t-test.
+1. p-value of paired t-test or welch t-test only says whether the means of the two group variables are significant different from 0. **If test result is significant, a **point estimate** and **confidence interval** offers more details how the means of the two groups differ.** 
+2. [**Correlation measure how strongly the two variables are associated with one another,** especially when the variables being compared are pre-test/post-test measures](https://libguides.library.kent.edu/SPSS/PairedSamplestTest)
+3. p-value of correlation test only shows whether the correlation coefficient significantly differs from 0, while the coefficient itself shows the direction and strength of the correlation.
 
 ### Variance and data spread on plot
 [If the variances were indeed equal, we would expect the total length of the boxplots to be about the same for both groups.](https://libguides.library.kent.edu/SPSS/IndependentTTest)
 
-### 
+### [Pearson correlation](https://libguides.library.kent.edu/SPSS/PearsonCorr)
+1. Pearson Correlation evaluates whether there is statistical evidence for a linear relationship among the same pairs of variables in the population, represented by a population correlation coefficient, ρ (“rho”). **The Pearson Correlation is a parametric measure**.
+2. Aliases: 
+* Pearson’s correlation
+* Pearson product-moment correlation (PPMC)
+3. Bivariate Pearson correlation indicates the following:
+* Whether a statistically significant linear relationship exists between two continuous variables
+* The strength of a linear relationship (i.e., how close the relationship is to being a perfectly straight line)
+* The direction of a linear relationship (increasing or decreasing)
+4. Limitations:
+* The bivariate Pearson Correlation **cannot address non-linear relationships or relationships among categorical variables.** 
+* **Evaluate Linear association but no causation**: The bivariate Pearson Correlation only reveals associations among continuous variables. The bivariate Pearson Correlation does not provide any inferences about causation, no matter how large the correlation coefficient is. Pearson correlation is only capable of detecting linear associations, **so it is possible to have a pair of variables with a strong nonlinear relationship and a small Pearson correlation coefficient.** It is good practice to create scatterplots of your variables to corroborate your correlation coefficients.
+5. Assumptions:
+* Two or more continuous variables (i.e., interval or ratio level)
+* Independent cases (i.e., independence of observations)
+* * There is no relationship between the values of variables between cases. This means that:
+* * * the values for all variables across cases are unrelated
+* * * for any case, the value for any variable cannot influence the value of any variable for other cases
+* * * no case can influence another case on any variable
+* * The biviariate Pearson correlation coefficient and corresponding significance test are not robust when independence is violated.
+* Bivariate normality
+* * Each pair of variables is bivariately normally distributed
+* * Each pair of variables is bivariately normally distributed at all levels of the other variable(s)
+* * This assumption ensures that the variables are linearly related; violations of this assumption may indicate that non-linear relationships among variables exist. Linearity can be assessed visually using a scatterplot of the data.
+* Random sample of data from the population
+* No outliers 
+6. Hypothesis of Two-tailed significance test:
+H0: ρ = 0 ("the population correlation coefficient is 0; there is no association")
+H1: ρ ≠ 0 ("the population correlation coefficient is not 0; a nonzero correlation could exist"). Strength is revealed by coefficient.
+7. Correlation can take on any value in the range [-1, 1]
+* -1 : perfectly negative linear relationship
+*  0 : no relationship
+* +1  : perfectly positive linear relationship
+8. The strength/magnitude can be assessed by these general guidelines [1] (which may vary by discipline):
+* .1 < | r | < .3 … small / weak correlation
+* .3 < | r | < .5 … medium / moderate correlation
+* .5 < | r | ……… large / strong correlation
+9. Example of report:
+* **Existence of Linearity**: Weight and height have a **statistically significant linear relationship** (r=.513, p < .001).
+* **Direction**: The direction of the relationship is positive (i.e., height and weight are positively correlated), meaning that these variables tend to increase together (i.e., greater height is associated with greater weight).
+* **The magnitude, or strength**: of the association is approximately moderate (.3 < | r | < .5).
 
-
-### Fisher’s exact test
-### correlation vs. independence
-
-### Bayesian Neural Network
-
-
-
-### Chi-square test goodness of fit
-### [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
-
-Comparisons between two groups were performed by 2-samplet test or Mann–Whitney U test with respect to data distribution in measurement data, and χ2 test in enumeration data
-
-### P-value and Non parametric test
-### Forest plot
-### Hierarchical Clustering and Correlation HeatMap
-### AUC and its confidence interval
-
-### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
-2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
-
-### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
-
-### Variance Inflation, Correlation Coefficient and Covariance
-### Independence and Correlation
-### ANOVA and Regression relationship
-
-### z-statistic
-### Monte Carlo Simulation
-http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-
-### paired T test, unpaired T test, Welch T Test
-### ANOVA
-### Chi-square Test
-### Parametric v.s Non-parametric Tests
+### Plots to help
+1. For linear correlation, **scatter plot** is the fast way to see it graphically.
+2. For central tendency:
+* paired t-test, box plot, or violin plot, **swarm plot **(better than box plot)
+* welch t-test, box plot, or violin plot, **swarm plot**
+* Mann Whitney U test, **histogram** (approximate shape of population)
