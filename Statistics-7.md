@@ -68,17 +68,49 @@
 8. Test Statistic: [F and calculation formula](https://libguides.library.kent.edu/SPSS/OneWayANOVA)
 
 ### [Descriptive statistics for continuous variables](https://libguides.library.kent.edu/SPSS/ExploringData)
-* How many observations were there? How many cases had missing values? (N valid; N missing)
-* Where is the "center" of the data? (Mean, median)
-* Where are the "benchmarks" of the data? (Quartiles, percentiles)
-* How spread out is the data? (Standard deviation/variance)
-* What are the extremes of the data? (Minimum, maximum; Outliers)
-* What is the "shape" of the distribution? Is it symmetric or asymmetric? Are the values mostly clustered about the mean, or are there many values in the "tails" of the distribution? (Skewness, kurtosis)
+1. Descriptive statistics
+* * How many observations were there? How many cases had missing values? (N valid; N missing)
+* * Where is the "center" of the data? (Mean, median)
+* * Where are the "benchmarks" of the data? (Quartiles, percentiles)
+* * How spread out is the data? (Standard deviation/variance)
+* * What are the extremes of the data? (Minimum, maximum; Outliers)
+* * What is the "shape" of the distribution? Is it symmetric or asymmetric? Are the values mostly clustered about the mean, or are there many values in the "tails" of the distribution? (Skewness, kurtosis)
+2. [Test of Normality](https://libguides.library.kent.edu/SPSS/Explore)
+* **Kolmogorov-Smirnov (K-S)** is a **nonparametric** test. It technically can be used to test if the data come from a known, specific distribution (not just the normal distribution). Its **null hypothesis** is that the data come from the specified distribution; the alternative hypothesis is that the data do not come from the specified distribution.
+* **Shapiro-Wilk is a parametric test**. Its null hypothesis is that the sample was drawn from a normal distribution; its alternative hypothesis is that the sample was not drawn from a normal distribution.
+3. Interpretation of p-value: To emphasize, a sufficiently small p-value **implies**,** but does not prove**, that the data is not normally distributed. Conversely, a large p-value **does not prove** that the data is normally distributed. It only tells us that there's not enough evidence to convince us that the data is non-normal.
+4. **In general, you should never rely on the results of these hypothesis tests alone; you should always use other sources (especially graphs) to support or refute a claim of normality.** You should also consider your sample size and any scientific background about your problem that is relevant. Keep in mind that the Shapiro-Wilk test is very sensitive to even trivial deviations in normality when the sample size is large. That is, if your sample size is very large, it is quite possible that the Shapiro-Wilk test may come back significant, even if the deviations from normality are very small.
+5. Plots to help:
+* **Normal Q-Q** (or Quantile-Quantile) Plot compares the observed quantiles of the data (depicted as dots/circles) with the quantiles that we would expect to see if the data were normally distributed (depicted as a solid line). If the data is approximately normally distributed, the points will be on or close to the line. When looking at a Q-Q plot, you should look for points that stray far from the line of expected values, as well as trends in the observed values.
+* **Boxplots** will give you a better look at outliers and the location of your quantiles; 
+* **histograms** allow you to easily visualize the distribution of your data. Both tools can help you decide if there are departures from normality in your data, and if they are severe enough to warrant concern.
+6. **z-score** is simply an observation that has been centered about its mean and scaled to its standard deviation. The end result is a standardized version of the variable, whose units are now in terms of "standard deviation units". (A Z score of 1 means that it is one standard deviation above the mean; a Z score of -1 means that it is one standard deviation below the mean.)
+7. Example:
+* ![QQ plot](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_explore_normality_q-q-plot-example.PNG)
+* ![Box plot grouped by levels of the factor](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_v23_explore_boxplots_dependents-together_2-numeric_1-factor.png)
+* ![Histogram with Normal Overlay](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_frequencies_continuous_example_histogram_normal-overlay-1.PNG)
+* ![no layer](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_compare-means_example-1_report.PNG)
+* ![one layer](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_compare-means_example-2_report.PNG)
+* ![two layers](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_compare-means_example-3_report.PNG)
 
 ### [Descriptive statistics for categorical variables](https://libguides.library.kent.edu/SPSS/ExploringData)
-* How many cases were in each category? (Counts)
-* What proportion of the cases were in each category? (Percentage, valid percent, cumulative percent)
-* What was the most frequently occurring category (i.e., the category with the most observations)? (Mode)
+1. Questions
+* * How many cases were in each category? (Counts)
+* * What proportion of the cases were in each category? (Percentage, valid percent, cumulative percent)
+* * What was the most frequently occurring category (i.e., the category with the most observations)? (Mode)
+2. Plots
+* To describe a **single categorical variable**, we use frequency tables.
+* * ![Frequency table](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_frequencies_categorical_example_table.PNG)
+* * ![bar chart](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_frequencies_categorical_example_bar-chart.PNG)
+* [To describe the relationship between **two categorical variables**](https://libguides.library.kent.edu/SPSS/Crosstabs), we use a special type of table called a cross-tabulation (or "crosstab" for short or Two-way table or Contingency table)
+* * ![Square table](https://lgimages.s3.amazonaws.com/data/imagemanager/68594/spss_crosstabs_genderalcohol_opt.png)
+* * ![Long table](https://lgimages.s3.amazonaws.com/data/imagemanager/68594/spss_crosstabs_classgender_opt.png)
+* * ![wide table](https://lgimages.s3.amazonaws.com/data/imagemanager/68594/spss_crosstabs_gendersmoke_opt.png)
+* * ![simple](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_crosstabs_example-1_crosstabulation.PNG)
+* * ![CROSSTABS WITH LAYER VARIABLE](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_crosstabs_example-3_results.PNG)
+
+
+### 
 
 ### Mutual exclusion, correlation, independence
 
