@@ -50,11 +50,13 @@
 * * When this assumption is violated and the sample sizes for each group differ, the p value is not trustworthy. However, the Independent Samples t Test output also includes an approximate t statistic that is not based on assuming equal population variances. This alternative statistic, called the **Welch t Test statistic, may be used when equal variances among populations cannot be assumed**. The Welch t Test is also known an **Unequal Variance t Test** or **Separate Variances t Test**.
 * No outliers
 4. Always Use Welch t-test w/o assumption of Homogeneity of variances but w/ normality (normal distribution of dependent variable); when normality does not hold, use Mann-Whitney U Test (assure the shape of dependent variables are the same by plot).
-5. Practices in python:
-* [Unpaired Two sample t-test](https://www.statology.org/two-sample-t-test-python/), Welch t-test w/o Homogeneity of variances but w/ normality
-* [Mann Whitney Two sample t-test](https://www.statology.org/mann-whitney-u-test-python/), non-parametric but w/ same shape (inspect by plot)
-* [Paired Two sample t-test](https://www.statology.org/paired-samples-t-test-python/)
+5. **T-test Practices in python:**
 * [one sample t-test](https://www.statology.org/one-sample-t-test-python/)
+* [Paired Two sample t-test](https://www.statology.org/paired-samples-t-test-python/)
+* [Wilcoxon signed-Rank Test](https://www.statology.org/wilcoxon-signed-rank-test-python/), **The Wilcoxon Signed-Rank Test is the non-parametric version of the paired samples t-test**. It is used to test whether or not there is a significant difference between two population means when the distribution of the differences between the two samples cannot be assumed to be normal.
+* [Unpaired Two sample t-test](https://www.statology.org/two-sample-t-test-python/), Welch t-test w/o Homogeneity of variances but w/ normality
+* [Mann Whitney Two sample t-test](https://www.statology.org/mann-whitney-u-test-python/), i.e, **Mann Whitney U Test or Wilcoxon Rank-sum Test**, non-parametric but w/ same shape (inspect by plot)
+
 
 ### [Paired t-test vs. Unpaired t-test](https://www.technologynetworks.com/informatics/articles/paired-vs-unpaired-t-test-differences-assumptions-and-hypotheses-330826)
 0. As for unpaired t-test, this is just for a knowledge per se; in practice, [**Always use Welch's t-test instead of Student's t-test**](http://daniellakens.blogspot.com/2015/01/always-use-welchs-t-test-instead-of.html). Paper: Why psychologists should by default use Welch’s t-test instead of Student’s t-test.
