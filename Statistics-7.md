@@ -89,7 +89,6 @@
 * ![QQ plot](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_explore_normality_q-q-plot-example.PNG)
 * ![Box plot grouped by levels of the factor](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_v23_explore_boxplots_dependents-together_2-numeric_1-factor.png)
 * ![Histogram with Normal Overlay](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_frequencies_continuous_example_histogram_normal-overlay-1.PNG)
-* ![no layer](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_compare-means_example-1_report.PNG)
 * ![one layer](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_compare-means_example-2_report.PNG)
 * ![two layers](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_compare-means_example-3_report.PNG)
 
@@ -109,25 +108,13 @@
 * * ![simple](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_crosstabs_example-1_crosstabulation.PNG)
 * * ![CROSSTABS WITH LAYER VARIABLE](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_crosstabs_example-3_results.PNG)
 
+### Fisher’s exact test
 
-### 
 
 ### Mutual exclusion, correlation, independence
 
-
-### Fisher’s exact test
-### correlation vs. independence
-
-### Bayesian Neural Network
-
-
-
 ### Chi-square test goodness of fit
-### [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
 
-Comparisons between two groups were performed by 2-samplet test or Mann–Whitney U test with respect to data distribution in measurement data, and χ2 test in enumeration data
-
-### P-value and Non parametric test
 ### Forest plot
 ### Hierarchical Clustering and Correlation HeatMap
 ### AUC and its confidence interval
@@ -135,15 +122,14 @@ Comparisons between two groups were performed by 2-samplet test or Mann–Whitne
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
+### Multivariate Linear Regression
+1. Feature selection, Variance Inflation, Correlation Coefficient and Covariance
+* [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
+2. #feature variables and overfitting
+3. categorical feature variable
+4. ANOVA and Regression relationship
+
 
 ### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
-
-### Variance Inflation, Correlation Coefficient and Covariance
-### Independence and Correlation
-### ANOVA and Regression relationship
-
-### z-statistic
-### Monte Carlo Simulation
 http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-
-### ANOVA
+### Bayesian Neural Network
