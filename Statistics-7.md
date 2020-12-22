@@ -109,27 +109,45 @@
 * * ![CROSSTABS WITH LAYER VARIABLE](https://s3.amazonaws.com/libapps/accounts/2515/images/spss_crosstabs_example-3_results.PNG)
 
 ### Fisher’s exact test
+1. Most of the p-values we calculate are based on an assumption that our test statistic meets some distribution. These distributions are generally a good way to calculate p-values as long as assumptions are met. [Rather than come up with a theoretical probability based on a distribution, exact tests calculate a p-value empirically.](https://www.theanalysisfactor.com/what-is-an-exact-test/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+theanalysisfactor+%28The+Analysis+Factor+Blog+Posts%29)
+2. Exact tests calculate the empirical probability of getting an outcome as different or more from the null hypothesis as the outcome you observed in your data. That is the exact p-value.
+3. [A general recommendation is to use Fisher’s exact test- instead of the chi-squared test - whenever more than 20 % of cells in a contingency table have expected frequencies < 5](https://towardsdatascience.com/fishers-exact-test-from-scratch-with-python-2b907f29e593)
+4. Assumptions:
+* The row and column totals are fixed, not random.
+* Each observation is mutually exclusive - in other words each observation can only be classified in one cell.
+5. Null hypothesis: the two categorical variables are independent. This could be translated equivalently into many formal or informal forms:
+* The key is to understand what the independence means. Many are informal:
+* * [The null hypothesis is that these two classifications are not different.](https://www.statsdirect.com/help/exact_tests_on_counts/fisher_exact.htm)
+* * [The null hypothesis is that the relative proportions of one variable are independent of the second variable; in other words, the proportions at one variable are the same for different values of the second variable.](http://www.biostathandbook.com/fishers.html)
+* * Knowing an observation is in a specific level of one category does not provide any information about its level in another category.
+* * Knowing the outcome of a subject does not help to infer its exposure level.
+* * The ratios/proportions of outcome is the same for exposure.
+* [**the hypergeometric distribution is a result of both the assumption and null hypothesis.**](http://people.musc.edu/~bandyopd/bmtry711.11/lecture_07.pdf)
+* [how assumptions and null hypothesis is used in the derivation of hypergeometric distribution of the test statistics, Video 11-15 min](https://www.youtube.com/watch?v=ooXQlYAdTI8)
+* [how assumptions and null hypothesis is used in the derivation of hypergeometric distribution of the test statistics 2, Video 5-6 min](https://www.youtube.com/watch?v=risYGTzuL4Q)
 
 
 ### Mutual exclusion, correlation, independence
-
-### Chi-square test goodness of fit
-
-### Forest plot
-### Hierarchical Clustering and Correlation HeatMap
-### AUC and its confidence interval
-
-### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
-2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
-### Multivariate Linear Regression
-1. Feature selection, Variance Inflation, Correlation Coefficient and Covariance
-* [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
-2. #feature variables and overfitting
-3. categorical feature variable
-4. ANOVA and Regression relationship
-
-
-### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
-http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-### Bayesian Neural Network
+1. [The statistical independence means that the joint probabilities are equal to the product of the marginal probabilities](https://online.stat.psu.edu/stat504/node/83/): πij=P(Y=i,Z=j)=P(Y=i)P(Z=j) , i.e., πij=πi. * π.j , for all pairs of i, j. If the data are independent and we know the marginal totals, then we can determine the exact probabilities for each of the cells. **Independence may be expressed in other forms also, but for now we will use this definition.** Intuitively, independence means that the behavior of one variable, say Y, will not be impacted by the behavior of Z. In the Vitamin C example, independence will imply that whether or not a skier has vitamin C, will have nothing to do with whether or not he/she has cold.
+* The two variable are independent
+* The two variable does not have relationship.
+* There is no relationship between the two variable
+* There is no association between the two variable
+* There is no difference in proportion between two exposure/treatment groups.
+* There is no difference in outcome proportion between two exposure/treatment groups (levels of one factor).
+2. [**Measure of association** (effect size)](https://online.stat.psu.edu/stat504/node/75/): When the null hypothesis of independence is rejected, the nature of dependence - **its direction and magnitude - needs to be measured.** A statistic that measures the direction and magnitude of the relationship between two variables is called an effect size or a measure of association. **Each of them has point estimate, confidence interval and hypothesis test** (equivalent to test of independence with chi-square).
+* [**Difference in proportion**](https://online.stat.psu.edu/stat504/node/77/): One of the most intuitive measure of association is the difference in proportions which compares the relative frequency of important characteristic between two groups. δ=P(Z=1|Y=1)−P(Z=1|Y=2),
+For diagnostic tests, the conditional probability that the diagnostic test is positive given that the subject has a disease is called **sensitivity**. The conditional probability that the diagnostic test is negative given that the subject does NOT have a disease is called **specificity**. **If variables are independent, difference of proportions equals 0.** The null hypothesis H0 : δ = 0 is equivalent to saying that two variables are independent. 
+* Relative risk: a better measure of association than the difference in proportions when cell probabilities are close to 0 and 1. [**Relative risk has far more application in medical literature and epidemiology than difference of proportions.**](https://online.stat.psu.edu/stat504/node/78/). Testing H0 : ρ = 1 is equivalent to testing for independence in a 2 × 2 table.
+* [Odds ratio: **Testing H0 : θ = 1 is equivalent to testing independence in 2 × 2 tables.**](https://online.stat.psu.edu/stat504/node/79/)
+3. [Odds ratio, prospective study and retrospective study](https://online.stat.psu.edu/stat504/node/80/)
+* A study is called **case-control** when **'cases' or diseased subjects** and '**controls' or comparable non-diseased subjects** are sampled from respective populations and then assessed on their risk-factor exposure status. Case-control study could be either retrospective or prospective. Both are observational study (but not experiment) and can only derive association but not causal relationship.
+4. Comparison of correlation and independence
+* Correlation: E[XY]=E[X]E[Y]
+* Independence: pX,Y(x,y)= pX(x)pY(y) <=> pY|X(y|x)= pY(y). If X and Y are not independent, then they are dependent. If, in particular, Y is a function of X, then they always dependent. 
+* If Y is a function of X, then they are not independent.
+* If X and Y are independent, then they are also uncorrelated.
+* In general, if X and Y are uncorrelated, then they can still be dependent. However, when the joint distribution of X and Y is Gaussian and they are uncorrelated, then X and Y are independent.
+* Technically, [association refers to any relationship between two variables, whereas correlation is often used to refer only to a linear relationship between two variables.](https://analyse-it.com/docs/user-guide/multivariate/correlation)
+* non-linear correlations (ordinal data): [Spearman's correlation and Kendall's tau-b. They are correlation statistics that do not assume linearity](https://stats.stackexchange.com/questions/49272/is-correlation-equivalent-to-association). They can be interpreted as indicating a monotonically increasing or decreasing bivariate pattern or, a correlation of the ranks.
+* linear correlations (interval/ratio data): Pearson correlation, a measure of the strength of of the linear relationship between two random variables.
