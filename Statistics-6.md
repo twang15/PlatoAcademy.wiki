@@ -111,6 +111,12 @@ c. Analysis of variance is a general technique, and one version (one way analysi
 d. **If the outcome variable is the dependent variable, then provided the residuals** (the differences between the observed values and the predicted responses from regression) **are plausibly Normally distributed, then the distribution of the independent variable is not important.** 
 e. There are a number of more advanced techniques, such as **Poisson regression**, for dealing with these situations. However, they require certain assumptions and it is often easier to either dichotomise/binarize the outcome variable or treat it as continuous.
 
+4. [Choose Statistical Test](http://www.biostathandbook.com/testchoice.html)
+
+5. **Hypothesis test about the mean**
+
+![Hypothesis test about the mean](https://onishlab.colostate.edu/wp-content/uploads/2019/07/hypothesis_testing.png)
+
 ### [Mann–Whitney U test](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881615/#R3)
 1. Mann–Whitney U test: also know as **Wilcoxon’s rank sum test** or **unpaired Wilcoxon rank sum test**
 2. Test for ordinal or continuous data, and can be used for **both paired and unpaired data**
