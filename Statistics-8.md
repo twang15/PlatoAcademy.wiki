@@ -1,10 +1,3 @@
-### Forest plot
-### Hierarchical Clustering and Correlation HeatMap
-### Gaussian mixture models
-
-### Survival analysis
-Cox Model
-
 ### Cox Regression (Cox’s proportional hazards regression model)
 * uni-variate
 * multi-variate
@@ -25,7 +18,7 @@ Cox Model
 * * stratified analysis 
 * * Multivariable risk adjustment 
 * * Propensity Score Analysis
-* * Instrumnental Variable Analysis
+* * Instrumental Variable Analysis
 
 [大量混杂因素要调整？这4种倾向性分析方法你值得了解](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247488020&idx=1&sn=3134b9dd4789c28af91c4ce5906516e6&chksm=eae1d7d5dd965ec3dbfa3625b45d8704e1b3f86d1d2c75bbc941d903eaf89409ee408c063281&scene=178&cur_album_id=1406462148343332864#rd)
 
@@ -52,7 +45,11 @@ Feature selection for multivariate regression:
 * * Score检验的χ2值等于采用卡方检验所求得的Pearson χ2值，同样似然比检验的结果等于卡方检验中的似然比χ2值。
 
 ### [Multiple Linear regression](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487551&idx=1&sn=c35532354910b3ca175897159f38d215&chksm=eae1d5fedd965ce87fea9047ca025aba6b22d97d5633359acea68e2071692ad838b3dc4a8761&scene=21#wechat_redirect)
-[多重线性回归假设](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487551&idx=1&sn=c35532354910b3ca175897159f38d215&chksm=eae1d5fedd965ce87fea9047ca025aba6b22d97d5633359acea68e2071692ad838b3dc4a8761&scene=21#wechat_redirect)
+1. work flow
+
+![workflow](http://mmbiz.qpic.cn/mmbiz_png/tI71YDhoIbGpgDtTV0AibXG6mAbyxH8I7rHI5PkxLtmKib0Wl9A8mdXgstXvfiae7ff4wyTAIxdSdCmVVBJIQI3yw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+
+2. [多重线性回归假设](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487551&idx=1&sn=c35532354910b3ca175897159f38d215&chksm=eae1d5fedd965ce87fea9047ca025aba6b22d97d5633359acea68e2071692ad838b3dc4a8761&scene=21#wechat_redirect)
 * 假设1：因变量是连续变量
 * 假设2：自变量不少于2个（连续变量或分类变量都可以）
 * 假设3：具有相互独立的观测值: 观测值之间相互独立是多重线性回归的基本假设之一，主要检验的是1st-order autocorrelation，即邻近的观测值之间没有相关性, w/ Durbin-Watson test. Durbin-Watson检验可以检测出第一位受试者和第二位受试者之间的相关性。但是如果我们乱序录入数据，将第一位受试者和可能与他存在自相关的第二位受试者离得很远，Durbin-Watson检验的结果就不准确了。其实，观测值是否相互独立与研究设计有关。如果研究者确信观测值不会相互影响，我们甚至可以不进行Durbin-Watson检验，直接认定研究满足假设3. 一般来说，Durbin-Watson检验值分布在0-4之间，越接近2，观测值相互独立的可能性越大。
@@ -77,8 +74,6 @@ Feature selection for multivariate regression:
 * * * 回归的截距指标: 它是指当自变量值都为0时，因变量的值。 P<0.001，提示该研究的截距与0之间的差异有统计学意义。**我们不是十分关注这个指标**。我们主要的关注指标是回归的斜率
 * * * 斜率：斜率代表的是自变量每改变一个单位因变量的变化值， 斜率的P值为0.010（在报告中应记为P=0.010），提示斜率值与0的差异有统计学意义。如果斜率的P值大于0.05，证明斜率没有统计学意义，即斜率值与0的差异没有统计学意义，说明因变量和自变量之间不存在线性关系。 95%置信区间与P值之间是有一定联系的。如果95%置信区间中不包含0（如0.018～0.056），斜率一般是具有统计学意义，即P<0.05。如果95%置信区间中包含0（如-1～3），斜率没有统计学意义，即P>0.05。**但值得注意的是，当自变量是分类变量时，我们就不能再按照连续变量的方法解释**。以本研究中的性别变量为例，它的斜率是指不同类别之间的差异。在录入数据时，我们将女性录入为0，男性录入为1。SPSS自动默认是以0组为参照，将1组与0组进行对比，即将男性与女性进行对比。**该研究中性别变量的斜率是指这两个性别之间最大携氧能力预测值的差异**， 同时，我们也可以按照连续变量的分析方法，解释性别变量的95%置信区间和P值。
 * 研究报告：[Report: include both assumption and regression results](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487551&idx=1&sn=c35532354910b3ca175897159f38d215&chksm=eae1d5fedd965ce87fea9047ca025aba6b22d97d5633359acea68e2071692ad838b3dc4a8761&scene=21#wechat_redirect)
-
-### AIC and BIC
 
 ### Simple linear regression
 1. Confidence interval
@@ -147,80 +142,3 @@ GDP/population (GDP per capita) instead.
 4. [**Semipartial Correlation**](http://faculty.cas.usf.edu/mbrannick/regression/Partial.html): A semipartial is computed between one residual and another raw or unresidualized variable.
 5. [**Partial correlation**](http://faculty.cas.usf.edu/mbrannick/regression/Partial.html): is computed between two residuals. The partial correlation is going to be larger in absolute value than the semipartial. This will be true except when the controlling or partialling variable is uncorrelated with the variable to be controlled or residualized; this is a trivial case.
 6. [Partial and semi-partial correlation in python](https://pingouin-stats.org/generated/pingouin.partial_corr.html)
-
-
-### Logistic regression and OR (Odds ratio)
-
-### LASSO regression
-### [Bivariate analysis](https://hotcubator.com.au/research/what-is-univariate-bivariate-and-multivariate-analysis/)
-* Linear regression
-* Simple regression
-* Polynomial regression
-* General linear model
-* Discrete choice
-* Binomial regression
-* Binary regression
-* Logistic regression
-
-### [Multivariate analysis](https://hotcubator.com.au/research/what-is-univariate-bivariate-and-multivariate-analysis/)
-* Factor Analysis
-* Cluster Analysis
-* Variance Analysis
-* Discriminant Analysis
-* Multidimensional Scaling
-* Principal Component Analysis
-* Redundancy Analysis
-[Another version](https://www.modernanalyst.com/Careers/InterviewQuestions/tabid/128/ID/4904/Describe-the-difference-between-univariate-bivariate-and-multivariate-analysis.aspx)
-* Additive Tree
-* Canonical Correlation Analysis
-* Cluster Analysis
-* Correspondence Analysis / Multiple Correspondence Analysis
-* Factor Analysis
-* Generalized Procrustean Analysis
-* MANOVA
-* Multidimensional Scaling
-* Multiple Regression Analysis
-* Partial Least Square Regression
-* Principal Component Analysis / Regression / PARAFAC
-* Redundancy Analysis.
-
-### Maximum likelihood
-
-### Univariate Cox hazard analysis
-[不仅仅单因素线性回归的结果与t检验、方差分析的结果是一致的，单因素logistic回归的结果和卡方检验的结果也是等价的。在logistic回归中，对于整个模型和回归系数的检验采用的是似然比检验(LR)、Wald检验及Score检验，三者输出的统计量均服从卡方分布。](https://m.medsci.cn/article/show_article.do?id=eafb19522630)
-
-### Step-wise multivariate Cox Hazard analysis
-
-### AUC and its confidence interval
-1. [Video: AUC and logistic regression](https://www.youtube.com/watch?v=4jRBRDbJemM). AUC tells us which classification method is better than the other and which threshold is better than another.
-2. 
-
-
-### PCA
-https://www.youtube.com/watch?v=FgakZw6K1QQ
-
-### disease, exposure, treatment
-
-### Chi-square test goodness of fit
-
-### Variance Inflation and multi-collinearity
-
-### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
-2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
-
-### Multivariate Linear Regression
-1. Feature selection, Confounding variables, Variance Inflation, Correlation Coefficient and Covariance
-* [Chi-square test of independence used in feature selection](https://machinelearningmastery.com/chi-squared-test-for-machine-learning/)
-2. #feature variables and overfitting
-3. categorical feature variable
-4. ANOVA and Regression relationship
-
-### [Prospective study, cross-section study, case-control study](http://people.musc.edu/~bandyopd/bmtry711.11/lecture_07.pdf)
-1. A prospective study (rows margins fixed) we further condition on the column margins
-2. A case-control study (column margins fixed) we further condition on the rows margins
-3. A cross sectional (total fixed) we condition on both row and column margins.
-
-### [Monte Carlo Simulation](https://www.youtube.com/watch?v=OgO1gpXSUzU)
-http://jpktd.blogspot.com/2013/04/debugging-multiple-testing-p-value.html
-### Bayesian Neural Network
