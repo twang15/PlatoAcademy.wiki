@@ -78,6 +78,36 @@ Feature selection for multivariate regression:
 * * * 斜率：斜率代表的是自变量每改变一个单位因变量的变化值， 斜率的P值为0.010（在报告中应记为P=0.010），提示斜率值与0的差异有统计学意义。如果斜率的P值大于0.05，证明斜率没有统计学意义，即斜率值与0的差异没有统计学意义，说明因变量和自变量之间不存在线性关系。 95%置信区间与P值之间是有一定联系的。如果95%置信区间中不包含0（如0.018～0.056），斜率一般是具有统计学意义，即P<0.05。如果95%置信区间中包含0（如-1～3），斜率没有统计学意义，即P>0.05。**但值得注意的是，当自变量是分类变量时，我们就不能再按照连续变量的方法解释**。以本研究中的性别变量为例，它的斜率是指不同类别之间的差异。在录入数据时，我们将女性录入为0，男性录入为1。SPSS自动默认是以0组为参照，将1组与0组进行对比，即将男性与女性进行对比。**该研究中性别变量的斜率是指这两个性别之间最大携氧能力预测值的差异**， 同时，我们也可以按照连续变量的分析方法，解释性别变量的95%置信区间和P值。
 * 研究报告：[Report: include both assumption and regression results](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487551&idx=1&sn=c35532354910b3ca175897159f38d215&chksm=eae1d5fedd965ce87fea9047ca025aba6b22d97d5633359acea68e2071692ad838b3dc4a8761&scene=21#wechat_redirect)
 
+### AIC and BIC
+
+### Simple linear regression
+1. Confidence interval
+* [Formula 1](https://online.stat.psu.edu/stat501/lesson/3/3.2)
+* [Formula 2](https://www.real-statistics.com/regression/confidence-and-prediction-intervals/)
+2. Prediction interval
+* [Formula 1](https://online.stat.psu.edu/stat501/lesson/3/3.3)
+* [Formula 2](https://www.real-statistics.com/regression/confidence-and-prediction-intervals/)
+
+### Multiple linear regression: Confidence interval and Prediction interval
+0. [Formulas for confidence interval and prediction interval](https://www.real-statistics.com/multiple-regression/confidence-and-prediction-intervals/)
+* [Formula for confidence interval](https://online.stat.psu.edu/stat501/lesson/7/7.1)
+* [Formula prediction interval](https://online.stat.psu.edu/stat501/lesson/7/7.2)
+1. Prediction interval: [The range that likely contains the value of the dependent variable for a single new observation given specific values of the independent variables, is the prediction interval.](https://towardsdatascience.com/how-confidence-and-prediction-intervals-work-4592019576d8#:~:text=The%20prediction%20interval%20predicts%20in,such%20as%20the%20population%20mean.)
+2. [A prediction interval is always wider than the confidence interval.](https://online.stat.psu.edu/stat501/lesson/7/7.2)
+3. [The prediction interval predicts in what range a **future individual observation** will fall, while a confidence interval shows the likely range of values associated with some **statistical parameter of the data**, such as the population mean.](https://towardsdatascience.com/how-confidence-and-prediction-intervals-work-4592019576d8#:~:text=The%20prediction%20interval%20predicts%20in,such%20as%20the%20population%20mean.)
+
+### [Standardized coefficient](https://www.statisticshowto.com/standardized-beta-coefficient/)
+1. Standardized beta coefficients are also called:
+* Betas.
+* Beta Coefficients.
+* Beta Weights.
+* Standardized Coefficients.
+2. A regression carried out on original (unstandardized) variables produces **unstandardized coefficients**. A regression carried out on standardized variables produces **standardized coefficients**.
+3. [Two ways for Standardized coefficient calculation](https://en.wikipedia.org/wiki/Standardized_coefficient): 
+* Values for standardized and unstandardized coefficients can also be re-scaled to one another subsequent to either type of analysis. beta_i = b_i*Sx_i/Sy, Sx_i is standard deviation for independent variable x_i, Sy is the standard deviation of dependent y.
+* standardization is done only with respect to the standard deviation of the regressor (the independent variable x), [see this](https://www.listendata.com/2015/04/standardized-vs-unstandardized.html): Standardize both dependent and independent variables and use the standardized variables in the regression model to get standardized estimates. By 'standardize', i mean subtract the mean from each observation and divide that by the standard deviation. It is also called z-score. It would make mean 0 and standard deviation 1.
+4. [Standardization in R for linear regression and logistic regression](https://www.listendata.com/2015/04/standardized-vs-unstandardized.html)
+
 ### Outlier, high leverage point, influential point
 1. [An outlier is a data point whose response y does not follow the general trend of the rest of the data.](https://online.stat.psu.edu/stat501/lesson/11/11.1)
 2. A data point has **high leverage** if it has "extreme" predictor x values. With a single predictor, an extreme x value is simply one that is particularly high or low. With multiple predictors, extreme x values may be particularly high or low for one or more predictors, or may be "unusual" combinations of predictor values
@@ -90,7 +120,6 @@ Feature selection for multivariate regression:
 * 杠杆值小于0.2，我们就认为数据安全。但如果杠杆值位于0.2-0.5之间，我们就认为对应数据可能是强杠杆点；若杠杆值大于0.5，数据就很可能是强杠杆点了。
 7. Influential point detection:
 * 强影响点主要通过Cook距离进行检测, 如果Cook距离大于1，对应的数据就可能是强影响点。
-8. 
 
 ### [Correlation and VIF: variance inflation Factor](https://ebrary.net/1025/economics/measuring_degree_multicollinearity)
 0. [correlation matrix, the Variance Inflation Factor (VIF), and the tolerance measure](https://ebrary.net/1025/economics/measuring_degree_multicollinearity): All statistical measures have their limitations, and therefore it is always useful to use several measures when investigating the statistical properties of a data set.
