@@ -1,8 +1,28 @@
+### [Ordinary least square regression](https://www.xlstat.com/en/solutions/features/ordinary-least-squares-regression-ols)
+1. Ordinary Least Squares regression (OLS) is more commonly named linear regression (**simple or multiple depending on the number of explanatory variables**)
+2. y = X (X’DX)-1 X’Dy, w/ D being a matrix with the w/ weights on its diagonal. If all w_i is 1, it is not weighted; otherwise, it is a weighted regression.
+3. An automatic selection of the variables is performed if the user selects a too high number of variables compared to the number of observations. **The theoretical limit is n-1, as with greater values the X’X matrix becomes non-invertible.**
+4. [8 Assumptions](https://statisticsbyjim.com/regression/ols-linear-regression-assumptions/), see [statistics 8](https://github.com/twang15/PlatoAcademy/wiki/Statistics-8) for more details.
+
+### How to convert p-value into Bayesian factor? and why?
+### P-value should be reported with effect size (common in clinical trials and meta-analyses), confidence interval
+### Why p-value makes little sense in assessment of diagnostic performance or choosing of predictors for prognostic models? Instead, confidence interval and effect size makes more sense.
+### False discovery rate and Bayesian methods are preferred over p-value alone
+
+### Linear regression: step-wise, backward, forward, subset optimal
+1. step-wise: https://datascience.stackexchange.com/questions/937/does-scikit-learn-have-forward-selection-stepwise-regression-algorithm
+2. [summary of linear regression w/ OLS](https://stackoverflow.com/questions/19068862/how-to-overplot-a-line-on-a-scatter-plot-in-python)
+
+### [Fold of change](https://www.hunker.com/13414935/how-to-calculate-fold)
+1. [log2 fold change in R](http://rstudio-pubs-static.s3.amazonaws.com/13988_bb11d85b79b2436280de434988558140.html)
+
 ### Logistic regression and OR (Odds ratio)
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
 
+### Experimental Design
+### Decision Theory
 
 ### Forest plot
 ### Hierarchical Clustering and Correlation HeatMap
