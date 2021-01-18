@@ -50,18 +50,18 @@
 5. [Experiment report 模版](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487734&idx=1&sn=c156b87b76bedcb6aac7b7313b3ceebf&chksm=eae1d537dd965c217a8976f6bf7e0af9ce5ea0cbf72822a73f7523c8a4716acdb69be3ea9858&scene=178&cur_album_id=1412210414729134080#rd)
 
 ### [Logistics regression for Ordinal multiple categories (有序多分类Logistic回归)](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247485197&idx=1&sn=d834c3a859639dfbb78639773e50804d&chksm=eae1c2ccdd964bda74c3dcccd5309e85c2bc7f94a00aff020dea48c8fec3ff880460d8979b68&scene=178&cur_album_id=1412210414729134080#rd)
-1. 有序多分类Logistic回归的假设是，拆分后的几个二元Logistic回归的自变量系数相等，仅常数项不等。其结果也只输出一组自变量的系数。有序多分类的Logistic回归模型中，必须对自变量系数相等的假设进行检验（又称平行线检验）。如果不满足平行线假设，则考虑使用无序多分类Logistic回归或其他统计方法。
+1. 有序多分类Logistic回归的假设是，拆分后的几个二元Logistic回归的自变量系数相等，仅常数项不等。其结果也只输出一组自变量的系数。有序多分类的Logistic回归模型中，必须对自变量系数相等的假设进行检验（又称平行线检验）。如果不满足平行线假设，则考虑使用无序多分类Logistic回归或其他统计方法。假设1-2都是对研究设计的假设，需要研究者根据研究设计进行判断，所以这里主要对数据的假设3-4进行检验。
 * 假设1：因变量唯一，且为有序多分类变量，如城市综合竞争力等级可以分为高、中、低；某病的治疗效果分为痊愈、有效、无效等。
 * 假设2：存在一个或多个自变量，可为连续、有序多分类或无序分类变量。
 * 假设3：自变量之间无多重共线性。
-* 假设4：模型满足“比例优势”假设。意思是无论因变量的分割点在什么位置，模型中各个自变量对因变量的影响不变，也就是自变量对因变量的回归系数与分割点无关。如果平行线假设不能满足，可以考虑一下两种方法进行处理：
+* 假设4：模型满足“比例优势”假设。意思是无论因变量的分割点在什么位置，模型中各个自变量对因变量的影响不变，也就是自变量对因变量的回归系数与分割点无关。[The null hypothesis states that the location parameters (slope coefficients) are the same across response categories.](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247489919&idx=1&sn=8f24c094818e8859baf5486313a375fa&chksm=eae1dcbedd9655a8befe5fbbd2a92483ca86d66b46d0ae275156be2a0ecf69575e3eb71cf762&scene=178&cur_album_id=1412210414729134080#rd) 如果平行线假设不能满足，可以考虑一下两种方法进行处理：
 * * ①进行无序多分类Logistic回归，而非有序Logistic回归，并能接受因变量失去有序的属性；
 * * ② 用不同的分割点将因变量变为二分类变量，分别进行二项Logistic回归。但是，当样本量过大时，平行线检验会过于敏感。即当比例优势存在时，也会显示P<0.05。此时，可以尝试将因变量设置为哑变量，并拟合多个二分类Logistic回归模型，通过观察自变量对各哑变量的OR值是否近似来判断。
 2. Evaluation:
 * 假设4的检验结果：当平行性假设成立，即各回归方程相互平行，可以使用有序Logistic过程进行分析. 平行线假设检验（Test of Parallel Lines）： the null hypothesis states that the location parameters are the same across response categories.
 * 单元格：协变量模式（**covariate pattern**）”的概念。协变量模式是指数据中自变量数值的组合，与因变量无关。“单元格模式（**cell pattern**）”，它是指自变量和因变量数值的组合，与协变量模式相似，但加上了因变量。对于同一个协变量模式，如果协变量模式能对应因变量所有值，就没有“缺失”的单元格。
-* 伪决定系数（Pseudo R-Square）: 对于分类数据的统计分析，一般情况下伪决定系数都不会很高，**可以ignore**
-* Goodness of fit: 拟合优度检验的结果，分别为Pearson和Deviance两种拟合优度检验。
+* 伪决定系数（Pseudo R-Square）: 对于分类数据的统计分析，一般情况下伪决定系数都不会很高，**可以ignore**, [三个伪决定系数：Cox and Snell，Nagelkerke和McFadden，这三种方法是最常用的计算伪决定系数的方法。由于三种方法并没有得到广泛的应用，所以我们也不用关注该结果。](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247489919&idx=1&sn=8f24c094818e8859baf5486313a375fa&chksm=eae1dcbedd9655a8befe5fbbd2a92483ca86d66b46d0ae275156be2a0ecf69575e3eb71cf762&scene=178&cur_album_id=1412210414729134080#rd)
+* Goodness of fit: 拟合优度检验的结果，分别为Pearson和Deviance两种拟合优度检验。[频数为0的单元格非常多，这两个统计量不一定服从卡方分布，而基于卡方分布计算的P值也不可信，所以本例中这两个检验结果都不可信。](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247489919&idx=1&sn=8f24c094818e8859baf5486313a375fa&chksm=eae1dcbedd9655a8befe5fbbd2a92483ca86d66b46d0ae275156be2a0ecf69575e3eb71cf762&scene=178&cur_album_id=1412210414729134080#rd)
 * 模型整体fitting information：似然比检验
 * 模型预测准确度: sensitivity, specificity, accuracy, 阳性预测值 = TP/(TP+FP)，阴性预测值 = TN/(TN+FN)
 * 参数估计（Parameter Estimates）：Income=1系数估计值（Estimate）为-1.617意味着，在调整性别变量的情况下，Income=1（即收入水平最低）的组，相比于Income=4（收入水平最高）的组，初诊胃癌分期至少高一个等级的可能性是exp(-1.617)=0.198倍。 **Sex变量系数无统计学意义（P=0.428），如果没有其他证据证明不同性别的初诊胃癌分期有区别，那么从模型精简的角度考虑，应当将Sex变量从模型中去掉再次进行回归，得到收入水平的参数估计值。如果研究者比较肯定不同性别初诊胃癌分期会产生区别，那么即使在本研究中其系数无统计学意义也应保留在模型中（因为无统计学意义有可能是因为样本量小造成的，并不能说明该变量不产生影响）。** 效应值 (coefficient) 和OR值 (Odds ratio) ？[**SPSS做有序Logistic回归时，给出预测模型的方程时，需要将除了截距外的效应值前加上负号；结果解释时，可以不给效应值加负号，但需要以因变量的最低等级为参照。**](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247490720&idx=1&sn=af6c9bf2bb3e4455a62858f44bca93a4&chksm=eae1d961dd96507740bc52644cc47cf3085ce04508a4ba6843be1197c299006b1a51b53c59bb&scene=178&cur_album_id=1412210414729134080#rd)
@@ -80,6 +80,8 @@
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc
 2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
+
+### Likelihood
 
 ### Experimental Design
 ### Decision Theory
