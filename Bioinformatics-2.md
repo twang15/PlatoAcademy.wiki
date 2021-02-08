@@ -4,3 +4,83 @@
 
 ### [Principle Component Analysis](https://scentellegher.github.io/machine-learning/2020/01/27/pca-loadings-sklearn.html#:~:text=PCA%20loadings%20are%20the%20coefficients,components%20(PCs)%20are%20constructed.)
 1. [StatQuest Video on PCA](https://www.youtube.com/watch?v=FgakZw6K1QQ&list=PLblh5JKOoLUJo2Q6xK4tZElbIvAACEykp&index=3)
+
+### [Power analysis: statistics power calculator](https://www.youtube.com/watch?v=VX_M3tIyiYk&feature=youtu.be)
+0. A power analysis: is **performed before doing an experiment** and tells us how many replicates we need in order to have a relative high probability of correctly rejecting the null hypothesis.
+1. Effect size (d): = The estimated difference in the means / Pooled estimated standard deviations
+2. Power: between 0 and 1, usually 0.8, meaning that there are 80% chances for us to correctly reject the null hypothesis.
+3. Threshold for significance level (alpha): usually 0.05
+4. **when you have a high probability that we will correctly reject the Null Hypothesis, you have high Power**.
+
+### [RNA-seq metric](https://rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/)
+1. RPKM (Reads Per Kilobase Million): **RPKM was made for single-end RNA-seq, where every read corresponded to a single fragment that was sequenced. **
+* * Count up the total reads in a sample and divide that number by 1,000,000 – this is our “per million” scaling factor.
+* * Divide the read counts by the “per million” scaling factor. This normalizes for sequencing depth, giving you reads per million (RPM)
+* * Divide the RPM values by the length of the gene, in kilobases. This gives you RPKM.
+2. FPKM (Fragments Per Kilobase Million): **FPKM was made for paired-end RNA-seq.** With paired-end RNA-seq, two reads can correspond to a single fragment, or, if one read in the pair did not map, one read can correspond to a single fragment. **The only difference between RPKM and FPKM is that FPKM takes into account that two reads can map to one fragment (and so it doesn’t count this fragment twice).**
+3. TPM: Transcript Per Million, **when calculating TPM, the only difference is that you normalize for gene length first, and then normalize for sequencing depth second.** However, the effects of this difference are quite profound.
+* Divide the read counts by the length of each gene in kilobases. This gives you reads per kilobase (RPK).
+* Count up all the RPK values in a sample and divide this number by 1,000,000. This is your “per million” scaling factor.
+* Divide the RPK values by the “per million” scaling factor. This gives you TPM.
+4. Both TPM and RPKM (or FPKM) correct for biases in gene length and sequencing depth. **TPM is more appropriate since RNA-seq is all about comparing relative proportions of reads.**. When you use **TPM, the sum of all TPMs in each sample are the same. This makes it easier to compare the proportion of reads that mapped to a gene in each sample**. In contrast, with RPKM and FPKM, the sum of the normalized reads in each sample may be different, and this makes it harder to compare samples directly.
+
+### [Multidimensional Scaling (MDS) and Principle Coordinate Analysis (PCoA)](https://www.youtube.com/watch?v=GEn-_dAyYME&list=PLblh5JKOoLUJo2Q6xK4tZElbIvAACEykp&index=7)
+1. Two types of MDS: Classic (or Metric) and Non-Metric. **Classical MDS is also called Principle Coordinate Analysis (PCoA)**.
+2. MDS and PCoA are very similar to PCA, except that instead of converting correlations into a 2D graph, they convert distances among the samples into a 2D graph.
+* If the distance is based on Euclidean distance, MDS would be the same to PCA, i.e., minimizing the linear distance is the same maximizing the linear correlations.
+3. Dimension reduction techniques: PCA, Heatmaps, t-SNE Plots, MDS.
+* PCA converted correlations among samples into a 2-D plot. **Highly correlated samples form clusters**.
+
+### t-SNE
+
+### Hierarchical clustering
+1. z-score scale the data locally or globally
+2. Choose distance metric and clustering method
+
+### Differential Gene Expression: [DESeq2](https://www.youtube.com/watch?v=UFB993xufUU&list=PLblh5JKOoLUJo2Q6xK4tZElbIvAACEykp&index=12) and edgeR
+1. library depth (read depth/length): adjustment method includes RPKM, FPKM, CPM, TPM
+2. library composition: it could be that there are a lot of liver specific genes transcribed in liver but not in spleen. You could also imagine seeing differences in library composition in the same tissue type if you knock-out a transcription factor or sth else that regulates gene transcription.
+* RNA-seq (and other high-throughput sequencing) is often used to compare one tissue type to another. For example, liver vs. spleen
+3. Avoid extreme genes from swaying the value too much in one direction. Gene with huge difference in expression have no more influence on the median than genes with minor differences.
+* Logs eliminate all genes that are only transcribed in one sample type (liver vs. spleen). They also help smooth over outlier read counts (via geometric mean: Averages calculated with logs are called "Geometric Averages")
+* The median further downplays genes that soak up a lot of the reads, putting more emphasis on moderately expressed genes.
+4. DESeq2 Library normalization
+* Take the log of all the values
+* Average each row
+* Filter out Genes with Infinity values
+* Subtract the average log value from the log(counts)
+* Calculate the median of the ratios of each sample
+* Convert the medians to "normal numbers" by raising e to their powers, to get the final scaling factors for each sample
+* Divide the original read counts by the scaling factors
+5. [edgeR Library normalization](https://www.youtube.com/watch?v=Wdt6jdi-NQo&list=PLblh5JKOoLUJo2Q6xK4tZElbIvAACEykp&index=13)
+* Remove all untranscribed genes (remove genes with 0 read counts in all samples)
+* Pick one sample to be the "reference sample"
+* * Scale each sample by its total read counts
+* * For each sample, determine the value such that 75% of the scaled data are equal to smaller than it.
+* * Average the 75th quantiles
+* * The "reference sample" is the one whose 75th quantile is closest to the average.
+* Select the genes for calculating the scaling factors for each gene. This is done separately for each sample relative to the "reference sample".
+* * edgeR filters out biased genes by looking at log fold differences.
+* * log2(Reference/sample) to identify biased genes, then sort and filter out top-30% and bottom-30% biases genes
+* * Mean of log2 to identify genes that are highly and lowly transcribed, then sort and filter top-5% and bottom-5% highly and lowly transcribed
+* * Genes that are still in both lists are used to calculate the scaling factors
+* Calculate the weighted average of the remaining log2 ratios (weighted trimmed mean of the log2 ratios)
+* Converted the weighted average of log2 values to "normal numbers": 2^(weighted average of Sample #2 log ratios) = a raw scaling factor
+* Center the scaling factors around 1: the centering is done by dividing each raw scaling factors by their geometric mean
+6. Filtering out genes with low read counts (Independent Filtering or Mitigating the multiple testing problem)
+* FDR is doing a great job limiting the number of false positives in "significant results", but it is not awesome at keeping the true positives.
+* * Bothe edgeR and DESeq2 have methods to filter bogus tests. The general idea is that genes with super low read counts are not informative, thus, they can be removed from the dataset. In other words, even if those genes are biologically interesting, it is hard to get accurate read counts if there are only 1 or 2 transcripts in one sample type and 3 or 4 in the other sample type.
+* * CPM: Counts Per Million (Reads for Gene X in Sample Y / (total reads of all genes*10^6) ). Before doing anything, edgeR recommends removing all genes except those with > 1 CPM in 2 or more samples
+* * Try different CPM cut-offs (default = 1) after you have calculated the p-values.
+7. edge R: keep genes with more than the minimum CPM (the threshold) in 2 or more samples
+* If you use edgeR, figure out the CPM cutoff after you calculate the p-values. It is easier to apply DESeq2's method to find the optimal CPM to edgeR's gene selection criteria.
+8. [DESeq2: if you use DESeq2, be careful of outliers when there are only 2 samples per category](https://www.youtube.com/watch?v=Gi0JdrxRq5s&list=PLblh5JKOoLUJo2Q6xK4tZElbIvAACEykp&index=14)
+* Keep genes with Average(CPM) more than minimum CPM
+* Plot "Significant Genes" vs Quantiles
+* Fit curves
+* threshold = max - noise 
+
+
+### WGCNA and correlations
+### [Transcription Factors (TF)](https://www.nature.com/scitable/definition/transcription-factor-transcription-factors-167/#:~:text=Transcription%20factors%20are%20proteins%20involved,regulate%20the%20transcription%20of%20genes.)
+Transcription factors are proteins involved in the process of converting, or transcribing, DNA into RNA. Transcription factors include a wide number of proteins, excluding RNA polymerase, that initiate and regulate the transcription of genes. 
