@@ -128,7 +128,8 @@
 ### [Manipulation of Confusion Matrix](https://www.youtube.com/watch?v=85dtiMz9tSo)
 0. [Null accuracy](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
 1. [Confusion matrix](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
-
+2. [Code for various model performance metrics in Scikit-learn](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
+3. [scikit-learn and machine learning basics](https://github.com/justmarkham/scikit-learn-videos)
 
 ### [Decision Tree](https://www.youtube.com/watch?v=wpNl-JwwplA&feature=youtu.be)
 1. Requiring each split to make a large reduction in impurity helps a tree from being over fit.
