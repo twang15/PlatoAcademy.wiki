@@ -80,6 +80,68 @@
 * Fit curves
 * threshold = max - noise 
 
+### Fold change and log fold change
+### Odds and log of odds, and odds ratio
+1. Odds can be calculated by #success:#nosuccess, or P(success)/P(no-success) = P(success)/[1 - P(success)]
+2. The log of the ratio of the probabilities, i.e., log P/(1-P), is called the **logit function** and forms the basis for logistic regression.
+3. Odds ratio: ratio of Odds, log(Odds ratio) is to make Odds ratio symmetric to 1
+4. **Odds ratio is the effect size of Independence Test**, while the p-value can be obtained as:
+* Fisher's Exact Test: p-value
+* Chi-square test: p-value, w/ or w/o continuity
+* [Wald test](https://www.youtube.com/watch?v=8nm0G-1uJzA): Confidence Interval and p-value, commonly used to **determine the significance of odds ratios in logistic regression and to calculate confidence intervals**.
+
+### Fitting a curve to data (LOWESS Smoothing or LOESS Smoothing)
+
+### Enrichment Analysis w/ Fisher's Exact Test
+### Motif analysis
+
+### [ATAC-seq for open chromatin](https://www.youtube.com/watch?v=K7IBMunFrZ4)
+1. Quickly determine if epicgenetics is involved in response (esp, if specific candidate histone modifications are unknown)
+2. Infer which histone modifications are of interest based on correlation of open chromatin regions to genomic annotations
+3. Identify what transcription factors are driving cell fate, disease and response
+4. Mechanic insight into how your pathway/cell response/disease is regulated.
+
+### scATAC-seq
+1. Classify different cell populations in a heterogenous population
+2. Understand the tumor microenvironment
+* What cell populations are present?
+* What populations are driving drug response?
+3. Examine cell differentiation and cell trajectories during development
+4. Identify gene regulatory networks involved in development or disease
+
+### t-SNE plot
+### uMAP plot
+
+
+### Feature selection Techniques
+1. Percent missing values
+2. Amount of variation: if a feature has little variation, it usually contributes little to learning
+3. Pairwise correlation
+4. Multicolinearity
+5. PCA
+6. Cluster Analysis
+7. Correlation (w/ the target)
+8. [**mlxtend**, Forward selection, 9. Backward elimination, 10. Step-wise selection](http://rasbt.github.io/mlxtend/user_guide/feature_selection/SequentialFeatureSelector/)
+11. Lasso
+12 Tree-based selection
+
+### [Manipulation of Confusion Matrix](https://www.youtube.com/watch?v=85dtiMz9tSo)
+0. [Null accuracy](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
+1. [Confusion matrix](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
+
+
+### [Decision Tree](https://www.youtube.com/watch?v=wpNl-JwwplA&feature=youtu.be)
+1. Requiring each split to make a large reduction in impurity helps a tree from being over fit.
+
+
+### Interesting Research Questions
+1. Opportunities for proteomics
+* Which protein biomarkers are best suited for Therapeutic decision making?
+* Are there equivalents of serum biomarkers that do not require biopsy?
+* Can we develop predictive biomarkers to initiate therapies in patients who will respond?
+2. Enabling pathway analyses in single cells in "real-time" through FNA (Fine needle aspiration) analysis
+3. Identifying new immune cells through sc transcriptomics/proteomics
+4. Plasma exosome analysis (liquid biopsy)
 
 ### WGCNA and correlations
 ### [Transcription Factors (TF)](https://www.nature.com/scitable/definition/transcription-factor-transcription-factors-167/#:~:text=Transcription%20factors%20are%20proteins%20involved,regulate%20the%20transcription%20of%20genes.)
