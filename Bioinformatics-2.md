@@ -90,7 +90,21 @@
 * Chi-square test: p-value, w/ or w/o continuity
 * [Wald test](https://www.youtube.com/watch?v=8nm0G-1uJzA): Confidence Interval and p-value, commonly used to **determine the significance of odds ratios in logistic regression and to calculate confidence intervals**.
 
-### Fitting a curve to data (LOWESS Smoothing or LOESS Smoothing)
+### [Fitting a curve to data (LOWESS Smoothing or LOESS Smoothing)](https://www.youtube.com/watch?v=Vf7oJ6z2LCc&feature=youtu.be)
+0. Tackling non-linearity for a single predictor (i.e., like simple linear regression)
+1. Lowess() in R only fits a line while Loess() in R can fit a line or a parabola (default).
+2. Confidence interval: Loess() in R also supports a confidence interval around the fitting curve.
+3. Window size (**Choice 1**): a parameter can be specified in terms of proportion of the total number of data points. Large span gives smooth estimate but usually with high bias (under-fitting) but less variance because the estimate is smoother, small span gives noisy estimate because the estimate jumps around(low bias but high variance, overfitting, i.e., with different sets of training data, the estimate curve could be very different.)
+4. Weight functions/scheme (**Choice 2**): weights for distance along the x-axis vs. weights for y-axis distance between old and new points. They could be tri-cubic or uniform weighting (treating all points equally with a span). [**Weighting schemes are called kernels**](https://www.youtube.com/watch?v=0PQKHlwh49A)
+5. **Balance between bias and variance**: [through adjusting the span, i.e., window size.](https://www.youtube.com/watch?v=b7oryuMP3r8)
+6. Prediction: need access to full dataset since there is no closed-form formula like linear regression.
+7. Extrapolation: more unreliable than linear regression.
+8. Type of model (**Choice 3**): **KNN (K-nearest neighbour) is a special case for localized regression.** The localized regression could be zeroth degree (take the local means for a span while using a uniform weighting function, KNN), first degree (linear regression), second degree (Degree 2 polynomial, local quadratic regression) or third degree (Degree 3 polynomial, local cubic regression).
+9. LOESS: LOcally Estimated Scatter plot Smoothing
+
+### [**GAM: Generalized Additive Model**](https://www.youtube.com/watch?v=0PQKHlwh49A)
+1. Multiple linear regression has multiple linear terms / predicators while GAM replaces all the linear terms with arbitrary functions for each term ( log, sqrt, exponential, polynomial, local regression, nature cubic spline representation)
+2. GAM are popular for their interpretability
 
 ### Enrichment Analysis w/ Fisher's Exact Test
 ### Motif analysis
