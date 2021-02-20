@@ -102,6 +102,8 @@
 8. Type of model (**Choice 3**): **KNN (K-nearest neighbour) is a special case for localized regression.** The localized regression could be zeroth degree (take the local means for a span while using a uniform weighting function, KNN), first degree (linear regression), second degree (Degree 2 polynomial, local quadratic regression) or third degree (Degree 3 polynomial, local cubic regression).
 9. LOESS: LOcally Estimated Scatter plot Smoothing
 
+### [K-means and Fuzzy c-mean clustering](http://www.cleartheconcepts.com/fuzzy-c-means/)
+
 ### [**GAM: Generalized Additive Model**](https://www.youtube.com/watch?v=0PQKHlwh49A)
 1. Multiple linear regression has multiple linear terms / predicators while GAM replaces all the linear terms with arbitrary functions for each term ( log, sqrt, exponential, polynomial, local regression, nature cubic spline representation)
 2. GAM are popular for their interpretability
