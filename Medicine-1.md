@@ -1,0 +1,4 @@
+### [Screening](https://sphweb.bumc.bu.edu/otlt/MPH-Modules/EP/EP713_Screening/EP713_Screening_print.html)
+1. Detectable Pre-Clinical Phase
+2. Prevalence, Sensitivity, Specificity, AUC, Positive Prediction Value, Negative Prediction Value, Criteria of Positivity
+3. The **Yield** of Screening Program: **Sensitivity and specificity are characteristics of the test and are only influenced by the test characteristics and the criterion of positivity that is selected. In contrast, the positive predictive value of a test, or the yield, is very dependent on the prevalence of the disease in the population being tested.** 
