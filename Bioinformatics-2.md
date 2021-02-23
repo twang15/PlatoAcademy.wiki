@@ -108,9 +108,6 @@
 1. Multiple linear regression has multiple linear terms / predicators while GAM replaces all the linear terms with arbitrary functions for each term ( log, sqrt, exponential, polynomial, local regression, nature cubic spline representation)
 2. GAM are popular for their interpretability
 
-### Enrichment Analysis w/ Fisher's Exact Test
-### Motif analysis
-
 ### [ATAC-seq for open chromatin](https://www.youtube.com/watch?v=K7IBMunFrZ4)
 1. Quickly determine if epicgenetics is involved in response (esp, if specific candidate histone modifications are unknown)
 2. Infer which histone modifications are of interest based on correlation of open chromatin regions to genomic annotations
@@ -124,9 +121,6 @@
 * What populations are driving drug response?
 3. Examine cell differentiation and cell trajectories during development
 4. Identify gene regulatory networks involved in development or disease
-
-### t-SNE plot
-### uMAP plot
 
 
 ### Feature selection Techniques
@@ -150,16 +144,5 @@
 ### [Decision Tree](https://www.youtube.com/watch?v=wpNl-JwwplA&feature=youtu.be)
 1. Requiring each split to make a large reduction in impurity helps a tree from being over fit.
 
-
-### Interesting Research Questions
-1. Opportunities for proteomics
-* Which protein biomarkers are best suited for Therapeutic decision making?
-* Are there equivalents of serum biomarkers that do not require biopsy?
-* Can we develop predictive biomarkers to initiate therapies in patients who will respond?
-2. Enabling pathway analyses in single cells in "real-time" through FNA (Fine needle aspiration) analysis
-3. Identifying new immune cells through sc transcriptomics/proteomics
-4. Plasma exosome analysis (liquid biopsy)
-
-### WGCNA and correlations
 ### [Transcription Factors (TF)](https://www.nature.com/scitable/definition/transcription-factor-transcription-factors-167/#:~:text=Transcription%20factors%20are%20proteins%20involved,regulate%20the%20transcription%20of%20genes.)
 Transcription factors are proteins involved in the process of converting, or transcribing, DNA into RNA. Transcription factors include a wide number of proteins, excluding RNA polymerase, that initiate and regulate the transcription of genes. 
