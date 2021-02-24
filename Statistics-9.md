@@ -79,7 +79,12 @@
 * n：m的病例对照研究
 
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
-1. Feature selection, etc
+1. Feature selection, etc. Multicollinearity can be an issue and reduce the performance of the fitted model. These spurious variables can be detected and dropped using various methods such the 
+* multicollinearity (VIF), 
+* dimension reduction by PCA, 
+* recursive feature elimination (RFE), 
+* fitting models with all variables and removing insignificant variables, 
+* Chi-squared test etc.
 2. https://lulab1.gitbook.io/training/part-ii.-machine-learning-skills/2.feature-selection
 
 ### Likelihood
