@@ -22,7 +22,7 @@
 * 在进行二分类Logistic回归（包括其它Logistic回归）分析前，如果样本不多而变量较多，建议**先通过单变量分析（t检验、卡方检验等）考察所有自变量与因变量之间的关系，筛掉一些可能无意义的变量，再进行多因素分析**，这样可以保证结果更加可靠。经过单因素分析后，应当考虑应该将哪些自变量纳入Logistic回归模型。一般情况下，建议纳入的变量有：1）单因素分析差异有统计学意义的变量（此时，最好将P值放宽一些，比如0.1或0.15等，避免漏掉一些重要因素）；2）单因素分析时，没有发现差异有统计学意义，但是临床上认为与因变量关系密切的自变量。
 * [对于连续变量，如果仅仅是为了调整该变量带来的混杂（不关心该变量的OR值），则可以直接将改变量纳入Logistic回归模型；如果关心该变量对因变量的影响程度（关心该变量的OR值），一般不直接将该连续变量纳入模型，而是将连续变量转化为有序多分类变量后纳入模型。 这是因为，在Logistic回归中直接纳入连续变量，那么对于该变量的OR值的意义为：该变量每升高一个单位，发生结局事件的风险变化（比如年龄每增加1岁，患肺癌的风险增加1.02倍）。这种解释在临床上大多数是没有意义的。](https://mp.weixin.qq.com/s/PybwtUwLTB0NDJ70CHVziA)
 2. 哑变量处理: multicollinearity trap
-3. Assumptions: 使用**二分类Logistic模型**前，需判断是否满足以下7项假设。
+3. Assumptions: 使用**二分类Logistic模型**前，需判断是否满足以下8项假设。
 * 假设1：因变量（结局）是二分类变量。
 * 假设2：有至少1个自变量，自变量可以是连续变量，也可以是分类变量。
 * 假设3：每条观测间相互独立。分类变量（包括因变量和自变量）的分类必须全面且每一个分类间互斥。
@@ -34,6 +34,7 @@
 * * 如果采用以上方法仍不满足线性假设，则需要将该变量转换为有序分类变量。
 * 假设6：自变量之间无多重共线性: VIF
 * 假设7：没有明显的离群点、杠杆点和强影响点: 可以通过各种残差如标准化残差、学生化残差或者学生化删除残差来检查离群点。studentized residual, 学生化残差大于2.5倍标准差的观测需要研究者进一步观察决定这些观测是否是离群点，如有必要甚至可以从分析中剔除这些观测:  研究者需要查看该观测为离群点的原因，决定是否删除该观测并报告。本研究考虑不删除该观测，并在结果中报告“纳入分析的观测中有一项观测的学生化残差为3.349”。
+* Assumption 8: Independence of errors (residuals) or no significant autocorrelation. The residuals should not be correlated with each other. This can be tested using the Durbin-Watson test.
 3. Quality evaluation: 
 * Hosmer-Lemeshow goodness-of-fit: 是检验模型的拟合优度。当P值不小于检验水准时（即P>0.05），认为当前数据中的信息已经被充分提取，模型拟合优度较高， [**检验评价模型预测因变量的能力**。](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487734&idx=1&sn=c156b87b76bedcb6aac7b7313b3ceebf&chksm=eae1d537dd965c217a8976f6bf7e0af9ce5ea0cbf72822a73f7523c8a4716acdb69be3ea9858&scene=178&cur_album_id=1412210414729134080#rd), 如果该模型检验结果有统计学意义则提示模型拟合较差。本例中Hosmer and Lemeshow goodness of fit test检验没有统计学意义（P=0.871），提示模型拟合良好。
 * Omnibus Tests of Model Coefficients: 模型系数的综合检验 (与不纳入任何自变量的模型相比)。其中Model一行输出了Logistic回归模型中所有参数是否均为0的似然比检验结果。P<0.05表示本次拟合的模型中，纳入的变量中，至少有一个变量的OR值有统计学意义，即模型总体有意义。
