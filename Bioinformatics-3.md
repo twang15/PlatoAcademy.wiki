@@ -1,9 +1,21 @@
 ### [Chip-seq analysis](https://github.com/twang15/PlatoAcademy/issues/21)
 
+### Sequencing depth
+https://www.reneshbedre.com/blog/sequencing-coverage.html
+
+### Bioinformatics
+https://www.reneshbedre.com/tags/#bioinformatics
+
+### Gene expression units explained: RPM, RPKM, FPKM, TPM, DESeq, TMM, SCnorm, GeTMM, and ComBat-Seq
+https://www.reneshbedre.com/blog/expression_units.html
+
+### Volcano plot: differential expression
 
 ### Enrichment Analysis w/ Fisher's Exact Test
 ### Motif analysis
 ### t-SNE plot
+1. https://www.reneshbedre.com/blog/expression_units.html
+
 ### uMAP plot
 
 ### Interesting Research Questions
