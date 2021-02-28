@@ -135,6 +135,26 @@
 11. Lasso
 12 Tree-based selection
 
+![feature selection method](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s1.png)
+1. [Filter Methods deals with the following features]:(https://michael-fuchs-python.netlify.app/2019/09/27/wrapper-methods/#recursive-feature-elimination-rfe)
+* ![filter method](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s2.png)
+* “Highly correlated features”
+* “Constant features”
+* “Duplicate features”
+2. Wrapper method (iterative): the feature selection process is based on a specific machine learning algorithm that is to be applied to a particular record. It follows a **greedy search approach by evaluating all possible combinations** of features based on the evaluation criterion.
+* ![Fig](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s3.png)
+3. Differences between filter method and wrapper method
+* Filter methods do not incorporate a machine learning model in order to determine if a feature is good or bad whereas wrapper methods use a machine learning model and train it the feature to decide if it is essential for the final model or not.
+* Filter methods are much faster compared to wrapper methods as they do not involve training the models. On the other hand, wrapper methods are computationally costly, and in the case of massive datasets, wrapper methods are probably not the most effective feature selection method to consider.
+* Filter methods may fail to find the best subset of features in situations when there is not enough data to model the statistical correlation of the features, but wrapper methods can always provide the best subset of features because of their exhaustive nature.
+* Using features from wrapper methods in your final machine learning model can lead to overfitting as wrapper methods already train machine learning models with the features and it affects the true power of learning.
+4. Wrapper method:
+* **SelectKBest**: Select features according to the k highest scores. Other alternatives are **[SelectFpr/SelectFwe/SelectFDR/SelectPercentiles](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.SelectFpr.html#sklearn.feature_selection.SelectFpr)**, [SelectFpr details](https://stats.stackexchange.com/questions/328358/fpr-fdr-and-fwe-for-feature-selection)
+* **Forward Selection**: The procedure starts with an empty set of features. The best of the original features is determined and added to the reduced set. At each subsequent iteration, the best of the remaining original attributes is added to the set.
+* **Backward Elimination**: The procedure starts with the full set of features. At each step, it removes the worst attribute remaining in the set.
+* **Recursive Feature Elimination**: The procedure is almost the same as in the case of backward elimination. Almost … The advantage of RFE is that it works much faster.
+
+
 ### [Manipulation of Confusion Matrix](https://www.youtube.com/watch?v=85dtiMz9tSo)
 0. [Null accuracy](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
 1. [Confusion matrix](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
