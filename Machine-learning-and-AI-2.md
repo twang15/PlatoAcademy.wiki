@@ -62,3 +62,6 @@ A variant of LpOCV with p=2 known as leave-pair-out cross-validation has been re
 [Stratified k-fold cross-validation solved the problem of an imbalanced dataset](https://towardsdatascience.com/understanding-8-types-of-cross-validation-80c935a4976d)
 
 [It is necessary to make it clear that, the aim of CV is not to get one or multiple trained models for inference, but to estimate an unbiased generalization performance.](https://weina.me/nested-cross-validation/) 
+
+# Feature selection Methods
+![feature selection](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s1.png)
