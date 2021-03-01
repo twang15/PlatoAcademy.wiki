@@ -42,3 +42,9 @@ There are a number of variations on the k-fold cross validation procedure.
 1. What is SMOTE: **SMOTE is an over-sampling method and stands for Synthetic Minority Over-sampling Technique** . What it does is, it creates synthetic (not duplicate) samples of the minority class. Hence making the minority class equal to the majority class. SMOTE does this by selecting similar records and altering that record one column at a time by a random amount within the difference to the neighbouring records.
 2. **SMOTE should be only applied to the training data.** Because by oversampling only on the training data, none of the information in the test data is being used to create synthetic observations, therefore, no information will bleed from test data into the model training.
 3. **Do not use SMOTE before using feature selection methods.** Performing variable selection after using SMOTE should be done with some care because most variable selection methods assume that the samples are independent.
+4. [Five SMOTE Techniques](https://towardsdatascience.com/5-smote-techniques-for-oversampling-your-imbalance-data-b8155bdbe2b5)
+**SMOTE**
+**SMOTE-NC**
+**Borderline-SMOTE**
+**SVM-SMOTE**
+**ADASYN**
