@@ -77,3 +77,23 @@ There are a number of variations on the k-fold cross validation procedure.
 3. Deviance Residual: Square root of "2* (LL(Saturated model, x_i) - LL (Saturated model, x_i) ), [**the deviance residuals represent the square root of the contribution that each data point has to the overall Residual Deviance**](https://www.youtube.com/watch?v=JC56jS2gVUE)
 * Deviance Residuals are analogous to the residuals in ordinary least squares.
 * Use deviance residual to identify outliers. 
+
+### [Statistical Power](https://www.youtube.com/watch?v=Rsc5znwR5FA)
+1. **Power: is the probability that we will correctly reject the null hypothesis**, namely, power is the probability that we will get a small p-value ( < 0.05 or less)
+* when there is a lot overlap between the two distributions and we have a small sample size, we have relatively low power. We can increase Power by increasing the number of measurements we collect.
+* Power analysis will tell us how many measurements we need to collect to have a good amount of power.
+
+### [Power analysis](https://www.youtube.com/watch?v=VX_M3tIyiYk)
+1. **We do a Power Analysis to avoid p-hacking**.
+2. **A power analysis determines what sample size will ensure a high probability that we correctly reject the null hypothesis that there is no difference between the two groups.** In other words, if we use the Sample size recommended by the power analysis, we will know that, regardless of the p-value, we used enough data to make a good decision.
+3. Power is affected by two main factors:
+* How much overlap there is between the two distributions we want to identify with our study.
+* The sample size: the number of measurements we collect from each group.
+* a power of 0.8, meaning that we have at least 80% chance of correctly rejecting the null hypothesis.
+4. Determine sample size by power analysis steps:
+* Determine the power, a value between 0 and 1, usually 0.8
+* Determine alpha (significance level), a value between 0 and 1, usually 0.05
+* Determine the overlap, measure by d (effect size) = The estimated difference in the means / Pooled estimated standard deviations: affected by both population mean and standard deviation
+* * one way to pool the estimated standard deviations, sqrt((s1^2 + s2^2) / 2) or sqrt ( (s1^2*(n1-1) + s2^2 *(n2-1)) / (n1-1 + n2 -1))
+* * in general, the mean and the standard deviations can be estimated with prior data, a literature search, or in a worst case scenario, an educated guess.
+* Use "Statistical power calculator" and inputs with the power, alpha, d, to obtain the recommended sample size.
