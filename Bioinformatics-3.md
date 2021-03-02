@@ -1,3 +1,22 @@
+### Feature selection: Filter method
+1. Filter method applies a statistical measure to assign a scoring to each feature.Then we can decide to keep or remove those features based on those scores. **The methods are often univariate and consider the feature independently, or with regard to the dependent variable.**
+2. Four approaches
+* Missing Value Ratio Threshold: remove those features which are having missing values more than a threshold.
+* Variance Threshold: [VarianceThreshold in sklearn](https://scikit-learn.org/stable/modules/feature_selection.html)
+* Chi2 Test:
+* Anova Test
+
+### [Feature selection vs Dimensionality reduction?](https://www.upskillpoint.com/machine%20learning/2020/03/11/feature-selection-using-embedded-method/)
+1. Feature selection isn’t like dimensionality reduction. Both methods are used to lessen the quantity of features/attributes in the dataset, however a dimensionality reduction technique accomplish that by way of developing new combos of features, where as feature selection techniques include and exclude features present within the dataset without changing them.
+* Dimensionality reduction techniques : Principal Component Analysis, Singular Value Decomposition.
+* Feature Selection techniques : Filter method, Wrapper method, Embedded method
+
+### [Feature selection: Embedded method](https://www.upskillpoint.com/machine%20learning/2020/03/11/feature-selection-using-embedded-method/)
+1. Embedded methods selects the important features while the model is being trained, You can say few model training algorithms already implements a feature selection process while getting trained with the data.
+* Lasso Regression
+* Ridge regression
+* decision tree
+
 ### [Chip-seq analysis](https://github.com/twang15/PlatoAcademy/issues/21)
 
 ### Sequencing depth
