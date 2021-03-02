@@ -38,6 +38,9 @@ There are a number of variations on the k-fold cross validation procedure.
 1. At first, please remember, that multicollinearity is not a binary thing, therefore it can not be handled or not-handled as 0 and 1. Every method used to handle multicollinearity will handle it to some extent - better or worse - often risking removing of important variables, when the filter is stronger or just by bad luck. One may think about it as of a trade-off and every cure at some point might be worse than disease. This is the reason of such articles as Performance of some variable selection methods when multicollinearity is present, which give more complex, but better-than-general answers. **The main conclusion from their existence is that different methods may perform differently in different contexts.**
 2. **PRACTICAL NOTE**: Sometimes is much easier just to run some things and then look how they performed. (Tao: use VIF to check multicollinearity after each RFE iteration)
 
+### Odds, Odds ratio, log Odds ratio
+![def](https://miro.medium.com/max/1006/0*VFWSY8ueFZYeyPwJ.png)
+
 ### SMOTE
 1. What is SMOTE: **SMOTE is an over-sampling method and stands for Synthetic Minority Over-sampling Technique** . What it does is, it creates synthetic (not duplicate) samples of the minority class. Hence making the minority class equal to the majority class. SMOTE does this by selecting similar records and altering that record one column at a time by a random amount within the difference to the neighbouring records.
 2. **SMOTE should be only applied to the training data.** Because by oversampling only on the training data, none of the information in the test data is being used to create synthetic observations, therefore, no information will bleed from test data into the model training.
@@ -48,3 +51,29 @@ There are a number of variations on the k-fold cross validation procedure.
 **Borderline-SMOTE**
 **SVM-SMOTE**
 **ADASYN**
+
+### Generalized Linear Model
+1. Logistic Regression
+2. Linear Regression
+* Simple Linear Regression
+* Multiple Linear Regression
+3. Other models
+
+### Linear models for t-test and ANOVA
+### Saturated model, null model,
+1. Deviance: the Null and Residual Deviance are very frequently reported. In contrast, the LL(proposed model) and LL(Null model) are not always reported.
+* Residual Deviance: 2*(LL(Saturated Model) - LL(Proposed Model)). For this Chi-square test to work correctly, the Proposed Model and Saturated Model have to be **nested**.
+* Null Deviance: 2*(LL(Saturated Model) - LL(Null Model)). The "2 times" makes the difference in these log-likelihoods have a Chi-squared distribution with degrees of freedom equal to the difference in the number of parameters.
+* Difference in deviance: **Null deviance - Residual deviance**
+* * can be used to calculate the p-value for the log-likehood R^2.
+* * it is a Chi-square value with degrees of freedom equal to the difference in the number of parameters for the Proposed model and the null Model.
+* Alternatively, we can calculate the significance of the R^2 directly by comparing the Proposed model to the Null Model, since the Null model is nested with the Proposed Model
+* * 2*( LL(proposed model) - LL (Null model) ), the "2 times" part makes the difference in these log-likehood have a Chi-squared distribution with degrees of freedom equal to the difference in the number of model parameters.
+* Why Saturated model can be ignored entirely when we do Logistic Regression:
+* * [LL(Saturated model) is zero for Logistic regression](https://www.youtube.com/watch?v=9T0wlKdew6I)
+2. For Generalized Linear Models, R^2 is the **effect size** and p-value is the statistical significance (whether it is by chance) for this **effect size**.
+* R^2 = ( LL(Null model) - LL(Proposed Model) ) / ( LL(Null model) - LL(Saturated model) )
+* Chi-square statistics for the p-value of R^2: Null deviance - Residual deviance = 2*(LL(Saturated Model) - LL(Null Model)) - 2*(LL(Saturated Model) - LL(Proposed Model)) = 2*( LL(proposed model) - LL (Null model) ), the "2 times" part makes the difference in these log-likehood have a Chi-squared distribution with degrees of freedom equal to the difference in the number of model parameters
+3. Deviance Residual: Square root of "2* (LL(Saturated model, x_i) - LL (Saturated model, x_i) ), [**the deviance residuals represent the square root of the contribution that each data point has to the overall Residual Deviance**](https://www.youtube.com/watch?v=JC56jS2gVUE)
+* Deviance Residuals are analogous to the residuals in ordinary least squares.
+* Use deviance residual to identify outliers. 
