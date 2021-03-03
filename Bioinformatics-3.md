@@ -1,4 +1,4 @@
-### Feature selection: Filter method
+### [Feature selection: Filter method](https://www.upskillpoint.com/machine%20learning/2020/03/11/feature-selection-using-filter-method/)
 1. Filter method applies a statistical measure to assign a scoring to each feature.Then we can decide to keep or remove those features based on those scores. **The methods are often univariate and consider the feature independently, or with regard to the dependent variable.**
 2. Four approaches
 * Missing Value Ratio Threshold: remove those features which are having missing values more than a threshold.
@@ -16,6 +16,16 @@
 * Lasso Regression
 * Ridge regression
 * decision tree
+
+
+### [**AIC** (Akaike Information Criterion)](https://www.youtube.com/watch?v=C4N3_XJJ-jU)
+1. For logistic regression, it is just the Residual Deviance adjusted for the number of parameters in the model.
+2. **AIC can be used to compare one model to another.**
+3. Number of Fisher Scoring iterations: tells us how quickly the glm() function converged on the maximum likelihood estimates for the coefficients.
+
+### **McFadden's Pseudo R^2**
+
+### Dispersion parameter
 
 ### [Chip-seq analysis](https://github.com/twang15/PlatoAcademy/issues/21)
 
