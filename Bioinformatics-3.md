@@ -23,7 +23,7 @@
 2. **AIC can be used to compare one model to another.**
 3. Number of Fisher Scoring iterations: tells us how quickly the glm() function converged on the maximum likelihood estimates for the coefficients.
 
-### Explainability
+### Model Interpretability and Explainability
 1. Logistic Regression: [Marginal Effects](https://clas.ucdenver.edu/marcelo-perraillon/sites/default/files/attached-files/perraillon_marginal_effects_lecture_lisbon_0.pdf)
 
 ### **McFadden's Pseudo R^2**
