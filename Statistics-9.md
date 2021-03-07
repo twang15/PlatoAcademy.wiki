@@ -51,7 +51,7 @@
 4. [Exp (B)和95% CI for EXP (B)表示相应变量的OR值和其95%可信区间。**对于分类变量，OR值的含义为：相对于赋值较低的研究对象（gender赋值为“0”的为女性），赋值较高的研究对象（男性）患心脏病的风险是多少（7.026倍）。对于连续变量，OR值的含义为：自变量每增加一个单位（年龄每增加1岁），发生结局的风险增加的倍数（1.089倍）。**](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247490365&idx=1&sn=df936b880cc7f02b4590b21fa681748a&chksm=eae1defcdd9657ea24714a14684d3c554113d32864a446479588b96c1bea8efcb00c63924b00&scene=178&cur_album_id=1412210414729134080#rd)
 5. [Experiment report 模版](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247487734&idx=1&sn=c156b87b76bedcb6aac7b7313b3ceebf&chksm=eae1d537dd965c217a8976f6bf7e0af9ce5ea0cbf72822a73f7523c8a4716acdb69be3ea9858&scene=178&cur_album_id=1412210414729134080#rd)
 
-### [Logistics regression for Ordinal multiple categories (有序多分类Logistic回归)](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247485197&idx=1&sn=d834c3a859639dfbb78639773e50804d&chksm=eae1c2ccdd964bda74c3dcccd5309e85c2bc7f94a00aff020dea48c8fec3ff880460d8979b68&scene=178&cur_album_id=1412210414729134080#rd)
+### [Logistics regression for Ordinal multiple categories (ordinal logistic regression, 有序多分类Logistic回归)](https://mp.weixin.qq.com/s?__biz=MzI2OTQyMzc5MA==&mid=2247485197&idx=1&sn=d834c3a859639dfbb78639773e50804d&chksm=eae1c2ccdd964bda74c3dcccd5309e85c2bc7f94a00aff020dea48c8fec3ff880460d8979b68&scene=178&cur_album_id=1412210414729134080#rd)
 1. 有序多分类Logistic回归的假设是，拆分后的几个二元Logistic回归的自变量系数相等，仅常数项不等。其结果也只输出一组自变量的系数。有序多分类的Logistic回归模型中，必须对自变量系数相等的假设进行检验（又称平行线检验）。如果不满足平行线假设，则考虑使用无序多分类Logistic回归或其他统计方法。假设1-2都是对研究设计的假设，需要研究者根据研究设计进行判断，所以这里主要对数据的假设3-4进行检验。
 * 假设1：因变量唯一，且为有序多分类变量，如城市综合竞争力等级可以分为高、中、低；某病的治疗效果分为痊愈、有效、无效等。
 * 假设2：存在一个或多个自变量，可为连续、有序多分类或无序分类变量。
