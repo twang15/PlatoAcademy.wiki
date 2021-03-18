@@ -20,9 +20,13 @@ There are a number of variations on the k-fold cross validation procedure.
 
 **Stratified**: The splitting of data into folds may be governed by criteria such as ensuring that each fold has the same proportion of observations with a given categorical value, such as the class outcome value. This is called stratified cross-validation.
 
-**Repeated**: This is where the k-fold cross-validation procedure is repeated n times, where importantly, the data sample is shuffled prior to each repetition, which results in a different split of the sample.
-
-**Nested**: This is where k-fold cross-validation is performed within each fold of cross-validation, often to perform hyperparameter tuning during model evaluation. This is called nested cross-validation or double cross-validation.
+**Repeated**: [This is where the k-fold cross-validation procedure is repeated n times, where importantly, the data sample is shuffled prior to each repetition, which results in a different split of the sample.](https://machinelearningmastery.com/repeated-k-fold-cross-validation-with-python/)
+* * The approach is suited for small- to modestly-sized datasets and/or models that are not too computationally costly to fit and evaluate. This suggests that the approach may be appropriate for linear models and not appropriate for slow-to-fit models like deep learning neural networks.
+* * Importantly, each repeat of the k-fold cross-validation process must be performed on the same dataset split into different folds.
+* * The estimate of model performance via single run k-fold cross-validation can be noisy.
+**Nested**: [This is where k-fold cross-validation is performed within each fold of cross-validation, often to perform hyperparameter tuning during model evaluation. This is called nested cross-validation or double cross-validation.](https://machinelearningmastery.com/nested-cross-validation-for-machine-learning-with-python/)
+* * The outer CV is to accurately evaluate the performance of the learned model, so that it is reliable to compare different models (i.e., to conclude which model (decision tree or random forest or SVM or logistic regression) performs the best. Outer CV is equivalent to evaluate the performance of a learned model (trained on training set) on the testing set for train-test split, but it performs multiple times instead of once.
+* * The inner CV is to accurately evaluate the performance of different hyper-parameters (or/and feature selection) with multiple tests, so as to select the optimal <hyper-parameters, feature sets> combinations reliably. Not just evaluate the performance of a configuration (hyper-parameter + feature set) once, but instead multiple times and calculate the average the performance numbers as the estimated performance.
 
 ### [Relationship between Hyper-parameter tuning, Feature selection, and Cross-validation](https://stats.stackexchange.com/questions/264533/how-should-feature-selection-and-hyperparameter-optimization-be-ordered-in-the-m)
 1. In practice that may not really be feasible though. In general, if you cannot afford to evaluate all the possible combinations, I'd recommend:
