@@ -21,6 +21,7 @@ There are a number of variations on the k-fold cross validation procedure.
 **Stratified**: The splitting of data into folds may be governed by criteria such as ensuring that each fold has the same proportion of observations with a given categorical value, such as the class outcome value. This is called stratified cross-validation.
 
 **Repeated**: [This is where the k-fold cross-validation procedure is repeated n times, where importantly, the data sample is shuffled prior to each repetition, which results in a different split of the sample.](https://machinelearningmastery.com/repeated-k-fold-cross-validation-with-python/)
+* * [**Repeated stratified 10-fold cross-validation is a best practice for classification.**](https://machinelearningmastery.com/data-preparation-without-data-leakage/)
 * * The approach is suited for small- to modestly-sized datasets and/or models that are not too computationally costly to fit and evaluate. This suggests that the approach may be appropriate for linear models and not appropriate for slow-to-fit models like deep learning neural networks.
 * * Importantly, each repeat of the k-fold cross-validation process must be performed on the same dataset split into different folds.
 * * The estimate of model performance via single run k-fold cross-validation can be noisy.
