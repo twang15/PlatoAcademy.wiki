@@ -249,61 +249,6 @@ First, a model is fit on the dataset, such as a model that does not support nati
 7. Feature Selection with Importance
 * LogisticRegress using RandomForest to select top features
 
-### [Ensemble learning: a machine learning paradigm where multiple models (often called “weak learners”) are trained to solve the same problem and combined to get better results. The main hypothesis is that when weak models are correctly combined we can obtain more accurate and/or robust models](https://towardsdatascience.com/ensemble-methods-bagging-boosting-and-stacking-c9214a10a205)
-![bias, variance and test error](https://miro.medium.com/max/1120/1*kISLC1Udq0m6g5kwHhMuJg@2x.png)
-0. **weak learners** (or base models) models that can be used as building blocks for designing more complex models by combining several of them. Characteristics of weak learners:
-* high bias: low degree of freedom
-* high variance: two much degree of freedom
-
-**the idea of ensemble methods** is to try reducing bias and/or variance of such weak learners by combining several of them together in order to create a strong learner (or ensemble model) that achieves better performances. One important point is that **our choice of weak learners should be coherent with the way we aggregate these models. ** If we choose base models with low bias but high variance, it should be with an aggregating method that tends to reduce variance whereas if we choose base models with low variance but high bias, it should be with an aggregating method that tends to reduce bias
-* homogenous ensemble model: the same weak models as the building block
-* heterogeneous ensembles model: different weak models as the building block
-
-1. Three major kinds of meta-algorithms that aims at combining weak learners:
-* **bagging**, that often considers homogeneous weak learners, learns them independently from each other in parallel and combines them following some kind of deterministic averaging process
-* **boosting**, that often considers homogeneous weak learners, learns them sequentially in a very adaptative way (a base model depends on the previous ones) and combines them following a deterministic strategy
-* **stacking**, that often considers heterogeneous weak learners, learns them in parallel and combines them by training a meta-model to output a prediction based on the different weak models predictions
-* Very roughly, we can say that **bagging** will mainly focus at getting an ensemble model with less variance than its components whereas boosting and stacking will mainly try to produce strong models less biased than their components (even if variance can also be reduced).
-2. bagging: bootstrap aggregating, aims at producing an ensemble model that is more robust than the individual models composing it.
-
-* boosting
-* * adaptative boosting (adaboost)
-* * gradient boosting
-* stacking
-* bootstrapping
-* random forest
-1. 
-
-
-### XGBoost
-1. [How to Develop Your First XGBoost Model in Python](https://machinelearningmastery.com/develop-first-xgboost-model-python-scikit-learn/)
-2. [Data Preparation for Gradient Boosting with XGBoost in Python](https://machinelearningmastery.com/data-preparation-gradient-boosting-xgboost-python/)
-3. [Avoid Overfitting By Early Stopping With XGBoost In Python](https://machinelearningmastery.com/avoid-overfitting-by-early-stopping-with-xgboost-in-python/)
-* **Early stopping** is an approach to training complex machine learning models to avoid overfitting.
-* It works by monitoring the performance of the model that is being trained on a separate test dataset and stopping the training procedure once the performance on the test dataset has not improved after a fixed number of training iterations.
-* It avoids overfitting by attempting to automatically select the inflection point where performance on the test dataset starts to decrease while performance on the training dataset continues to improve as the model starts to overfit.
-* The performance measure may be the loss function that is being optimized to train the model (such as logarithmic loss), or an external metric of interest to the problem in general (such as classification accuracy)
-* It is generally a good idea to select the early_stopping_rounds as a reasonable function of the total number of training epochs (10% in this case) or attempt to correspond to the period of inflection points as might be observed on plots of learning curves.
-4. [A Gentle Introduction to the Gradient Boosting Algorithm for Machine Learning](https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/)
-* The weak learners in AdaBoost are decision trees with a single split, called decision stumps for their shortness.
-* AdaBoost works by weighting the observations, putting more weight on difficult to classify instances and less on those already handled well. New weak learners are added sequentially that focus their training on the more difficult patterns.
-* Predictions are made by majority vote of the weak learners’ predictions, weighted by their individual accuracy. The most successful form of the AdaBoost algorithm was for binary classification problems and was called AdaBoost.M1.
-
-### Adaboost and Gradient Boosting
-Generalization of AdaBoost as Gradient Boosting
-1. Gradient boosting involves three elements:
-* A loss function to be optimized: regression may use a squared error and classification may use logarithmic loss
-* A weak learner to make predictions: Decision trees are used as the weak learner in gradient boosting.
-* An additive model to add weak learners to minimize the loss function: Trees are added one at a time, and existing trees in the model are not changed. A gradient descent procedure is used to minimize the loss when adding trees.
-2. 4 enhancements to basic gradient boosting:
-* Tree Constraints
-* Shrinkage
-* Random sampling
-* Penalized Learning
-3. [Many resources on Gradient Boosting](https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/)
-
-### L1/L2 regularization
-
 ### [Manipulation of Confusion Matrix](https://www.youtube.com/watch?v=85dtiMz9tSo)
 0. [Null accuracy](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
 1. [Confusion matrix](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
