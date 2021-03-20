@@ -134,13 +134,59 @@
 8. [**mlxtend**, Forward selection, 9. Backward elimination, 10. Step-wise selection](http://rasbt.github.io/mlxtend/user_guide/feature_selection/SequentialFeatureSelector/)
 11. Lasso
 12 Tree-based selection
+13. Relation between feature selection and dimensionality reduction: The difference is that [**feature selection select features to keep or remove from the dataset, whereas dimensionality reduction create a projection of the data resulting in entirely new input features.**](https://machinelearningmastery.com/feature-selection-with-real-and-categorical-data/) As such, dimensionality reduction is an alternate to feature selection rather than a type of feature selection.
+14. Feature selection and Dimensionality reduction 
+* Feature Selection: Select a subset of input features from the dataset.
+* * Unsupervised: Do not use the target variable (e.g. remove redundant variables).
+* * * Correlation
+* * Supervised: Use the target variable (e.g. remove irrelevant variables).
+* * * Wrapper: Search for well-performing subsets of features.
+* * * * RFE
+* * * Filter: Select subsets of features based on their relationship with the target.
+* * * * Statistical Methods
+* * * * Feature Importance Methods
+* * * Intrinsic: Algorithms that perform automatic feature selection during training.
+* * * * Decision Trees
+* Dimensionality Reduction: Project input data into a lower-dimensional feature space.
+
+![Overview](https://machinelearningmastery.com/wp-content/uploads/2019/11/Overview-of-Feature-Selection-Techniques3.png)
+
+![Variables](https://machinelearningmastery.com/wp-content/uploads/2020/06/Overview-of-Data-Variable-Types2.png)
 
 ![feature selection method](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s1.png)
-1. [Filter Methods deals with the following features]:(https://michael-fuchs-python.netlify.app/2019/09/27/wrapper-methods/#recursive-feature-elimination-rfe)
+0. [One way to think about feature selection methods are in terms of **supervised and unsupervised** methods. An important distinction to be made in feature selection is that of supervised and unsupervised methods. When the outcome is ignored during the elimination of predictors, the technique is unsupervised.](https://machinelearningmastery.com/feature-selection-with-real-and-categorical-data/). 
+* Unsupervised feature selection techniques ignores the target variable, such as methods that remove redundant variables using correlation. Supervised feature selection techniques use the target variable, such as methods that remove irrelevant variables.
+1. [Filter Methods deals with the following features]:(https://michael-fuchs-python.netlify.app/2019/09/27/wrapper-methods/#recursive-feature-elimination-rfe): Filter feature selection methods use statistical techniques to evaluate the relationship between each input variable and the target variable, and these scores are used as the basis to choose (filter) those input variables that will be used in the model.
+* **intrinsic feature selection method**: there are some machine learning algorithms that perform feature selection automatically as part of learning the model.
+* * LASSO
+* * Decision Tree
+* * Tree-based method: e.g., RandomForest
+* * Rule-based method: MARS
 * ![filter method](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s2.png)
 * “Highly correlated features”
 * “Constant features”
 * “Duplicate features”
+* **Filter method is Statistical-based feature selection**: involve evaluating the relationship between each input variable and the target variable using statistics and selecting those input variables that have the strongest relationship with the target variable. These methods can be fast and effective, although the choice of statistical measures depends on the data type of both the input and output variables.
+* Univariate feature selection: The statistical measures used in filter-based feature selection are generally calculated one input variable at a time with the target variable. As such, they are referred to as univariate statistical measures. This may mean that any interaction between input variables is not considered in the filtering process. Most of these techniques are univariate, meaning that they evaluate each predictor in isolation. In this case, the existence of correlated predictors makes it possible to select important, but redundant, predictors. The obvious consequences of this issue are that too many predictors are chosen and, as a result, collinearity problems arise.
+
+**univariate statistical measures** that can be used for filter-based feature selection
+
+![univariate statistical measures that can be used for filter-based feature selection](https://machinelearningmastery.com/wp-content/uploads/2019/11/How-to-Choose-Feature-Selection-Methods-For-Machine-Learning.png)
+
+* The scikit-learn library provides an implementation of most of the useful statistical measures.
+* * Pearson’s Correlation Coefficient: f_regression()
+* * ANOVA: f_classif()
+* * Chi-Squared: chi2()
+* * Mutual Information: mutual_info_classif() and mutual_info_regression()
+* The SciPy library provides an implementation of many more statistics, such as **Kendall’s tau** (kendalltau) and **Spearman’s rank correlation** (spearmanr).
+
+* The scikit-learn library also provides many different filtering methods once statistics have been calculated for each input variable with the target.
+* * Select the top k variables: **SelectKBest**
+* * Select the top percentile variables: **SelectPercentile**
+* Transformations to perform for trying more methods
+* * Binning: from numerical to categorical
+* * Nominal to Ordinal
+* * **Some statistical measures assume properties of the variables, such as Pearson’s that assumes a Gaussian probability distribution to the observations and a linear relationship.** You can transform the data to meet the expectations of the test and try the test regardless of the expectations and compare results
 2. Wrapper method (iterative): the feature selection process is based on a specific machine learning algorithm that is to be applied to a particular record. It follows a **greedy search approach by evaluating all possible combinations** of features based on the evaluation criterion.
 * ![Fig](https://michael-fuchs-python.netlify.app/post/2019-09-27-wrapper-methods_files/p20s3.png)
 3. Differences between filter method and wrapper method
@@ -166,6 +212,97 @@
 * * Tree-based feature selection: [Tree-based estimators (see the sklearn.tree module and forest of trees in the sklearn.ensemble module) can be used to compute impurity-based feature importances, which in turn can be used to discard irrelevant features (when coupled with the SelectFromModel meta-transformer)](https://scikit-learn.org/stable/modules/feature_selection.html#feature-selection-using-selectfrommodel)
 5. Differences between RFE, SelectFromModel, and Sequential feature selection
 * **SFS differs from RFE and SelectFromModel in that it does not require the underlying model to expose a coef_ or feature_importances_ attribute**. [It may however be slower considering that more models need to be evaluated, compared to the other approaches. For example in backward selection, the iteration going from m features to m - 1 features using k-fold cross-validation requires fitting m * k models, while RFE would require only a single fit, and SelectFromModel always just does a single fit and requires no iterations.](https://scikit-learn.org/stable/modules/feature_selection.html#feature-selection)
+
+### [Feature importance](https://machinelearningmastery.com/calculate-feature-importance-with-python/)
+1. many types and sources of feature importance scores
+* statistical correlation scores, 
+* coefficients calculated as part of linear models, 
+* decision trees
+* permutation importance scores
+2. Importance of Feature importance
+* **Feature importance scores can provide insight into the dataset.** The relative scores can highlight which features may be most relevant to the target, and the converse, which features are the least relevant. This may be interpreted by a domain expert and could be used as the basis for gathering more or different data.
+* * provide guidelines to data acquisition: which features to collect
+* **Feature importance scores can provide insight into the model.** Most importance scores are calculated by a predictive model that has been fit on the dataset. Inspecting the importance score provides insight into that specific model and which features are the most important and least important to the model when making a prediction. This is a type of model interpretation that can be performed for those models that support it.
+* * help interpretation of the final model, esp. by domain experts
+* **Feature importance can be used to improve a predictive model.** This can be achieved by using the importance scores to select those features to delete (lowest scores) or those features to keep (highest scores). This is a type of feature selection and can simplify the problem that is being modeled, speed up the modeling process (deleting features is called dimensionality reduction), and in some cases, improve the performance of the model.
+* * speed up model training
+* * improve model performance with feature selection
+* * improve model interpretability
+3. **Coefficients** as feature importance for classification and regression: Linear machine learning models
+* logistic regression
+* linear regression
+* logistic/linear with regularization, such as LASSO, Ridge regression, and elastic net
+* These coefficients can provide the basis for a crude feature importance score. **This assumes that the input variables have the same scale or have been scaled prior to fitting a model.**
+4. Decision tree algorithms like classification and regression trees (CART) offer importance scores based on the reduction in the criterion used to select split points, like **Gini or entropy**
+* Decision Tree
+* ensembles of decision trees
+* * random forest
+* * stochastic gradient boosting algorithms
+* * bagging and extra trees algorithms
+5. XGBoost Feature Importance: XGBoost is a library that provides an efficient and effective implementation of the stochastic gradient boosting algorithm. This algorithm can be used with scikit-learn via the **XGBRegressor** and **XGBClassifier** classes.
+* GradientBoostingClassifier
+* GradientBoostingRegressor
+6. Permutation Feature Importance: a technique for calculating relative importance scores that is independent of the model used.
+First, a model is fit on the dataset, such as a model that does not support native feature importance scores. Then the model is used to make predictions on a dataset, although the values of a feature (column) in the dataset are scrambled. This is repeated for each feature in the dataset. Then this whole process is repeated 3, 5, 10 or more times. The result is a mean importance score for each input feature (and distribution of scores given the repeats). This approach can be used for regression or classification and requires that a performance metric be chosen as the basis of the importance score, such as the mean squared error for regression and accuracy for classification.
+* KNeighborsRegressor: does not support feature selection natively
+* KNeighborsClassifier
+7. Feature Selection with Importance
+* LogisticRegress using RandomForest to select top features
+
+### [Ensemble learning: a machine learning paradigm where multiple models (often called “weak learners”) are trained to solve the same problem and combined to get better results. The main hypothesis is that when weak models are correctly combined we can obtain more accurate and/or robust models](https://towardsdatascience.com/ensemble-methods-bagging-boosting-and-stacking-c9214a10a205)
+![bias, variance and test error](https://miro.medium.com/max/1120/1*kISLC1Udq0m6g5kwHhMuJg@2x.png)
+0. **weak learners** (or base models) models that can be used as building blocks for designing more complex models by combining several of them. Characteristics of weak learners:
+* high bias: low degree of freedom
+* high variance: two much degree of freedom
+
+**the idea of ensemble methods** is to try reducing bias and/or variance of such weak learners by combining several of them together in order to create a strong learner (or ensemble model) that achieves better performances. One important point is that **our choice of weak learners should be coherent with the way we aggregate these models. ** If we choose base models with low bias but high variance, it should be with an aggregating method that tends to reduce variance whereas if we choose base models with low variance but high bias, it should be with an aggregating method that tends to reduce bias
+* homogenous ensemble model: the same weak models as the building block
+* heterogeneous ensembles model: different weak models as the building block
+
+1. Three major kinds of meta-algorithms that aims at combining weak learners:
+* **bagging**, that often considers homogeneous weak learners, learns them independently from each other in parallel and combines them following some kind of deterministic averaging process
+* **boosting**, that often considers homogeneous weak learners, learns them sequentially in a very adaptative way (a base model depends on the previous ones) and combines them following a deterministic strategy
+* **stacking**, that often considers heterogeneous weak learners, learns them in parallel and combines them by training a meta-model to output a prediction based on the different weak models predictions
+* Very roughly, we can say that **bagging** will mainly focus at getting an ensemble model with less variance than its components whereas boosting and stacking will mainly try to produce strong models less biased than their components (even if variance can also be reduced).
+2. bagging: bootstrap aggregating, aims at producing an ensemble model that is more robust than the individual models composing it.
+
+* boosting
+* * adaptative boosting (adaboost)
+* * gradient boosting
+* stacking
+* bootstrapping
+* random forest
+1. 
+
+
+### XGBoost
+1. [How to Develop Your First XGBoost Model in Python](https://machinelearningmastery.com/develop-first-xgboost-model-python-scikit-learn/)
+2. [Data Preparation for Gradient Boosting with XGBoost in Python](https://machinelearningmastery.com/data-preparation-gradient-boosting-xgboost-python/)
+3. [Avoid Overfitting By Early Stopping With XGBoost In Python](https://machinelearningmastery.com/avoid-overfitting-by-early-stopping-with-xgboost-in-python/)
+* **Early stopping** is an approach to training complex machine learning models to avoid overfitting.
+* It works by monitoring the performance of the model that is being trained on a separate test dataset and stopping the training procedure once the performance on the test dataset has not improved after a fixed number of training iterations.
+* It avoids overfitting by attempting to automatically select the inflection point where performance on the test dataset starts to decrease while performance on the training dataset continues to improve as the model starts to overfit.
+* The performance measure may be the loss function that is being optimized to train the model (such as logarithmic loss), or an external metric of interest to the problem in general (such as classification accuracy)
+* It is generally a good idea to select the early_stopping_rounds as a reasonable function of the total number of training epochs (10% in this case) or attempt to correspond to the period of inflection points as might be observed on plots of learning curves.
+4. [A Gentle Introduction to the Gradient Boosting Algorithm for Machine Learning](https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/)
+* The weak learners in AdaBoost are decision trees with a single split, called decision stumps for their shortness.
+* AdaBoost works by weighting the observations, putting more weight on difficult to classify instances and less on those already handled well. New weak learners are added sequentially that focus their training on the more difficult patterns.
+* Predictions are made by majority vote of the weak learners’ predictions, weighted by their individual accuracy. The most successful form of the AdaBoost algorithm was for binary classification problems and was called AdaBoost.M1.
+
+### Adaboost and Gradient Boosting
+Generalization of AdaBoost as Gradient Boosting
+1. Gradient boosting involves three elements:
+* A loss function to be optimized: regression may use a squared error and classification may use logarithmic loss
+* A weak learner to make predictions: Decision trees are used as the weak learner in gradient boosting.
+* An additive model to add weak learners to minimize the loss function: Trees are added one at a time, and existing trees in the model are not changed. A gradient descent procedure is used to minimize the loss when adding trees.
+2. 4 enhancements to basic gradient boosting:
+* Tree Constraints
+* Shrinkage
+* Random sampling
+* Penalized Learning
+3. [Many resources on Gradient Boosting](https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/)
+
+### L1/L2 regularization
 
 ### [Manipulation of Confusion Matrix](https://www.youtube.com/watch?v=85dtiMz9tSo)
 0. [Null accuracy](https://github.com/justmarkham/scikit-learn-videos/blob/master/09_classification_metrics.ipynb)
