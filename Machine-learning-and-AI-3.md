@@ -29,6 +29,11 @@ There are a number of variations on the k-fold cross validation procedure.
 * * The inner CV is to accurately evaluate the performance of different hyper-parameters (or/and feature selection) with multiple tests, so as to select the optimal <hyper-parameters, feature sets> combinations reliably. Not just evaluate the performance of a configuration (hyper-parameter + feature set) once, but instead multiple times and calculate the average the performance numbers as the estimated performance.
 
 **Nested**: [This is where k-fold cross-validation is performed within each fold of cross-validation, often to perform hyperparameter tuning during model evaluation. This is called nested cross-validation or double cross-validation.](https://machinelearningmastery.com/nested-cross-validation-for-machine-learning-with-python/)
+* How the final model is configured w/ Nested CV?
+* 1. An algorithm is selected based on its performance on the outer loop of nested cross-validation.
+* 2. Then the inner-procedure is applied to the entire dataset.
+* 3. The hyperparameters found during this final search are then used to configure a final model.
+* 4. The final model is fit on the entire dataset.
 
 ### [Relationship between Hyper-parameter tuning, Feature selection, and Cross-validation](https://stats.stackexchange.com/questions/264533/how-should-feature-selection-and-hyperparameter-optimization-be-ordered-in-the-m)
 1. In practice that may not really be feasible though. In general, if you cannot afford to evaluate all the possible combinations, I'd recommend:
