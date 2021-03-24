@@ -67,6 +67,10 @@
 * Comparing XGBoost and **Spark Gradient Boosted Trees** using a single node is not the right comparison. Spark GBT is designed for multi-computer processing, if you add more nodes, the processing time dramatically drops while Spark manages the cluster. **XGBoost can be run on a distributed cluster, but on a Hadoop cluster**.
 * **XGBoost and Gradient Boosted Trees are bias-based**. They reduce variance too, but not as good as variance-based models like Random Forest), so when you are dealing with Kaggle datasets XGBoost works well, **but when you are dealing with the real world and data streaming problem, Random Forest is a more stable model** (stability in terms of handling high variance data which happens a lot in streaming data)
 * Like Adaboost does XGB also weigh each sample differently for subsequent models
+6. [Feature Importance and Feature Selection With XGBoost in Python](https://machinelearningmastery.com/feature-importance-and-feature-selection-with-xgboost-in-python/)
+* Importance is calculated for a single decision tree by the amount that each attribute split point improves the performance measure, weighted by the number of observations the node is responsible for. The performance measure may be the purity (Gini index) used to select the split points or another more specific error function.
+7. [A Gentle Introduction to XGBoost for Applied Machine Learning](https://machinelearningmastery.com/gentle-introduction-xgboost-applied-machine-learning/)
+* Many XGBoost resources
 
 ### Adaboost and Gradient Boosting
 Generalization of AdaBoost as Gradient Boosting
