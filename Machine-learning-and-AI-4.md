@@ -44,6 +44,11 @@
 * XGBoost sklearn APIs: https://xgboost.readthedocs.io/en/latest/python/python_api.html#module-xgboost.sklearn
 * XGBoost parameters: https://xgboost.readthedocs.io/en/latest//parameter.html
 2. [Data Preparation for Gradient Boosting with XGBoost in Python](https://machinelearningmastery.com/data-preparation-gradient-boosting-xgboost-python/)
+* **XGBoost model is configured to automatically model the multiclass classification problem using the multi:softprob objective**, a variation on the softmax loss function to model class probabilities. This suggests that internally, that the output class is converted into a one hot type encoding automatically.
+* **XGBoost framework chose the ‘binary:logistic‘ objective automatically, the right objective for this binary classification problem**.
+* XGBoost can automatically learn how to best handle missing data
+* * Missing value default should be set to 0 for XGBoost
+* It is common to use a mean or a median for the column. We can easily impute the missing data using the **scikit-learn SimpleImputer class**.
 3. [Avoid Overfitting By Early Stopping With XGBoost In Python](https://machinelearningmastery.com/avoid-overfitting-by-early-stopping-with-xgboost-in-python/)
 * **Early stopping** is an approach to training complex machine learning models to avoid overfitting.
 * It works by monitoring the performance of the model that is being trained on a separate test dataset and stopping the training procedure once the performance on the test dataset has not improved after a fixed number of training iterations.
