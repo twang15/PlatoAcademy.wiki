@@ -85,4 +85,7 @@ Generalization of AdaBoost as Gradient Boosting
 * Penalized Learning
 3. [Many resources on Gradient Boosting](https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/)
 4. [Boosting and AdaBoost for Machine Learning](https://machinelearningmastery.com/boosting-and-adaboost-for-machine-learning/)
+
 ### L1/L2 regularization
+### [Gradient Descent — Demystified](https://towardsdatascience.com/gradient-descent-demystified-bc30b26e432a)
+### [ML Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
