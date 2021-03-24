@@ -27,14 +27,15 @@
 * **stacking**, that often considers heterogeneous weak learners, learns them in parallel and combines them by training a meta-model to output a prediction based on the different weak models predictions
 * Very roughly, we can say that **bagging** will mainly focus at getting an ensemble model with less variance than its components whereas boosting and stacking will mainly try to produce strong models less biased than their components (even if variance can also be reduced).
 2. bagging: bootstrap aggregating, aims at producing an ensemble model that is more robust than the individual models composing it.
-
 * boosting
 * * adaptative boosting (adaboost)
 * * gradient boosting
 * stacking
 * bootstrapping
 * random forest
-1. 
+3. Bootstrap sample criteria:
+* Representativity: the size N of the initial dataset should be large enough to capture most of the complexity of the underlying distribution so that sampling from the dataset is a good approximation of sampling from the real distribution
+* Independence: the size N of the dataset should be large enough compared to the size B of the bootstrap samples so that samples are not too much correlated
 
 
 ### XGBoost
@@ -50,6 +51,14 @@
 * The weak learners in AdaBoost are decision trees with a single split, called decision stumps for their shortness.
 * AdaBoost works by weighting the observations, putting more weight on difficult to classify instances and less on those already handled well. New weak learners are added sequentially that focus their training on the more difficult patterns.
 * Predictions are made by majority vote of the weak learners’ predictions, weighted by their individual accuracy. The most successful form of the AdaBoost algorithm was for binary classification problems and was called AdaBoost.M1.
+5. [XGBoost dominates structured or tabular datasets on classification and regression predictive modeling problems.](https://machinelearningmastery.com/gentle-introduction-xgboost-applied-machine-learning/)
+* The XGBoost library implements the gradient boosting decision tree algorithm.
+* This algorithm goes by lots of different names such as **gradient boosting**, **multiple additive regression trees**, **stochastic gradient boosting** or **gradient boosting machines**
+* **Boosting is an ensemble technique where new models are added to correct the errors made by existing models. Models are added sequentially until no further improvements can be made.** A popular example is the AdaBoost algorithm that weights data points that are hard to predict.
+* **Gradient boosting is an approach where new models are created that predict the residuals or errors of prior models and then added together to make the final prediction.** It is called gradient boosting because it uses a gradient descent algorithm to minimize the loss when adding new models.
+* Comparing XGBoost and **Spark Gradient Boosted Trees** using a single node is not the right comparison. Spark GBT is designed for multi-computer processing, if you add more nodes, the processing time dramatically drops while Spark manages the cluster. **XGBoost can be run on a distributed cluster, but on a Hadoop cluster**.
+* **XGBoost and Gradient Boosted Trees are bias-based**. They reduce variance too, but not as good as variance-based models like Random Forest), so when you are dealing with Kaggle datasets XGBoost works well, **but when you are dealing with the real world and data streaming problem, Random Forest is a more stable model** (stability in terms of handling high variance data which happens a lot in streaming data)
+* Like Adaboost does XGB also weigh each sample differently for subsequent models
 
 ### Adaboost and Gradient Boosting
 Generalization of AdaBoost as Gradient Boosting
