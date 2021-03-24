@@ -40,6 +40,9 @@
 
 ### XGBoost
 1. [How to Develop Your First XGBoost Model in Python](https://machinelearningmastery.com/develop-first-xgboost-model-python-scikit-learn/)
+* It is not necessarily a good problem for the XGBoost algorithm because it is a relatively small dataset and an easy problem to model.
+* XGBoost sklearn APIs: https://xgboost.readthedocs.io/en/latest/python/python_api.html#module-xgboost.sklearn
+* XGBoost parameters: https://xgboost.readthedocs.io/en/latest//parameter.html
 2. [Data Preparation for Gradient Boosting with XGBoost in Python](https://machinelearningmastery.com/data-preparation-gradient-boosting-xgboost-python/)
 3. [Avoid Overfitting By Early Stopping With XGBoost In Python](https://machinelearningmastery.com/avoid-overfitting-by-early-stopping-with-xgboost-in-python/)
 * **Early stopping** is an approach to training complex machine learning models to avoid overfitting.
