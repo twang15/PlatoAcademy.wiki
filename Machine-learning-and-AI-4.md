@@ -86,6 +86,40 @@ Generalization of AdaBoost as Gradient Boosting
 3. [Many resources on Gradient Boosting](https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/)
 4. [Boosting and AdaBoost for Machine Learning](https://machinelearningmastery.com/boosting-and-adaboost-for-machine-learning/)
 
+### [XGBoost + Shaply values: Interpretable Machine Learning with XGBoost](https://towardsdatascience.com/interpretable-machine-learning-with-xgboost-9ec80d148d27)
+0. [Interpretable machine learning: the book](https://christophm.github.io/interpretable-ml-book/)
+1. **Tree SHAP method**: is mathematically equivalent to averaging differences in predictions over all possible orderings of the features, rather than just the ordering specified by their position in the tree.
+2. **Saabas**: The individualized Saabas method (used by the treeinterpreter package) calculates differences in predictions as we descend the tree, and so it also suffers from the same bias towards splits lower in the tree.
+3. Three options for measuring feature importance in XGBoost:
+* Weight. The number of times a feature is used to split the data across all trees.
+* Cover. The number of times a feature is used to split the data across all trees weighted by the number of training data points that go through those splits.
+* Gain. The average training loss reduction gained when using a feature for splitting.
+4. Good feature attribution method should follow:
+* **Consistency**. Whenever we change a model such that it relies more on a feature, then the attributed importance for that feature should not decrease.
+* **Accuracy**. The sum of all the feature importances should sum up to the total importance of the model. (For example if importance is measured by the R² value then the attribution to each feature should sum to the R² of the full model)
+5. Feature importance attribution methods:
+* Tree SHAP. A new individualized method we are proposing. **Only Tree SHAP is both consistent and accurate**
+* Saabas. An individualized heuristic feature attribution method.
+* mean(|Tree SHAP|). A global attribution method based on the average magnitude of the individualized Tree SHAP attributions.
+* Gain. The same method used above in XGBoost, and also equivalent to the Gini importance measure used in scikit-learn tree models.
+* Split count. Represents both the closely related “weight” and “cover” methods in XGBoost, but is computed using the “weight” method.
+* Permutation. The resulting drop in accuracy of the model when a single feature is randomly permuted in the test data set.
+6. **the summary is that a proof from game theory on the fair allocation of profits leads to a uniqueness result for feature attribution methods in machine learning**. These unique values are called Shapley values, after Lloyd Shapley who derived them in the 1950’s. The SHAP values we use here result from a unification of several individualized model interpretation methods connected to Shapley values.
+* **Tree SHAP is a fast algorithm that can exactly compute SHAP values** for trees in polynomial time instead of the classical exponential runtime 
+* **The combination of a solid theoretical justification and a fast practical algorithm makes SHAP values a powerful tool for confidently interpreting tree models such as XGBoost’s gradient boosting machines.**
+7. What SHAP package can do
+* Feature importance (bar chart)
+* Feature importance per customer (summary plot)
+* SHAP dependence plot
+* * Shap values (changes in log odds) vs. each of the features
+* * show interaction effects (show two features simultaneously)
+* force plot for each instance
+* [force plot for all instance aggregated](https://github.com/slundberg/shap)
+* [model agnostic SHAP value estimation](https://github.com/slundberg/shap)
+* SHAP interaction values
+* additional visualizations
+
+### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
 ### L1/L2 regularization
 ### [Gradient Descent — Demystified](https://towardsdatascience.com/gradient-descent-demystified-bc30b26e432a)
 ### [ML Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
