@@ -156,18 +156,23 @@ Generalization of AdaBoost as Gradient Boosting
 * In general, if accuracy has to be improved, data scientists have to resort to using complicated algorithms like Bagging, Boosting, Random Forests etc. which are “Blackbox” methods.
 * On the other hand, in a business setting, simpler models that are more interpretable like Linear Regression, Logistic Regression, Decision Trees, etc. are used even if the predictions are less accurate.
 * This situation has got to change – **the trade-off between accuracy & interpretability is not acceptable**. We need to find ways to use powerful black-box algorithms even in a business setting and still be able to explain the logic behind the predictions intuitively to a business user.
-2. LIME
-* Locally Interpretable Model-Agnostic Explanations
+2. [LIME: Locally Interpretable Model-Agnostic Explanations](https://homes.cs.washington.edu/~marcotcr/blog/lime/)
+* **Local refers to local fidelity** - i.e., we want the explanation to really reflect the behaviour of the classifier "around" the instance being predicted. This explanation is useless unless **it is interpretable - that is, unless a human can make sense** of it. Lime is able to explain any model without needing to 'peak' into it, so it is **model-agnostic**.
 * an algorithm that can explain the predictions of any classifier or regressor in a faithful way, by approximating it locally with an interpretable model
-
 * why shall we explain a model? The prediction is then explained by an “explainer” that highlights the symptoms that are most important to the model. With this information about the rationale behind the model, **the doctor is now empowered to trust the model—or not**.
+* * **Having explanations lets you make an informed decision** about how much you trust the prediction or the model as a whole, and 
+* * **provides insights that can be used to improve the model**
+* * **Trust is crucial for effective human interaction with machine learning systems, and we think explaining individual predictions is an effective way of assessing trust**. LIME is an efficient tool to facilitate such trust for machine learning practitioners and a good choice to add to their tool belts
 ![how to explain](https://www.oreilly.com/content/wp-content/uploads/sites/2/2019/06/figure1-a9533a3fb9bb9ace6ee96b4cdc9b6bcb.jpg)
 * understanding the model’s predictions can be an additional useful tool when deciding if a model is trustworthy or not, because humans often have good intuition and business intelligence that is hard to capture in evaluation metrics.
 ![how to make decision](https://www.oreilly.com/content/wp-content/uploads/sites/2/2019/06/figure2-802e0856e423b6bf8862843102243a8b.jpg)
 * The key intuition behind LIME is that **it is much easier to approximate a black-box model by a simple model locally** (in the neighborhood of the prediction we want to explain), as opposed to trying to approximate a model globally. 
+3. What are explanations?
+* [**Intuitively, an explanation is a local linear approximation of the model's behavior**](https://github.com/marcotcr/lime). While the model may be very complex globally, it is easier to approximate it around the vicinity of a particular instance. While treating the model as a black box, we perturb the instance we want to explain and learn a sparse linear model around it, as an explanation.
+4. [More tutorials on LIME](https://github.com/marcotcr/lime)
 
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
-
+### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
 ### L1/L2 regularization
 ### [ML Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
