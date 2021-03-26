@@ -144,7 +144,27 @@ Generalization of AdaBoost as Gradient Boosting
 * Get all subsets of features S that do not contain X{i}
 * Compute effect on our predictions of adding X{i} to all those subsets. For these subsets, SHAP does not go on and retrain the model for each subset. Instead, **for the removed or left out feature, it just replaces it with the average value of the feature and generates the predictions**.
 * Aggregate all contributions to compute the marginal contribution of the feature
+4. Visualization
+* local interpretation for a single observation with force graph
+* globe interpretation for all features and observations with summary plot
+* dependence plot for single feature
+* dependence plot for 2 features and their interactions
+* others
 
+# [LIME: another interpretation method for machine learning](https://www.analyticsvidhya.com/blog/2017/06/building-trust-in-machine-learning-models/?utm_source=blog&utm_medium=shapley-value-machine-learning-interpretability-game-theory)
+1. There is always a trade-off between accuracy (performance) of models & its interpretability.
+* In general, if accuracy has to be improved, data scientists have to resort to using complicated algorithms like Bagging, Boosting, Random Forests etc. which are “Blackbox” methods.
+* On the other hand, in a business setting, simpler models that are more interpretable like Linear Regression, Logistic Regression, Decision Trees, etc. are used even if the predictions are less accurate.
+* This situation has got to change – **the trade-off between accuracy & interpretability is not acceptable**. We need to find ways to use powerful black-box algorithms even in a business setting and still be able to explain the logic behind the predictions intuitively to a business user.
+2. LIME
+* Locally Interpretable Model-Agnostic Explanations
+* an algorithm that can explain the predictions of any classifier or regressor in a faithful way, by approximating it locally with an interpretable model
+
+* why shall we explain a model? The prediction is then explained by an “explainer” that highlights the symptoms that are most important to the model. With this information about the rationale behind the model, **the doctor is now empowered to trust the model—or not**.
+![how to explain](https://www.oreilly.com/content/wp-content/uploads/sites/2/2019/06/figure1-a9533a3fb9bb9ace6ee96b4cdc9b6bcb.jpg)
+* understanding the model’s predictions can be an additional useful tool when deciding if a model is trustworthy or not, because humans often have good intuition and business intelligence that is hard to capture in evaluation metrics.
+![how to make decision](https://www.oreilly.com/content/wp-content/uploads/sites/2/2019/06/figure2-802e0856e423b6bf8862843102243a8b.jpg)
+* The key intuition behind LIME is that **it is much easier to approximate a black-box model by a simple model locally** (in the neighborhood of the prediction we want to explain), as opposed to trying to approximate a model globally. 
 
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 
