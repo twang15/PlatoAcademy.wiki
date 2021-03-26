@@ -125,6 +125,17 @@ Generalization of AdaBoost as Gradient Boosting
 * new intercept = old intercept - Step size = old intercept - learning rate * Slope
 * GD stops when Step Size is very close to 0 <=> the slope is very close to 0. In practice, the Minimum Step Size is 0.001 or smaller.
 * GD also includes a limit on the number of steps it will take before giving up. In practice, the Maximum Number of Steps >= 1000
+* When you have multiple derivatives for different variables of the same function, they are call a Gradient.
+* We use the Gradient to descend to lowest point in the loss function, this is why this algorithm is called Gradient Descent.
+3. Steps
+* 1. Take the derivatives (Gradient) of the Loss Function.
+* 2. Pick random numbers for the parameters
+* 3. Plug the parameter values into the derivatives (Gradient)
+* 4. Calculate the step sizes: Step size = Slope * Learning Rate (Slope is the derivative)
+* 5. Calculate the new parameters: New parameter = Old parameter - Step size. Go to Step 3 and repeat until step size is very small or we reach the maximum number of iterations.
+4. **Stochastic Gradient Descent**: The calculation of New parameters could take very long to finish when there are a lots of samples in the training datasets. So there is a thing called **Stochastic Gradient Descent** that uses a randomly selected subset of the training dataset at every step rather than the full dataset.
+
+### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
 ### L1/L2 regularization
