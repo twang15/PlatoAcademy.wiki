@@ -135,6 +135,17 @@ Generalization of AdaBoost as Gradient Boosting
 * 5. Calculate the new parameters: New parameter = Old parameter - Step size. Go to Step 3 and repeat until step size is very small or we reach the maximum number of iterations.
 4. **Stochastic Gradient Descent**: The calculation of New parameters could take very long to finish when there are a lots of samples in the training datasets. So there is a thing called **Stochastic Gradient Descent** that uses a randomly selected subset of the training dataset at every step rather than the full dataset.
 
+### [Shapley value and Game Theory](https://www.analyticsvidhya.com/blog/2019/11/shapley-value-machine-learning-interpretability-game-theory/)
+1. the Shapley value for each variable (payout) is basically trying to find the correct weight such that the sum of all Shapley values is the difference between the predictions and average value of the model. In other words, **Shapley values correspond to the contribution of each feature towards pushing the prediction away from the expected value**.
+2. Shap library in python
+* optimized functions for interpreting tree-based models
+* a model agnostic explainer function for interpreting any black-box model for which the predictions are known.
+3. In the model agnostic explainer, SHAP leverages Shapley values in the below manner. To get the importance of feature X{i}:
+* Get all subsets of features S that do not contain X{i}
+* Compute effect on our predictions of adding X{i} to all those subsets. For these subsets, SHAP does not go on and retrain the model for each subset. Instead, **for the removed or left out feature, it just replaces it with the average value of the feature and generates the predictions**.
+* Aggregate all contributions to compute the marginal contribution of the feature
+
+
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
