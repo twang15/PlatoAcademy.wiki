@@ -119,7 +119,13 @@ Generalization of AdaBoost as Gradient Boosting
 * SHAP interaction values
 * additional visualizations
 
+### [Gradient Descent — Demystified](https://towardsdatascience.com/gradient-descent-demystified-bc30b26e432a)
+1. **Gradient descent** is very useful when it is not possible to solve for where the derivative = 0 and it is the reason why Gradient Descent can be used in so many different situations.
+2. **Learning Rate**: Gradient descent determines the Step size by multiplying the slope by a small number called **The Learning Rate**
+* new intercept = old intercept - Step size = old intercept - learning rate * Slope
+* GD stops when Step Size is very close to 0 <=> the slope is very close to 0. In practice, the Minimum Step Size is 0.001 or smaller.
+* GD also includes a limit on the number of steps it will take before giving up. In practice, the Maximum Number of Steps >= 1000
+
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
 ### L1/L2 regularization
-### [Gradient Descent — Demystified](https://towardsdatascience.com/gradient-descent-demystified-bc30b26e432a)
 ### [ML Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
