@@ -171,6 +171,8 @@ Generalization of AdaBoost as Gradient Boosting
 * [**Intuitively, an explanation is a local linear approximation of the model's behavior**](https://github.com/marcotcr/lime). While the model may be very complex globally, it is easier to approximate it around the vicinity of a particular instance. While treating the model as a black box, we perturb the instance we want to explain and learn a sparse linear model around it, as an explanation.
 4. [More tutorials on LIME](https://github.com/marcotcr/lime)
 
+### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
+
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
