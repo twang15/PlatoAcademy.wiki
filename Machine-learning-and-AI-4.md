@@ -185,12 +185,3 @@ Generalization of AdaBoost as Gradient Boosting
 * Secondly, the type of modifications that need to be performed on the data to get proper explanations are typically use case specific. Often, simple perturbations are not enough. **Ideally, the perturbations would be driven by the variation that is observed in the dataset.** Manually steering the perturbations on the other is probably not a great idea, as it most likely would introduce bias into the model explanations.
 7. [Why interpretability of machine learning models?](https://towardsdatascience.com/interpretability-in-machine-learning-70c30694a05f)
 * **The majority of machine learning successes boil down to large scale pattern recognition on the collected independent and identically distributed data.**
-
-
-### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
-
-### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
-### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
-### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
-### L1/L2 regularization
-### [ML Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
