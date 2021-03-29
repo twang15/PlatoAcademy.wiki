@@ -170,6 +170,22 @@ Generalization of AdaBoost as Gradient Boosting
 3. What are explanations?
 * [**Intuitively, an explanation is a local linear approximation of the model's behavior**](https://github.com/marcotcr/lime). While the model may be very complex globally, it is easier to approximate it around the vicinity of a particular instance. While treating the model as a black box, we perturb the instance we want to explain and learn a sparse linear model around it, as an explanation.
 4. [More tutorials on LIME](https://github.com/marcotcr/lime)
+* [APIs documentation](https://lime-ml.readthedocs.io/en/latest/lime.html#module-lime.lime_tabular)
+5. [LIME is model-agnostic, meaning that it can be applied to any machine learning model. The technique attempts to understand the model by perturbing the input of data samples and understanding how the predictions change.](https://towardsdatascience.com/understanding-model-predictions-with-lime-a582fdff3a3b). Model-specific approaches aim to understand the black model machine learning model by analysing the internal components and how they interact. **In deep learning models, it is e.g. possible to investigate activation units and to link internal activations back to the input.** This requires a thorough understanding of the network and doesn’t scale to other models.
+* LIME provides local model interpretability. LIME modifies a single data sample by tweaking the feature values and observes the resulting impact on the output. Often, this is also related to what humans are interested in when observing the output of a model. The most common question is probably: **why was this prediction made or which variables caused the prediction?**
+* Feature importance’s explain on a dataset level which features are important. **It allows you to verify hypotheses** and whether the model is overfitting to noise, but it is hard to diagnose specific model predictions.
+* **The output of LIME is a list of explanations**, reflecting the contribution of each feature to the prediction of a data sample. This provides **local interpretability**, and it also allows to determine which feature changes will have most impact on the prediction.
+* **An explanation is created by approximating the underlying model locally by an interpretable one**. Interpretable models are e.g. linear models with strong regularisation, decision tree’s
+* * The interpretable models are trained on small perturbations of the original instance and should only provide a good local approximation. 
+* * The ‘dataset’ is created by e.g. adding noise to continuous features, removing words or hiding parts of the image.
+* * By only approximating the black-box locally (in the neighborhood of the data sample) the task is significantly simplified.
+6. Limitations
+* In the current implementation, only linear models are used to approximate local behaviour. To a certain extent, this assumption is correct when looking at a very small region around the data sample. By expanding this region however, it is possible that a linear model might not be powerful enough to explain the behavior of the original model.
+* Non-linearity at local regions happens for those datasets that require complex, non-interpretable models. Not being able to apply LIME in these scenario’s is a significant pitfall.
+* Secondly, the type of modifications that need to be performed on the data to get proper explanations are typically use case specific. Often, simple perturbations are not enough. **Ideally, the perturbations would be driven by the variation that is observed in the dataset.** Manually steering the perturbations on the other is probably not a great idea, as it most likely would introduce bias into the model explanations.
+7. [Why interpretability of machine learning models?](https://towardsdatascience.com/interpretability-in-machine-learning-70c30694a05f)
+* **The majority of machine learning successes boil down to large scale pattern recognition on the collected independent and identically distributed data.**
+
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 
