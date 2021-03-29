@@ -13,6 +13,13 @@
 * Bootstrapping the data plus using the aggregate to make a decision is called **bagging**
 * Typically, about 1/3 of the original data does not end up in the bootstrapped dataset. This subset of the data is called **Out-of-Bag** data.
 * The proportion of Out-of-Bag samples that were incorrectly classified is the **Out-of-Bag Error**.
+2. [Missing value handling for Missing data in the original dataset used to create the random forest](https://www.youtube.com/watch?v=sQ870aTKqiM)
+* For categorical features, use the "most_frequent" to impute missing values; for numerical features, use "median" or "mean" to impute
+* build a random forest with the imputed dataset
+* run the data through all the trees in the random forest and calculate proximity matrix
+* recalculate the missing values. For categorical, use max(frequency * proximity weight) to impute the missing value; for numerical, use sum(proximity weight * each numerical values)
+* iterate the last 3 steps until convergence is reached
+3. Missing value handling for Missing data a new sample that you want to classify
 
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
