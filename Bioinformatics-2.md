@@ -30,6 +30,8 @@
 * If the distance is based on Euclidean distance, MDS would be the same to PCA, i.e., minimizing the linear distance is the same maximizing the linear correlations.
 3. Dimension reduction techniques: PCA, Heatmaps, t-SNE Plots, MDS.
 * PCA converted correlations among samples into a 2-D plot. **Highly correlated samples form clusters**.
+![mds vs PCA](https://github.com/twang15/PlatoAcademy/blob/master/Figures/MDS-PCoA.png)
+
 
 ### t-SNE
 
