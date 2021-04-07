@@ -1,3 +1,17 @@
+### [Bias and Variance](https://www.youtube.com/watch?v=EuBBz3bI-aA)
+1. The inability for a machine learning method to model the true relationship is called bias, eg. using linear regression to model a non-linear relationship. 
+- The ideal algorithm should perform well in both the training set (low bias) and perform similarly/consistently on both training and many testing sets (low variability)
+- The trade-off between low bias and low variability (the sweet spot) with complex models (usually low bias) vs. simple models (usually low variability) can be achieved by several approaches
+* * regularization
+* * bagging
+* * boosting
+2. The difference in performance between datasets for the same model is called variance. High variability means performance varies a lot across datasets. Low variability means that performance is more consistent across datasets.
+3. If a model fits the training dataset better than testing sets, it is called over-fitting on the training set, or simply over-fit.
+
+### [Ridge regression](https://www.youtube.com/watch?v=Q81RR3yKn30)
+1. By introducing a small amount of bias into the fitted model, Ridge regression can provide better long-term predictions (lower variance)
+2. 
+
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 1. Schedule: The way the Learning Rate changes from relatively large to relatively small
 2. Mini-batch: using a mini-batch for each step takes the best of both worlds between using just one sample and all of the data at each step.
