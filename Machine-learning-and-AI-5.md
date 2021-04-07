@@ -30,7 +30,26 @@
 * Just like Ridge regression, LASSO regression penalty contains all of the estimated parameters except for the y-intercept.
 * When Ridge and Lasso regression shrink parameters, they don't have to shrink them all equally.
 2. Differences between Ridge and LASSO
-* 
+* Ridge can only shrink the slope asymptotically close to 0 while LASSO Regression can shrink the slope all the way to 0.
+* since LASSO can exclude useless variables from equations, it is a little better than Ridge at reducing the variance in models that contain a lot of useless variables. In contrast, Ridge Regression tends to do a little better when most variables are useful.
+* Ridge regression shrinks the parameters (coefficients) but will not remove any of them. Works better when most variables are useful
+
+![compare](https://github.com/twang15/PlatoAcademy/blob/master/Figures/Ridge-vs-Lasso.png)
+
+3. Ridge regression penalty (L2 penalty), LASSO regression penalty (absolute penalty)
+
+### [Elastic-Net Regression](https://www.youtube.com/watch?v=1dKRdX9bfIo)
+1. When you have millions of parameters, you need certain regularization to estimate them
+* the variables in this situation might be useful or useless, but one do not know in advance. Ridge or LASSO to choose?
+* You don't need to choose, instead, just use Elastic Net regression
+
+![ElasticNet](https://github.com/twang15/PlatoAcademy/blob/master/Figures/ElasticNet.png)
+
+* As a hybrid between LASSO and Ridge, Elastic-Net Regression is especially good at dealing with situations when there are correlations between parameters.
+* * LASSO Regression tends to pick just one of the correlated terms and eliminates others
+* * Ridge Regression tends to shrink all of the parameters for the correlated variables
+* * Elastic-Net groups and shrinks the parameters associated with the correlated variables and leaves them in equation or removes them all at once
+
 
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 1. Schedule: The way the Learning Rate changes from relatively large to relatively small
