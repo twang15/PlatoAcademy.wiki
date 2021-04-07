@@ -83,6 +83,7 @@
 * iterate the last 3 steps until convergence is reached
 3. Missing value handling for Missing data a new sample that you want to classify
 
+### AdaBoost
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
