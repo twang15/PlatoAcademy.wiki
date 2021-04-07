@@ -105,7 +105,22 @@
 * weighted vote wins
 
 ### [Gradient Boost](https://www.youtube.com/watch?v=3CC4N4z3GJc)
+1. Adaboost vs Gradient Boost
+* Like Adaboost, Gradient boost builds fixed sized trees based on the previous tree's error, 
+* but unlike AdaBoost, each tree can be larger than a stump.
+* Like Adaboost, GB scales the trees, but GB scales all trees by the same amount
+2. How to Gradient Boost (for regression)
+* First, take the mean of the dependent variable
+* Calculate the residuals (Pseudo residual)
+* Build a tree with all features to predict the residuals instead of the original dependent variable
+* Scale the tree's contribution to the final Prediction with a **learning rate**
+* Predict the weight for each sample in the training set with current model
+* for samples in the same leaf, replace pseudo residual with the average of their residuals
+* Repeat until the maximum number of trees is reached or adding additional trees does not significantly reduce the size of the residuals
 
+![GB](https://github.com/twang15/PlatoAcademy/blob/master/Figures/gradient-boost.png)
+![GB-alg](https://github.com/twang15/PlatoAcademy/blob/master/Figures/gradient-boost-algorithm.png)
+ 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
