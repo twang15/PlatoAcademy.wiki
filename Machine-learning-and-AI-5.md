@@ -84,6 +84,27 @@
 3. Missing value handling for Missing data a new sample that you want to classify
 
 ### [AdaBoost](https://www.youtube.com/watch?v=LsK-xG1cLYA)
+1. In a forest of trees made with AdaBoost, the trees are usually just a node and two leaves (a stump).
+* Weak learners: Stump can only use one variable to make a decision and is technically "weak learners". (in RF, no limit on each individual tree's depth)
+* Weighted vote: Different stumps have different weights in the final decision. (in RF, the weights are equal among different trees)
+* Order: The order of stumps to be generated matters (in RF, the order does not matter)
+* * the errors that the first stump makes influence how the second stump is made, etc.
+2. How to boost
+* In the beginning, all samples get the same weight 1/N
+* Train stumps with only one feature
+* Calculate Stump's Amount of say = 1/2 * log[(1-Total Error)/Total Error] for each stump
+* Select the stump with highest purity or gini indexes and adjust sample weights:
+* * New sample weight for samples misclassified: old sample weight * e^(amount of say)
+* * New sample weight for samples correctly classified: old sample weight * e^(-amount of say) 
+* Normalize new sample weights
+* Prepare a new dataset
+* * draw a random number between (0, 1), and treat the sample weights as a distribution and pick the sample where the random number falls.
+* * insert the sample into a new dataset until N samples have been picked
+* Go to the beginning and Use new normalized weights to train the next stump
+3. How to predict
+* weighted vote wins
+
+### [Gradient Boost](https://www.youtube.com/watch?v=3CC4N4z3GJc)
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
