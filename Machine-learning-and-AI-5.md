@@ -50,6 +50,15 @@
 * * Ridge Regression tends to shrink all of the parameters for the correlated variables
 * * Elastic-Net groups and shrinks the parameters associated with the correlated variables and leaves them in equation or removes them all at once
 
+### [GLMnet in R](https://www.youtube.com/watch?v=ctmNq7FgbvI)
+![glmnet](https://github.com/twang15/PlatoAcademy/blob/master/Figures/glmnet.png)
+
+* alpha: [0, 1]
+* Elastic-net penalty: combine the strength of Ridge and LASSO
+* when alpha is in (0, 1), we get a mixture of the two penalties that does a better job shrinking correlated variables than either Ridge or LASSO does on their own.
+* [**lambda.min** is the value of λ that gives minimum mean cross-validated error](https://web.stanford.edu/~hastie/glmnet/glmnet_alpha.html)
+* The other λ saved is **lambda.1se**, which gives the most regularized model such that error is within one standard error of the minimum.
+* * In a statistical sense, it is indistinguishable from lambda.min but it results in a model with fewer parameters.
 
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 1. Schedule: The way the Learning Rate changes from relatively large to relatively small
