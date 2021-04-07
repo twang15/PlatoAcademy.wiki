@@ -10,7 +10,27 @@
 
 ### [Ridge regression](https://www.youtube.com/watch?v=Q81RR3yKn30)
 1. By introducing a small amount of bias into the fitted model, Ridge regression can provide better long-term predictions (lower variance)
-2. 
+2. minimize: the sum of square residuals + lambda*(the slope)^2
+* can be used to continuous input, continuous output
+* can also be used to discrete (categorical) input to continuous output
+* logistic regression: optimize the sum of the likelihoods + lambda*(slope)^2
+* In general, Ridge Regression Penalty contains all of the parameters except for the y-intercept
+3. Ridge Regression helps reduce variance by shrinking parameters and making our predictions less sensitive to them
+* when the sample sizes are relatively small, the Ridge Regression can improve predictions made from new data (i.e., reduce variance) by making the predictions less sensitive to the Training Data
+* The Ridge Regression Penalty is Lambda$*the sum of all squared parameters, except for the y-intercept
+* Lambda is determined using Cross-validation
+* Even when there isn't enough data to find the Least Squares parameter estimates, Ridge Regression can still find a solution with Cross validation and Ridge Regression Penalty.
+* The Ridge regression is more biased compared to least square fit, but has much lower variance
+
+### LASSO Regression
+1. Penalty term: Lambda * |the slope|
+* Lambda is any value greater than 0, and is determined using cross validation
+* Like Ridge regression, LASSO Regression results in a line with a little bit of Bias but less variance than least squares
+* Both Ridge and LASSO regression can be applied to complicated models that combine different types of data.
+* Just like Ridge regression, LASSO regression penalty contains all of the estimated parameters except for the y-intercept.
+* When Ridge and Lasso regression shrink parameters, they don't have to shrink them all equally.
+2. Differences between Ridge and LASSO
+* 
 
 ### [Stochastic Gradient Descent](https://www.youtube.com/watch?v=vMh0zPT0tLI)
 1. Schedule: The way the Learning Rate changes from relatively large to relatively small
