@@ -119,8 +119,31 @@
 * Repeat until the maximum number of trees is reached or adding additional trees does not significantly reduce the size of the residuals
 
 ![GB](https://github.com/twang15/PlatoAcademy/blob/master/Figures/gradient-boost.png)
+
+* Algorithm
 ![GB-alg](https://github.com/twang15/PlatoAcademy/blob/master/Figures/gradient-boost-algorithm.png)
- 
+
+3. GB for classification: the target is the log(odds), and need to be translate into probability with e^log(odds) / (1+e^log(odds))
+* start with just a leaf: which makes one prediction for every individual
+* * the initial Prediction for every individual is log(odds)
+* Build a tree with the residuals (Observed - Predicted) as the dependent variables
+* Calculate the output values for each leaf with a formula: sum(residuals belonging to one leaf) / sum[ p * (1-p)], p is the predicted probability of previous tree
+* Scale the output values with a Learning Rate
+* Make prediction for each observation to get a new Predicted value
+* Repeat until the maximum number of trees is reached or adding additional tree does not significantly reduce the size of the residuals
+4. Gradient Boost usually uses trees with between 8 and 32 leaves
+* logistic regression predicts the log(odds) = log(P/(1-P)], and P = e^log(odds) / [1+e^log(odds)]
+* when doing logistic regression, the goal is to maximize the log(likelihood)
+* or minimize -log(likehood)
+* log(odds) = log[p/1-p], log(1-P) = -log(1+e^log(odds)]
+* Loss function: -log(likelihood) = -[observed*log(P) + (1-observed)*log(1-P)] = -observed*log(odds) + log[1+e^log(odds)]
+* derivative: d(-observed*log(odds) + log[1+e^log(odds)]) / d(log(odds) = -observed + e^log(odds) / [1+e^log(odds)] = -observed + P
+
+![log-likelihood](https://github.com/twang15/PlatoAcademy/blob/master/Figures/log-likelihood.png)
+
+* 
+5. 
+
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
