@@ -141,7 +141,7 @@
 
 ![log-likelihood](https://github.com/twang15/PlatoAcademy/blob/master/Figures/log-likelihood.png)
 
-* 
+* Pseudo residual: observed - [e^log(odds) / [1+e^log(odds)] ] =  observed - P
 5. 
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
