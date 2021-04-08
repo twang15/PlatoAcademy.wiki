@@ -123,7 +123,7 @@
 * Algorithm
 ![GB-alg](https://github.com/twang15/PlatoAcademy/blob/master/Figures/gradient-boost-algorithm.png)
 
-3. GB for classification: the target is the log(odds), and need to be translate into probability with e^log(odds) / (1+e^log(odds))
+3. [GB for classification](https://www.youtube.com/watch?v=StWY5QWMXCw): the target is the log(odds), and need to be translate into probability with e^log(odds) / (1+e^log(odds)). The algorithm is the same except for the Loss function and technical details to take advantage of the characteristics of the Loss function.
 * start with just a leaf: which makes one prediction for every individual
 * * the initial Prediction for every individual is log(odds)
 * Build a tree with the residuals (Observed - Predicted) as the dependent variables
