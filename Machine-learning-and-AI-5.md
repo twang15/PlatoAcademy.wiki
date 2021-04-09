@@ -142,10 +142,3 @@
 ![log-likelihood](https://github.com/twang15/PlatoAcademy/blob/master/Figures/log-likelihood.png)
 
 * Pseudo residual: observed - [e^log(odds) / [1+e^log(odds)] ] =  observed - P
-5. 
-
-### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
-### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
-### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
-### L1/L2 regularization
-### [ML Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
