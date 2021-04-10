@@ -4,10 +4,11 @@
 3. A unique regression tree (XGBoost Tree)
 * In the beginning, all sample residuals are in the same leaf
 * Calculate a quality score (similarity score) for the residuals: similarity score = [(sum of residuals)^2]/[number of residuals + lambda]
-* Pruning: If the difference gain - gamma is positive, we will not remove a branch; otherwise, remove the branch. If a branch is not removed, neither its parent nodes. Setting gamma to zero does not turn off pruning.
-* Regularization parameter lambda: default value 0, intended to reduce the prediction's sensitivity to individual observations. When lambda > 0, it results in more pruning leaves (combining more individual in the same leaf) because it shrinks the similarity scores and results in smaller Gain values, thus preventing over-fitting the training data. 
-* Tree output = sum of residuals / (number of residuals + lambda)
-* Learning rate (Eta): default value is 0.3
+* **Tree complexity parameter**: gamma
+* Tree Pruning: If the difference gain - gamma is positive, we will not remove a branch; otherwise, remove the branch. If a branch is not removed, neither its parent nodes. Setting gamma to zero does not turn off pruning.
+* **Regularization parameter lambda**: default value 0, intended to reduce the prediction's sensitivity to individual observations. When lambda > 0, it results in more pruning leaves (combining more individual in the same leaf) because it shrinks the similarity scores and results in smaller Gain values, thus preventing over-fitting the training data. 
+* **Tree output** = sum of residuals / (number of residuals + lambda)
+* **Learning rate** (Eta): default value is 0.3
 4. XGBoost for regression Algorithm:
 * Start from an initial prediction 0.5 for all samples in training set
 * Calculate the residual
@@ -22,8 +23,11 @@
 * XGBoost also has minimum number of residuals in each leaf, determined by calculating something called Cover
 * * for regression task, cover = number of residuals in a leaf.
 * * for classification task, cover=  {sum over i [Previous Probability_i * (1-Previous Probility_i)] + lambda} - lambda = {sum over i [Previous Probability_i * (1-Previous Probility_i)]}
-* * Cover (min_child_weight), Default to 1, i.e., having one residual per leaf. When we use default cover for regression, cover has no effect on how we grow the tree. 
-* leaf output value for classification = sum of residuals / cover + lambda = sum of residuals / {sum over i [Previous Probability_i * (1-Previous Probility_i)]}
+* * Cover (min_child_weight), Default to 1, i.e., having one residual per leaf. When we use default cover for regression, cover has no effect on how we grow the tree. Cover={sum over i [Previous Probability_i * (1-Previous Probility_i)]}
+* leaf output value for classification = sum of residuals / cover + lambda = sum of residuals / {sum over i [Previous Probability_i * (1-Previous Probility_i)]} + lambda
+
+![similarity-output](https://github.com/twang15/PlatoAcademy/blob/master/Figures/XGBoost-similarity-output.png)
+
 
 4. Approximate Greedy Algorithm
 5. Weighted Quantile Sketch
