@@ -5,7 +5,7 @@
 * In the beginning, all sample residuals are in the same leaf
 * Calculate a quality score (similarity score) for the residuals: similarity score = [(sum of residuals)^2]/[number of residuals + lambda]
 * **Tree complexity parameter**: gamma
-* Tree Pruning: If the difference gain - gamma is positive, we will not remove a branch; otherwise, remove the branch. If a branch is not removed, neither its parent nodes. Setting gamma to zero does not turn off pruning.
+* * Tree Pruning: If the difference gain - gamma is positive, we will not remove a branch; otherwise, remove the branch. If a branch is not removed, neither its parent nodes. Setting gamma to zero does not turn off pruning, which means that gamma encourages more pruning but there are also pruning due to regularization.
 * **Regularization parameter lambda**: default value 0, intended to reduce the prediction's sensitivity to individual observations. When lambda > 0, it results in more pruning leaves (combining more individual in the same leaf) because it shrinks the similarity scores and results in smaller Gain values, thus preventing over-fitting the training data. 
 * **Tree output** = sum of residuals / (number of residuals + lambda)
 * **Learning rate** (Eta): default value is 0.3
@@ -28,13 +28,34 @@
 
 ![similarity-output](https://github.com/twang15/PlatoAcademy/blob/master/Figures/XGBoost-similarity-output.png)
 
-
+* [Taylor expansion](https://mathinsight.org/taylors_theorem_multivariable_introduction)
+* * [XGBoost Taylor expansion](https://www.kdnuggets.com/2018/08/unveiling-mathematics-behind-xgboost.html)
 4. Approximate Greedy Algorithm
+* XGBoost uses a Greedy algorithm, it makes a decision without looking ahead to see if it is the absolute best choice in the long run.
+* Instead of testing every single threshold, we could divide the data into Quantiles and only use the quantiles as candidate thresholds to split the observations
+* using more quantiles, the predictions would be more accurate, since each threshold represents a smaller cluster of observations, but the more quantiles we have, the more thresholds to test and the longer to build a tree
+* Approximate Greedy Algorithm: instead of testing all possible thresholds, we only test the quantiles.
+* * By default, XGBoost uses ~33 quantiles
 5. Weighted Quantile Sketch
-6. Sparsity-Aware Split Finding
-7. Parallel Learning
+* Sketch algorithm: Quantile sketch algorithm combines values from each node to make an approximate histogram
+* Then, Approximate histogram is used to calculate approximate quantiles
+* Approximate Greedy Algorithm uses approximate quantiles
+* Weighted Quantile: the sum of weights in each quantiles are the same.
+* * For regression, the weights are all equal to 1, and Weighted Quantiles are just as the normal quantiles
+* * For classification, the weights are Previous probability_i * (1-Previous probability_i)
+* * In practice, weights are calculated after building each tree
+* * the advantage of using Weighted Quantile sketch is that we get smaller quantiles when we need them
+6. Parallel Learning: parallelization
+7. Sparsity-Aware Split Finding
+* how to build trees with missing values
+* how to predict new observations with missing values
 8. Cache-aware Access
+* Puts the Gradients and Hessians in the Cache so that it can rapidly calculate similarity scores and output values
 9. Blocks for out-of-core computation
+* compress data to store on Disk; read from the disk and decompress to use
+* Sharding for fast access to large datasets stored on multiple disks
+10. XGBoost can also speed things up by allowing you to build each tree with only a random subset of the data
+11. XGBoost can speedup building trees by only looking at a random subset of features when deciding how to split the data.
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
