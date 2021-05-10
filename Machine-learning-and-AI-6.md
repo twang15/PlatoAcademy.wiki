@@ -57,6 +57,47 @@
 10. XGBoost can also speed things up by allowing you to build each tree with only a random subset of the data
 11. XGBoost can speedup building trees by only looking at a random subset of features when deciding how to split the data.
 
+### [AIC and BIC](https://machinelearningmastery.com/probabilistic-model-selection-measures/)
+-1. **Model selection**: estimating the performance of different models in order to choose the best one.
+* train-validate-test split
+* resampling approach: nested k-fold CV
+* Statistical/Probabilistic Statistics: provides an analytical technique for scoring and choosing among candidate models.
+* Comparison: For the first two approaches, only model performance is assessed, regardless of model complexity; the third one evaluates both. The first two are empirical while the last one is analytical (statistical in essence)
+* **Model complexity** may be evaluated as the number of degrees of freedom or parameters in the model.
+* **Model performance** may be evaluated using a probabilistic framework, such as log-likelihood under the framework of maximum likelihood estimation. 
+* **Historically various ‘information criteria’ have been proposed that attempt to correct for the bias of maximum likelihood by the addition of a penalty term to compensate for the over-fitting of more complex models.**
+* **A benefit of probabilistic model selection method**s is that a test dataset is not required, meaning that all of the data can be used to fit the model, and the final model that will be used for prediction in the domain can be scored directly.
+* **A limitation of probabilistic model selection method**s is that the same general statistic cannot be calculated across a range of different types of models. Instead, the metric must be carefully derived for each model.
+* * It should be noted that the AIC statistic is designed for preplanned comparisons between models (as opposed to comparisons of many models during automated searches)
+* * Such criteria do not take account of the uncertainty in the model parameters, however, and in practice they tend to favor overly simple models.
+0. **Probabilistic Model Selection**
+* Akaike Information Criterion
+* Bayesian Information Criterion
+* Minimum Description Length
+1. **An alternative approach to model selection** (model performance evaluation/estimation, k-fold CV is the other empirical approach) involves **using probabilistic statistical measures** that attempt to quantify both the model performance on the training dataset and the complexity of the model.
+2. The benefit of these information criterion statistics is that they do not require a hold-out test set, although a limitation is that they do not take the uncertainty of the models into account and may end-up selecting models that are too simple.
+3. **Akaike and Bayesian Information Criterion are two ways of scoring a model based on its log-likelihood and complexity**
+4. **Minimum Description Length** provides another scoring method from information theory that can be shown to be equivalent to BIC.
+5. AIC
+* AIC = -2/N * LL + 2 * k/N. Where N is the number of examples in the training dataset, LL is the log-likelihood of the model on the training dataset, and k is the number of parameters in the model.
+* To use AIC for model selection, we simply choose the model giving smallest AIC over the set of models considered.
+* Compared to the BIC method (below), the AIC statistic penalizes complex models less, meaning that it may put more emphasis on model performance on the training dataset, and, in turn, select more complex models.
+6. BIC: Bayesian Information Criterion
+* BIC = -2 * LL + log(N) * k
+* the model with the lowest BIC is selected.
+* Unlike the AIC, the BIC penalizes the model more for its complexity, meaning that more complex models will have a worse (larger) score and will, in turn, be less likely to be selected.
+* the derivation of BIC under the Bayesian probability framework means that if a selection of candidate models includes a true model for the dataset, then the probability that BIC will select the true model increases with the size of the training dataset. This cannot be said for the AIC score. **Given a family of models, including the true model, the probability that BIC will select the correct model approaches one as the sample size N -> infinity.**
+* A downside of BIC is that for smaller, less representative training datasets, it is more likely to choose models that are too simple.
+7. MDL: Minimum Description Length
+* MDL = L(h) + L(D | h), Where h is the model, D is the predictions made by the model, L(h) is the number of bits required to represent the model, and L(D | h) is the number of bits required to represent the predictions from the model on the training dataset.
+* the model with the lowest MDL is selected.
+* The MDL principle takes the stance that the best theory for a body of data is one that minimizes the size of the theory plus the amount of information necessary to specify the exceptions relative to the theory
+* **The MDL calculation is very similar to BIC and can be shown to be equivalent in some situations.**
+8. For OLS (ordinary least squares linear regression), AIC = n * LL + 2 * k
+* The likelihood function for a linear regression model can be shown to be identical to the least squares function; therefore, we can estimate the maximum likelihood of the model via the mean squared error metric.
+* BIC = n * LL + k * log(n)
+
+
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
 ### [Cox proportional hazards with XGBoost and Shapley values](https://slundberg.github.io/shap/notebooks/NHANES%20I%20Survival%20Model.html)
