@@ -1,5 +1,10 @@
 ### Ensemble learning: Stacking, Boosting, Bagging
-
+1. [Bagging](https://machinelearningmastery.com/voting-ensembles-with-python/)
+2. [Stacking](https://machinelearningmastery.com/stacking-ensemble-machine-learning-with-python/)
+* [Stacking from Scratch in python](https://machinelearningmastery.com/implementing-stacking-scratch-python/)
+* [Stacking Ensemble for Deep Learning Neural Networks in Python](https://machinelearningmastery.com/stacking-ensemble-for-deep-learning-neural-networks/)
+3. [Super Learner Ensembles](https://machinelearningmastery.com/super-learner-ensemble-in-python/)
+4. 
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
