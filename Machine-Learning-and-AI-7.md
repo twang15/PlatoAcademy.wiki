@@ -1,5 +1,7 @@
 ### Ensemble learning: Stacking, Boosting, Bagging
-1. [Bagging](https://machinelearningmastery.com/voting-ensembles-with-python/)
+1. [Bagging (voting)](https://machinelearningmastery.com/voting-ensembles-with-python/)
+* **hard voting** ensemble involves summing the votes for crisp class labels from other models and predicting the class with the most votes. 
+* **soft voting** ensemble involves summing the predicted probabilities for class labels and predicting the class label with the largest sum probability.
 2. [Stacking](https://machinelearningmastery.com/stacking-ensemble-machine-learning-with-python/)
 * [Stacking from Scratch in python](https://machinelearningmastery.com/implementing-stacking-scratch-python/)
 * [Stacking Ensemble for Deep Learning Neural Networks in Python](https://machinelearningmastery.com/stacking-ensemble-for-deep-learning-neural-networks/)
