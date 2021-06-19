@@ -2,6 +2,22 @@
 1. [Bagging (voting)](https://machinelearningmastery.com/voting-ensembles-with-python/)
 * **hard voting** ensemble involves summing the votes for crisp class labels from other models and predicting the class with the most votes. 
 * **soft voting** ensemble involves summing the predicted probabilities for class labels and predicting the class label with the largest sum probability.
+* Use voting ensembles when:
+* * All models in the ensemble have generally the same good performance.
+* * All models in the ensemble mostly already agree.
+* Hard voting is for models that predict class labels.
+* Soft voting is for models that predict class membership probabilities.
+* **The voting ensemble is not guaranteed to provide better performance than any single model used in the ensemble**. If any given model used in the ensemble performs better than the voting ensemble, that model should probably be used instead of the voting ensemble.
+* Use a voting ensemble if:
+* * It results in better performance than any model used in the ensemble.
+* * It results in a lower variance than any model used in the ensemble.
+* Voting ensembles are most effective when:
+* * Combining multiple fits of a model trained using stochastic learning algorithms.
+* * Combining multiple fits of a model with different hyperparameters.
+* **A limitation of the voting ensemble** is that it treats all models the same, meaning all models contribute equally to the prediction. This is a problem if some models are good in some situations and poor in others. Two improvements:
+* * Weighted Average Ensemble (blending)
+* * Stacked Generalization (stacking)
+
 2. [Stacking](https://machinelearningmastery.com/stacking-ensemble-machine-learning-with-python/)
 * [Stacking from Scratch in python](https://machinelearningmastery.com/implementing-stacking-scratch-python/)
 * [Stacking Ensemble for Deep Learning Neural Networks in Python](https://machinelearningmastery.com/stacking-ensemble-for-deep-learning-neural-networks/)
@@ -12,7 +28,7 @@
 * [Perceptron Algorithm for Classification in Python](https://machinelearningmastery.com/perceptron-algorithm-for-classification-in-python/)
 * [How To Implement The Perceptron Algorithm From Scratch In Python](https://machinelearningmastery.com/implement-perceptron-algorithm-scratch-python/)
 2. [How to Implement Stacked Generalization (Stacking) From Scratch With Python](https://machinelearningmastery.com/implementing-stacking-scratch-python/)
-
+3. [How to Develop a Weighted Average Ensemble for Deep Learning Neural Networks](https://machinelearningmastery.com/weighted-average-ensemble-for-deep-learning-neural-networks/)
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
