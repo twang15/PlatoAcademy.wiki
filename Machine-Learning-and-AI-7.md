@@ -5,6 +5,12 @@
 * [Stacking Ensemble for Deep Learning Neural Networks in Python](https://machinelearningmastery.com/stacking-ensemble-for-deep-learning-neural-networks/)
 3. [Super Learner Ensembles](https://machinelearningmastery.com/super-learner-ensemble-in-python/)
 
+### Practices
+1. Perceptron:
+* [Perceptron Algorithm for Classification in Python](https://machinelearningmastery.com/perceptron-algorithm-for-classification-in-python/)
+* [How To Implement The Perceptron Algorithm From Scratch In Python](https://machinelearningmastery.com/implement-perceptron-algorithm-scratch-python/)
+2. [How to Implement Stacked Generalization (Stacking) From Scratch With Python](https://machinelearningmastery.com/implementing-stacking-scratch-python/)
+
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
