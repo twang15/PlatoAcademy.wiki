@@ -38,6 +38,7 @@
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
 2. [One-vs-Rest and One-vs-One for Multi-Class Classification](https://machinelearningmastery.com/one-vs-rest-and-one-vs-one-for-multi-class-classification/)
+*  [MultiOutputClassifier treats each label independently whereas multi-label classifiers may treat the multiple classes simultaneously, accounting for correlated behavior among them](https://scikit-learn.org/stable/modules/multiclass.html)
 
 ### [One-hot Encoding](https://stackoverflow.com/questions/54345667/onehotencoder-categorical-features-deprecated-how-to-transform-specific-column)
 ### [Why logistic regression is a linear model?](https://homes.cs.washington.edu/~marcotcr/blog/linear-classifiers/)
