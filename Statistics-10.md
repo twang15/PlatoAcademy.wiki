@@ -15,8 +15,10 @@ technical replicates.
 * s/sqrt(n) is called standard error. It is the standard deviation of sample mean (of sample size n)
 2. **for any given statistics, boot-strapping can be used for its estimation.**
 
-### [Boot-strap](https://www.youtube.com/watch?v=Xz0x-8-cgaQ)
-
+### [Boot-strapping](https://www.youtube.com/watch?v=Xz0x-8-cgaQ)
+1. Instead of replicate an experiment a bunch of times physically, we can use boot-strapping to simulate multiple experiments.
+* A Boot-straped dataset has the same sample size as that of the original sample.
+* A Boot-straped dataset is created via random sampling with replacement.
 
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc. Multicollinearity can be an issue and reduce the performance of the fitted model. These spurious variables can be detected and dropped using various methods such the 
