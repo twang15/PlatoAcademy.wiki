@@ -5,6 +5,18 @@ technical replicates.
 3. if we want to report about **the targets (homogeneous)**, then the sample size is the number of measured targets (biological replicates).
 * if we want to report about all kinds of targets (not homogeneous), we need to **take correlations into account when calculating sample size.**
 
+### [sampling distribution](http://homepage.stat.uiowa.edu/~rdecook/stat1010/notes/Section_8.1_8.2_sampling_distributions_x-bar.pptx.pdf)
+1. x-bar ~ N(mu, sigma^2/sqrt(n)), n is the sample size, according to central limit theorem. 
+* mu (population mean) is usually estimated by sample mean
+* sigma^2 (population variance) is usually estimated by sample variance (s^2)
+* and sigma (population standard deviation) is usually estimated by sqrt(sample variance) = s
+* thus, x-bar roughly ~ N(x-bar, s/sqrt(n))
+* 95% confidence interval [x-bar - 2*s/sqrt(n), x-bar + 2*s/sqrt(n)]
+* s/sqrt(n) is called standard error. It is the standard deviation of sample mean (of sample size n)
+2. **for any given statistics, boot-strapping can be used for its estimation.**
+
+### [Boot-strap](https://www.youtube.com/watch?v=Xz0x-8-cgaQ)
+
 
 ### [Logistic Regression](https://reneshbedre.github.io/blog/logit.html)
 1. Feature selection, etc. Multicollinearity can be an issue and reduce the performance of the fitted model. These spurious variables can be detected and dropped using various methods such the 
