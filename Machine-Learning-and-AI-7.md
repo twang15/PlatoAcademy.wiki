@@ -60,6 +60,10 @@
 * * **Often, combined variance is estimated by running repeated k-fold cross-validation on a training dataset then calculating the variance or standard deviation of the model skill**.
 * [How to train a final machine learning model](https://machinelearningmastery.com/train-final-machine-learning-model/)
 * [A Gentle Introduction to the Law of Large Numbers in Machine Learning](https://machinelearningmastery.com/a-gentle-introduction-to-the-law-of-large-numbers-in-machine-learning/)
+6. [Cross-validation error and Training error with respect to regularization](https://www.youtube.com/watch?v=4MKN-JkNGXY)
+* small lambda (High variance): more freedom to fit the training dataset, lower training error but high cross-validation error (over-fitting)
+* big lambda (High Bias): less freedom to fit the training dataset, high training error and high cross-validation error (under-fitting)
+* at any give point, model_error = bias^2 + variance + e^2. But at different point, the sum is different and the trade-off (hyper-parameter tuning/regularization/learning) is to find a smallest sum (model error) and similar performance between training and cross-validation or training and testing datasets.
 
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
