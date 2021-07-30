@@ -65,8 +65,8 @@
 * big lambda (High Bias): less freedom to fit the training dataset, high training error and high cross-validation error (under-fitting)
 * at any give point, model_error = bias^2 + variance + e^2. But at different point, the sum is different and the trade-off (hyper-parameter tuning/regularization/learning) is to find a smallest sum (model error) and similar performance between training and cross-validation or training and testing datasets.
 7. [Error with respect to training set size](https://www.youtube.com/watch?v=ISBGFY-gBug) 
-High bias: both training error and cross-validation error is large, but the gap is small. Getting more data is unlikely to help.
-High variance: the gap between training error and cross-validation (test) error is large. Getting more data is more likely to help.
+* High bias: both training error and cross-validation error is large, but the gap is small. Getting more data is unlikely to help.
+* High variance: the gap between training error and cross-validation (test) error is large. Getting more data is more likely to help.
 8. [How to improve model performance](https://www.youtube.com/watch?v=yoYA1MFpYRg)
 * Get more training examples (sensitivity analysis on training set size): fix high variance 
 * Try fewer/more features (feature selection)
@@ -84,6 +84,22 @@ High variance: the gap between training error and cross-validation (test) error 
 * larger neural network, more parameters, prone to over-fitting.
 * * use random drop out rate to randomly drop some connections
 * * use larger lambda
+10. [Bias-Variance Tradeoff](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
+* **The generalization (test) error**, which is the error in unseen data, can be decomposed in bias error (error from wrong model assumptions), variance (error from sensitivity to small fluctuations in training data) and irreducible error (inherent noise in the problem itself)
+* **high bias**: the average response of the model is far from the true value and we call this **underfitting**
+* **high variance**: a result of its inability to generalize well beyond the training data and we call this **overfitting**
+* **Our goal is to build a model that achieves a balance between bias and variance so that the combined error of these two competing forces is minimum**
+* Usually, traditional machine algorithms (e.g., regression algorithms, gradient boosting trees, SVMs, etc) suffer from the bias-variance tradeoff as model complexity increases. **Recent advances in deep learning though have questioned the established notion of increased variance with model complexity as long as there’s abundance of training data.**
+* Model complexity can be reflected in the following terms. Each of them can be used as the x-axis for learning curve (y-axis is always error)
+* * training set size
+* * lambda
+* * epoch for deep learning
+* * number of parameters: e.g., number of layers/nodes/non-zero coefficient in neural network or any models
+11. The API tool (python package) to decompose bias-variance for a given model on a test/train set
+* mathematical proof: [boot-strapping bias-variance code example](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
+* ad-hoc code example for Bias-variance Decomposition: [boot-strapping bias-variance code example](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
+* mlxtend: [Bias-variance Decomposition with boot strapping](http://rasbt.github.io/mlxtend/user_guide/evaluate/bias_variance_decomp/#api)
+
 
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
