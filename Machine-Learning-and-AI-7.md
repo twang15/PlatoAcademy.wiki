@@ -35,6 +35,32 @@
 * [Overfitting and Underfitting With Machine Learning Algorithms](https://machinelearningmastery.com/overfitting-and-underfitting-with-machine-learning-algorithms/)
 * [How to Avoid Overfitting in Deep Learning Neural Networks](https://machinelearningmastery.com/introduction-to-regularization-to-reduce-overfitting-and-improve-generalization-error/)
 
+### Bias, Variance, and irreducible errors
+1. [**High bias** usually stems from oversimplifying model assumptions, while **high variance** from overcomplex assumptions. **Irreducible error**, as the name suggests, is irrelevant of the underlying model and has to do with the inherent noise in the problem.](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
+* When our model suffers from high bias, the average response of the model is far from the true value and we call this underfitting.
+* When our model suffers from high variance, this is usually a result of its inability to generalize well beyond the training data and we call this overfitting.
+2. [Variance: Generally, nonlinear machine learning algorithms that have a lot of flexibility have a high variance](https://machinelearningmastery.com/gentle-introduction-to-the-bias-variance-trade-off-in-machine-learning/)
+* low-variance machine learning algorithms include: Linear Regression, Linear Discriminant Analysis and Logistic Regression.
+* high-variance machine learning algorithms include: Decision Trees, k-Nearest Neighbors and Support Vector Machines.
+3. [Generally, linear algorithms have a high bias making them fast to learn and easier to understand but generally less flexible.](https://machinelearningmastery.com/gentle-introduction-to-the-bias-variance-trade-off-in-machine-learning/) In turn, they have lower predictive performance on complex problems that fail to meet the simplifying assumptions of the algorithms bias.
+* low-bias machine learning algorithms include: Decision Trees, k-Nearest Neighbors and Support Vector Machines.
+* high-bias machine learning algorithms include: Linear Regression, Linear Discriminant Analysis and Logistic Regression.
+* Linear machine learning algorithms often have a high bias but a low variance.
+* Nonlinear machine learning algorithms often have a low bias but a high variance.
+4. There is **no escaping the relationship between bias and variance in machine learning.**
+* Increasing the bias will decrease the variance.
+* Increasing the variance will decrease the bias.
+5. Practices
+* [Gentle Introduction to the Bias-Variance Trade-Off in Machine Learning](https://machinelearningmastery.com/gentle-introduction-to-the-bias-variance-trade-off-in-machine-learning/)
+* [Calculate the Bias-Variance Trade-off with Python](https://machinelearningmastery.com/calculate-the-bias-variance-trade-off/)
+* [How to Reduce Variance in a Final Machine Learning Model](https://machinelearningmastery.com/how-to-reduce-model-variance/)
+* * two common sources of variance: The noise in the training data (incur **Training Data Variance**); The use of randomness in the machine learning algorithm (Choice of random split points in random forest, Random weight initialization in neural networks, Shuffling training data in stochastic gradient descent, incur **Algorithm Variance**)
+* * Measure Algorithm Variance
+* * Measure Training Data Variance
+* * **Often, combined variance is estimated by running repeated k-fold cross-validation on a training dataset then calculating the variance or standard deviation of the model skill**.
+* [How to train a final machine learning model](https://machinelearningmastery.com/train-final-machine-learning-model/)
+* [A Gentle Introduction to the Law of Large Numbers in Machine Learning](https://machinelearningmastery.com/a-gentle-introduction-to-the-law-of-large-numbers-in-machine-learning/)
+
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
 2. [One-vs-Rest and One-vs-One for Multi-Class Classification](https://machinelearningmastery.com/one-vs-rest-and-one-vs-one-for-multi-class-classification/)
