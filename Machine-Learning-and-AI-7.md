@@ -64,6 +64,26 @@
 * small lambda (High variance): more freedom to fit the training dataset, lower training error but high cross-validation error (over-fitting)
 * big lambda (High Bias): less freedom to fit the training dataset, high training error and high cross-validation error (under-fitting)
 * at any give point, model_error = bias^2 + variance + e^2. But at different point, the sum is different and the trade-off (hyper-parameter tuning/regularization/learning) is to find a smallest sum (model error) and similar performance between training and cross-validation or training and testing datasets.
+7. [Error with respect to training set size](https://www.youtube.com/watch?v=ISBGFY-gBug) 
+High bias: both training error and cross-validation error is large, but the gap is small. Getting more data is unlikely to help.
+High variance: the gap between training error and cross-validation (test) error is large. Getting more data is more likely to help.
+8. [How to improve model performance](https://www.youtube.com/watch?v=yoYA1MFpYRg)
+* Get more training examples (sensitivity analysis on training set size): fix high variance 
+* Try fewer/more features (feature selection)
+* * fewer features: fix high variance
+* * more features: fix high bias
+* Hyper-parameter tuning (intelligent search)
+* * decreasing lambda: fix high bias
+* * increasing lambda: fix high variance
+* Change your model (model selection)
+
+![bias-variance trade-off](https://miro.medium.com/max/1400/1*oO0KYF7Z84nePqfsJ9E0WQ.png)
+
+9. Neural network: draw learning curve (error to number of parameters, error to epoch)
+* small neural network, fewer parameters, prone to under-fitting
+* larger neural network, more parameters, prone to over-fitting.
+* * use random drop out rate to randomly drop some connections
+* * use larger lambda
 
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
