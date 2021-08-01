@@ -11,6 +11,8 @@
 * Convex optimization I
 * Convex optimization II
 * Introduction to Robotics
+6. [Machine Learning 2021 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.html): 台湾大学，李宏毅
+
 2. MIT
 3. Deep Learning Specialization: 
 * coursera: 5 courses, [Andrew NG](https://www.coursera.org/specializations/deep-learning#courses)
