@@ -99,7 +99,41 @@
 * mathematical proof: [boot-strapping bias-variance code example](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
 * ad-hoc code example for Bias-variance Decomposition: [boot-strapping bias-variance code example](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
 * mlxtend: [Bias-variance Decomposition with boot strapping](http://rasbt.github.io/mlxtend/user_guide/evaluate/bias_variance_decomp/#api)
+12. [**We evaluate quantitatively overfitting / underfitting by using cross-validation.**](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html#sphx-glr-auto-examples-model-selection-plot-underfitting-overfitting-py)
+* calculate the mean squared error (MSE) on the validation set, the higher, the less likely the model generalizes correctly from the training data.
+* **Validation curve**: [it is sometimes helpful to plot the influence of a single hyperparameter on the training score and the validation score to find out whether the estimator is overfitting or underfitting for some hyperparameter values.](https://scikit-learn.org/stable/modules/learning_curve.html)
+* **If the training score and the validation score are both low, the estimator will be underfitting**. 
+* **If the training score is high and the validation score is low, the estimator is overfitting and otherwise it is working very well.**
+* Why should we perform nested cross-validation?
+* * If we optimized the hyperparameters based on a validation score, then the validation score is biased and not a good estimate of the generalization any longer. To get a proper estimate of the generalization we have to compute the score on another test set.
+13. **Baseline score**: [is the accuracy score we obtain from a null model — a model that always predicts the mean in case of a regression problem, and the majority class in case of a classification problem.](https://medium.com/@karenovna.ak/part-ii-evaluating-a-predictive-model-cross-validation-and-bias-and-variance-tradeoff-9874b836cd2e) Such a model has no predictive power. Prior to any model evaluation, a baseline score should always be obtained to give us an idea of what the lowest bar for our model is. The train score, test score and cross validation score must all beat the baseline score in order for us to be confident that the model has any predictive power at all. If these scores are roughly about the same as the baseline score, then we can certainly know that the model is no good and we should just discard it.
+14. [Validation curve: is for single parameter tuning.](https://stdm.github.io/downloads/courses/ML/V06_BiasVariance-LearningCurves.pdf), p31
+* Determine training and test scores for varying parameter values. we can use cross validation score together with train score and test score obtained from a simple train-test split to diagnose bias and variance issues with a model
+* [plot scores for an estimator with different values of a specified parameter](https://stdm.github.io/downloads/courses/ML/V06_BiasVariance-LearningCurves.pdf), p32
+* [How can I plot validation curves using the results from GridSearchCV?](https://stackoverflow.com/questions/62363657/how-can-i-plot-validation-curves-using-the-results-from-gridsearchcv)
+* * You can use the cv_results_ attribute of GridSearchCV and get the results for each combination of hyper parameters. Validation Curve is meant to depict the impact of single parameter's values on training and cross validation score. Since you are fine tuning multiple parameters using GridSearchCV, we could create multiple plots to visualise the impact of each parameter. Catch is that we have to average out the other parameters, when we want to study a particular parameter. We can achieve this by doing groupby on each param separately and then aggregate the results.
 
+![connect between train score, cross-validation score, bias, variance](https://miro.medium.com/max/1400/1*S8twsjEIDSmRj2YtW9Urig.png)
+
+15. Learning curve: [shows the validation and training score of an estimator for varying numbers of training samples. It is a tool to find out how much we benefit from adding more training data and whether the estimator suffers more from a variance error or a bias error.](https://scikit-learn.org/stable/modules/learning_curve.html)
+* [plot Training and Test Error as function of data size](https://stdm.github.io/downloads/courses/ML/V06_BiasVariance-LearningCurves.pdf), p35
+* * different from error/loss per training step in Neural Network. (can also be used to determine whether overfitting/underfitting happens). If underfitting, add more parameters/more epochs; if overfitting, increase drop out rate or decrease epochs
+* * different from validation curve for a single tuning parameter
+* High bias: both training error and validation error is high
+* * Getting more data is less likely to help
+* High variance: training error - validation error = gap, gap is big
+* * Getting more data is more likely to help
+16. [Actions for combat with under-fitting or over-fitting](https://stdm.github.io/downloads/courses/ML/V06_BiasVariance-LearningCurves.pdf), p57
+* Under-fitting, High bias
+* * add more features (e.g., polynomial features, the current features are not representative)
+* * Bigger model
+* * more epochs (train longer)
+* * New model architecture
+* Over-fitting, High variance
+* * Getting more data/examples
+* * Building ensemble of models: utilize limited data best
+* * Try smaller sets of features (increase the ratio of sample size to number of features)
+* * increase regularization (decrease number of parameters to fit)
 
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
