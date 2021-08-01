@@ -1,7 +1,8 @@
 ### Deep learning lectures
 1. Stanford 229, Andrew NG
 2. MIT
-3. Deep Learning Specialization: [Andrew NG](https://www.coursera.org/learn/deep-neural-network?action=enroll#enroll)
+3. Deep Learning Specialization: 5 courses, [Andrew NG](https://www.coursera.org/specializations/deep-learning#courses)
+
 ### tanh and sigmoid
 1. tanh (tangent hyperbolic) vs. sigmoid
 https://brenocon.com/blog/2013/10/tanh-is-a-rescaled-logistic-sigmoid-function/
