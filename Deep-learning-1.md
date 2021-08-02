@@ -12,6 +12,7 @@
 * Convex optimization II
 * Introduction to Robotics
 6. [Machine Learning 2021 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.html): 台湾大学，李宏毅
+7. [NTB, introduction to machine learning](https://stdm.github.io/ml-course/)
 
 2. MIT
 3. Deep Learning Specialization: 
