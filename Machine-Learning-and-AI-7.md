@@ -149,6 +149,9 @@
 19. Reference: 
 * [NTB, learning curve/validation curve, no-free-lunch theorem, bias-variance decomposition](https://stdm.github.io/downloads/courses/ML/V06_BiasVariance-LearningCurves.pdf)
 * [NTB, introduction to machine learning](https://stdm.github.io/ml-course/)
+* [Bias-variance Decomposition toolkit, Python](http://rasbt.github.io/mlxtend/user_guide/evaluate/bias_variance_decomp/#api)
+* [Bias-variance Decomposition Proof and experiments, Python](https://towardsdatascience.com/the-bias-variance-tradeoff-8818f41e39e9)
+
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
 2. [One-vs-Rest and One-vs-One for Multi-Class Classification](https://machinelearningmastery.com/one-vs-rest-and-one-vs-one-for-multi-class-classification/)
