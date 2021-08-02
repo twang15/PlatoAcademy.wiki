@@ -134,6 +134,18 @@
 * * Building ensemble of models: utilize limited data best
 * * Try smaller sets of features (increase the ratio of sample size to number of features)
 * * increase regularization (decrease number of parameters to fit)
+17. [NG NIPS Tutorial on how to train deep learning speech model](https://media.nips.cc/Conferences/2016/Slides/6203-Slides.pdf)
+* divide data sets into train/dev/test. 
+* * train for training different models with various parameters/architecture, 
+* * then use dev to evaluate and select the best model; 
+* * then use test to measure an unbiased prediction performance. The performance measured by dev sets could be biased because the best model could be an overfitting model on dev (an overfitting model on dev could have high variance on test. Without test set, it is difficult to know whether the performance of the best model is over-estimated. If performance on test is similar to that on dev, then there is no over-fitting on dev, the performance on dev and test should be similar. Otherwise, there is sth wrong, e.g., data dismatch between train/dev and test)
+18. 我查到了nestedCV 进行hyper-parameter tuning之后，最终的模型应该怎样训练了：用GridSearchCV或者RandomSearchCV在全部的原始数据集上进行最后一次超参数选择，选出最佳超参数后，再在全部的原始数据集上fit最后的模型。
+* [How Do You Configure the Final Model?](https://machinelearningmastery.com/nested-cross-validation-for-machine-learning-with-python/): The final model is configured and fit using the procedure applied in one pass of the outer loop, e.g. the outer loop applied to the entire dataset. As follows:
+* 1. An algorithm is selected based on its performance on the outer loop of nested cross-validation.
+* 2. Then the inner-procedure is applied to the entire dataset.
+* 3. The hyperparameters found during this final search are then used to configure a final model.
+* 4. The final model is fit on the entire dataset.
+* 5. This model can then be used to make predictions on new data. **We know how well it will perform on average based on the score provided during the final model tuning procedure.**
 
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
