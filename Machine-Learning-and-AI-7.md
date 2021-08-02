@@ -146,7 +146,9 @@
 * 3. The hyperparameters found during this final search are then used to configure a final model.
 * 4. The final model is fit on the entire dataset.
 * 5. This model can then be used to make predictions on new data. **We know how well it will perform on average based on the score provided during the final model tuning procedure.**
-
+19. Reference: 
+* [NTB, learning curve/validation curve, no-free-lunch theorem, bias-variance decomposition](https://stdm.github.io/downloads/courses/ML/V06_BiasVariance-LearningCurves.pdf)
+* [NTB, introduction to machine learning](https://stdm.github.io/ml-course/)
 ### Classification
 1. [Binary classification, multi-class, multi-label, imbalanced](https://machinelearningmastery.com/types-of-classification-in-machine-learning/)
 2. [One-vs-Rest and One-vs-One for Multi-Class Classification](https://machinelearningmastery.com/one-vs-rest-and-one-vs-one-for-multi-class-classification/)
