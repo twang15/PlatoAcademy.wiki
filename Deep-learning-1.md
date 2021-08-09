@@ -69,3 +69,28 @@ https://brenocon.com/blog/2013/10/tanh-is-a-rescaled-logistic-sigmoid-function/
 ### [Error analysis 2](https://www.youtube.com/watch?v=JoAxZsdw_3w&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=19)
 1. Categorize and count mis-classified examples in each category
 * focus on improving the one with the largest number
+2. Dev and test must come from the same distribution
+* train set and dev/test may come from slightly different distribution and there are measures to account for this.
+
+### Build first system quickly and then iterate
+1. Set up dev/test set and single numeric metric
+2. Build initial system quickly
+3. Use Bias/variance analysis & Error analysis to prioritize next steps
+
+### [ResNet](https://www.youtube.com/watch?v=ZILIbUvp5lk&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=23)
+### [Bias and Variance With Mismatched Data](https://www.youtube.com/watch?v=2BH49JG_sTs&list=TLPQMDkwODIwMjHXivZnZ2JzQw&index=46)
+1. Train set and training-dev set have the same distribution, D1
+2. Dev set and test set have the sam distribution, D2
+3. D1 and D2 are different.
+4. Training is only done on train set, then error analysis is done on train set, training-dev set and dev set.
+5. Diagnosis: human-level error, training error, training-dev error, dev error, test error
+* if the gap between human level error and training error is large, then it is due to avoidable bias.
+* if the gap between human level error and training error is small, then the large gap between train set and training-dev set is due to dataset variance
+* if the gap between train set and training-dev is small, then the large gap between training-dev and dev set is due to dataset mismatch (because training-dev and dev comes from different distributions)
+* if the gap between training-dev and dev set is small, then the large gap between dev error and test error is due to overfitting on dev set. You need to find a big dev set.
+
+### [Addressing data mismatch](https://www.youtube.com/watch?v=sn_QSB7T1xo&list=TLPQMDkwODIwMjHXivZnZ2JzQw&index=47)
+1. Carry out manual error analysis to try to understand the difference between training and dev/test sets
+2. Make training data more similar, or collect more data similar to dev/test sets.
+* Artificial data synthesis
+* data augumentation
