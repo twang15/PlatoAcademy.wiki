@@ -53,15 +53,19 @@ https://brenocon.com/blog/2013/10/tanh-is-a-rescaled-logistic-sigmoid-function/
 1. Avoidable bias: the gap between human-level error (proxy for Bayes error) and training error
 * manual error analysis: to understand why human does it right
 * longer training: increase model complexity
-* larger model: increase model complexity
+* larger model: increase model complexity, hyper-parameter search, larger model(RNN/CNN)
+* use better optimization algorithm: momentum, atom, etc
 2. Variance: the gap between training error and dev error
-* regularization: to reduce model complexity
-* larger training set: to better capture the distribution of dev set
+* regularization: to reduce model complexity, L2/drop out
+* larger training set: to better capture the distribution of dev set, data augumentation, hyper-parameter search, larger model(RNN/CNN)
 
 ### [Surpass human-level performance](https://www.youtube.com/watch?v=dM0exrbVZ08&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=6)
 1. Once surpassing human-level performance, it would be harder to improve further.
 2. Why it is possible to surpass human-level performance?
 * machine has access to larger dataset than human
 * * advertising
-
 * even for natural perception tasks like speech recognition/face recognition/medical image
+
+### [Error analysis 2](https://www.youtube.com/watch?v=JoAxZsdw_3w&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=19)
+1. Categorize and count mis-classified examples in each category
+* focus on improving the one with the largest number
