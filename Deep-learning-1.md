@@ -13,9 +13,8 @@
 * Introduction to Robotics
 6. [Machine Learning 2021 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.html): 台湾大学，李宏毅
 7. [NTB, introduction to machine learning](https://stdm.github.io/ml-course/)
-
-2. MIT
-3. Deep Learning Specialization: 
+8. MIT
+9. Deep Learning Specialization: 
 * coursera: 5 courses, [Andrew NG](https://www.coursera.org/specializations/deep-learning#courses)
 * deep learning AI: https://www.deeplearning.ai/program/deep-learning-specialization/
 
@@ -34,3 +33,27 @@ https://brenocon.com/blog/2013/10/tanh-is-a-rescaled-logistic-sigmoid-function/
 * uniformly sample [a, b], then transform into [10^a, 10^b] so as to uniformly sample [10^a, 10^b].
 * 1/(1-beta): when beta is close to 1 (e.g., from 0.9 to 0.999), small change to beta can change 1/(1-beta) significantly. 
 * * uniformly sample beta within [0.001, 0.1]: first uniform sample r in [-3, -1], then beta = 1-10^r
+
+### Multi-task learning
+### End-to-end Learning
+* [hand-design features may help when you do not have that much data. **Because it injects some of the domain experts' expertise into the features directly.**](https://www.youtube.com/watch?v=l_-CUyEx_x4&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=4)
+### [Transfer learning](https://www.youtube.com/watch?v=yofjFQddwHE&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=2)
+* retrain the pre-trained neural network with new loss (and weights to loss from the last layer) and target function
+* * initialize the last layer weights randomly
+* * depending on how much data you have, you can decide to choose only subsets of the layers or even add new layers
+* Pre-training and fine-tuning: take a pre-trained model and then retraining/retargeting the whole network with new data is called fine-tuning
+* the closer a layer is to the input layer, the lower features it learns. input -> low level/layer features -> medium level/layer features -> high-level/layer features -> targets
+1. Bayes optimal error: the best possible achievable error for a perfect function mapping from X to Y
+2. Human-level error: When your model performs worse
+* get more labeled data from human experts
+* Gain insights from manual error analysis: why did a person get it right?
+* better analysis of bias/variance
+
+### [Error Analysis](https://www.youtube.com/watch?v=NUmbgp1h64E&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=15)
+1. Avoidable bias: the gap between human-level error (proxy for Bayes error) and training error
+* manual error analysis: to understand why human does it right
+* longer training: increase model complexity
+* larger model: increase model complexity
+2. Variance: the gap between training error and dev error
+* regularization: to reduce model complexity
+* larger training set: to better capture the distribution of dev set
