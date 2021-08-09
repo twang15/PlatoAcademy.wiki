@@ -57,3 +57,11 @@ https://brenocon.com/blog/2013/10/tanh-is-a-rescaled-logistic-sigmoid-function/
 2. Variance: the gap between training error and dev error
 * regularization: to reduce model complexity
 * larger training set: to better capture the distribution of dev set
+
+### [Surpass human-level performance](https://www.youtube.com/watch?v=dM0exrbVZ08&list=RDCMUCcIXc5mJsHVYTZR1maL5l9w&index=6)
+1. Once surpassing human-level performance, it would be harder to improve further.
+2. Why it is possible to surpass human-level performance?
+* machine has access to larger dataset than human
+* * advertising
+
+* even for natural perception tasks like speech recognition/face recognition/medical image
