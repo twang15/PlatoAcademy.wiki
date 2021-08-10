@@ -18,6 +18,11 @@
 9. Deep Learning Specialization: 
 * coursera: 5 courses, [Andrew NG](https://www.coursera.org/specializations/deep-learning#courses)
 * deep learning AI: https://www.deeplearning.ai/program/deep-learning-specialization/
+10. [Machine learning Mastery](https://machinelearningmastery.com/start-here/)
+* Foundations
+* Beginner
+* Intermediate
+* Advanced
 
 ### tanh and sigmoid
 1. tanh (tangent hyperbolic) vs. sigmoid
