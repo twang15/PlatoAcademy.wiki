@@ -19,3 +19,16 @@
 2. There is no parameter to learn for pooling
 * Fully connected layer (FC): a lot more parameters than conv layer
 * typical structure: Conv->pooling->conv->pooling ... -> FC -> FC -> FC -> softmax
+3. [Parameter sharing](https://www.youtube.com/watch?v=ay3zYUeuyhU&list=PLkDaE6sCZn6Gl29AoE31iwdVwSG-KnDzF&index=11): a feature detector (such as an edge detector) that's useful in one part of the image is probably useful in another part of the image
+* also sparse connections
+3. Classical CNN
+* LeNet-5
+* AlexNet
+* VGG
+* ResNet: to solve exploding/vanishing gradient problem
+
+![block](https://github.com/twang15/PlatoAcademy/blob/ad15245359a7144cf5130bbb0013d297127d6070/residual-block.png){:height="50%" width="50%"}
+
+![params](https://github.com/twang15/PlatoAcademy/blob/ad15245359a7144cf5130bbb0013d297127d6070/one-layer-CNN.png)
+* Inception
+
