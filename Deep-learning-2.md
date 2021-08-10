@@ -26,9 +26,15 @@
 * AlexNet
 * VGG
 * ResNet: to solve exploding/vanishing gradient problem
+* * adding residual block to the end of a plain NN does not hurt the performance, because it is easy to learn a identity function such that the output before the residual block is just copied as the new output.
+* * A lot of convolution layers choose the "same filter" so that the neighboring layers have the same dimension for residual blocks. If the neighboring dimensions are different, adding another matrix to learn and transform the two layers into the same dimensional. 
 
-![block](https://github.com/twang15/PlatoAcademy/blob/ad15245359a7144cf5130bbb0013d297127d6070/residual-block.png){:height="50%" width="50%"}
+<img src=https://github.com/twang15/PlatoAcademy/blob/ad15245359a7144cf5130bbb0013d297127d6070/residual-block.png width="50%" height="50%">
+<img src=https://github.com/twang15/PlatoAcademy/blob/ad15245359a7144cf5130bbb0013d297127d6070/one-layer-CNN.png width="50%" height="50%">
+<img src=https://github.com/twang15/PlatoAcademy/blob/299188266adfb781e82ec18f4ae3b551f65a7777/resnet-performance.png width="50%" height="50%">
 
-![params](https://github.com/twang15/PlatoAcademy/blob/ad15245359a7144cf5130bbb0013d297127d6070/one-layer-CNN.png)
-* Inception
+### [Inception](https://www.youtube.com/watch?v=C86ZXvgpejM&list=PLkDaE6sCZn6Gl29AoE31iwdVwSG-KnDzF&index=17)
+* [1*1 convolution, also called network in network](https://www.youtube.com/watch?v=c1RBQzKsDCk&list=PLkDaE6sCZn6Gl29AoE31iwdVwSG-KnDzF&index=16)
+* Pooling layers can shrink width and height, while #filters can shrink the number of channels in the output.
+
 
