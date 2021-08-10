@@ -2,6 +2,7 @@
 0. [Stanford 224, 2021 winter](http://web.stanford.edu/class/cs224n/): Natural Language Processing with Deep Learning
 1. Stanford 230
 * [2018, Andrew NG](https://cs230.stanford.edu/lecture/)
+* [2019](https://cs330.stanford.edu/)
 2. [Stanford 229](http://cs229.stanford.edu/syllabus-spring2021.html): introduction to machine learning and statistical pattern recognition
 * supervised learning (generative/discriminative learning, parametric/non-parametric learning, neural networks, support vector machines); unsupervised learning (clustering, dimensionality reduction, kernel methods); learning theory (bias/variance tradeoffs, practical advice); reinforcement learning and adaptive control. The course will also discuss recent applications of machine learning, such as to robotic control, data mining, autonomous navigation, bioinformatics, speech recognition, and text and web data processing.
 3. [Stanford 231n](http://cs231n.stanford.edu/): Convolutional Neural Networks for Visual Recognition
