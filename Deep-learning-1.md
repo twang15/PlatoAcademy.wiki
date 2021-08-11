@@ -5,6 +5,7 @@
 * [2019](https://cs330.stanford.edu/)
 2. [Stanford 229](http://cs229.stanford.edu/syllabus-spring2021.html): introduction to machine learning and statistical pattern recognition
 * supervised learning (generative/discriminative learning, parametric/non-parametric learning, neural networks, support vector machines); unsupervised learning (clustering, dimensionality reduction, kernel methods); learning theory (bias/variance tradeoffs, practical advice); reinforcement learning and adaptive control. The course will also discuss recent applications of machine learning, such as to robotic control, data mining, autonomous navigation, bioinformatics, speech recognition, and text and web data processing.
+* [Stanford cs229, 2018, Andrew NG](https://www.youtube.com/watch?v=jGwO_UgTS7I)
 3. [Stanford 231n](http://cs231n.stanford.edu/): Convolutional Neural Networks for Visual Recognition
 4. [Stanford 228](https://cs228.stanford.edu/): Probabilistic Graphical Models
 5. [Stanford Engineering Everywhere](https://see.stanford.edu/Course)
