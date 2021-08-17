@@ -24,6 +24,7 @@
 * Beginner
 * Intermediate
 * Advanced
+11. [NLU, Stanford 2021](https://web.stanford.edu/class/cs224u/index.html)
 
 ### tanh and sigmoid
 1. tanh (tangent hyperbolic) vs. sigmoid
